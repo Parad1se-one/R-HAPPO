@@ -1,5 +1,7 @@
 # R-HAPPO
 
+English | [简体中文](README.zh-CN.md)
+
 **Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization**
 
 Official implementation for **Not Every Predecessor Matters: Ancestor-Conditioned Sequential Policy Optimization**, accepted to the **AAAI 2027 Main Technical Track**.
@@ -13,7 +15,7 @@ R-HAPPO samples legal topological update orders and retains ancestor importance 
 
 ## Interactive research showcase
 
-Open [`demo/index.en.html`](demo/index.en.html) or [the Chinese version](demo/index.html) in a browser for a self-contained,
+After cloning or downloading the repository, open [`demo/index.en.html`](demo/index.en.html) or [the Chinese version](demo/index.html) in a browser for a self-contained,
 offline exploration of the update graph, exact marginalization model and ten
 experiment categories. The repository builder reads numerical evidence and
 graph specifications directly; each category records its protocol and source
