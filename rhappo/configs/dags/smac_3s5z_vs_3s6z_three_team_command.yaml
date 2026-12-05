@@ -1,0 +1,25 @@
+n_agents: 8
+trainable: true
+topological_order: [0, 1, 2, 3, 4, 5, 6, 7]
+metadata:
+  task: 3s5z_vs_3s6z
+  env: smac
+  partition: three_team_command
+  description: "Three-team command rooted tree for SMAC 3s5z_vs_3s6z; same allied roster as 3s5z but against one extra zealot."
+edges:
+  - [0, 1]
+  - [0, 2]
+  - [0, 3]
+  - [1, 4]
+  - [2, 5]
+  - [2, 6]
+  - [3, 7]
+agent_names:
+  - zealot_commander
+  - zealot_team_a_lead
+  - stalker_team_b_lead
+  - zealot_team_c_lead
+  - zealot_team_a_exec
+  - stalker_team_b_exec_1
+  - stalker_team_b_exec_2
+  - zealot_team_c_exec

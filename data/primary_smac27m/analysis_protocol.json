@@ -1,0 +1,46 @@
+{
+  "bootstrap_seed": 20270729,
+  "cohorts": {
+    "confirmatory": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "original": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "created": "2026-07-29",
+  "curve_aggregation": "step-wise IQM without display smoothing",
+  "curve_bootstrap_reps": 5000,
+  "curve_grid_step": 100000,
+  "endpoint_bootstrap_reps": 20000,
+  "missing_prefix": "preserved as missing; pooled HAPPO n=9 before 1.02M and n=10 thereafter",
+  "poi": "all-pairs probability with independent run bootstrap and half credit for ties",
+  "primary_methods": [
+    "happo",
+    "rhappo"
+  ],
+  "provenance_note": "cohort labels are retained; pooled results do not replace the separately frozen five-seed confirmatory report",
+  "role": "secondary pooled descriptive analysis after the separately frozen confirmatory analysis passed",
+  "seed_score": "median of final 10 evaluation win rates",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "tail_rule": "last observation carried to 10M, matching the frozen confirmatory curve protocol"
+}

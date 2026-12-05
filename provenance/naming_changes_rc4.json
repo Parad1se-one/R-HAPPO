@@ -1,0 +1,130 @@
+{
+  "version": "1.0.0rc4",
+  "previous_version": "1.0.0rc3",
+  "date": "2026-12-05",
+  "removed": [
+    "forest_happo/__init__.py"
+  ],
+  "renamed": {
+    "docs/MIGRATION.md": "docs/NAMING.md",
+    "AncHappoConfig": "RHAPPOConfig",
+    "build_anc_happo_run_kwargs": "build_rhappo_run_kwargs"
+  },
+  "display_name": "R-HAPPO",
+  "python_namespace": "rhappo",
+  "full_name": "Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization",
+  "historical_protocol_values_and_source_identifiers_preserved": true,
+  "paper_data_configs_and_external_unchanged": true,
+  "changed_or_added": [
+    {
+      "path": "CITATION.cff",
+      "before_sha256": "7d8eff902f0861f4129c7f3542570b58b566979fef5562e8848e018ca1b5a4f5",
+      "after_sha256": "b4431145097864a4a90daf4723721c2443a3d1cb6e6c0cdc5c362d6e6046ea04"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "70c2c02c0c72b29aa7b3555dcdcaf20af32011a4a24a220fdf08242a588bfb24",
+      "after_sha256": "c12b597284a35b92c24ff5e460236603b743db6c443cad0158c8131f65b6171a"
+    },
+    {
+      "path": "docs/NAMING.md",
+      "before_sha256": null,
+      "after_sha256": "b1c1c8ed5f7b67a89d85489165b1108f14519259b5051ac29a1c524500ae76cd"
+    },
+    {
+      "path": "provenance/relocation.csv",
+      "before_sha256": "af52d5910f559e4ba5f946fbc34c74f9e34f0a7feb0c4b53374c9a8e95cc9ac6",
+      "after_sha256": "8d92352b7e715e379c9c48721ed1a39e8a8fe19405f155994639279f19658584"
+    },
+    {
+      "path": "pyproject.toml",
+      "before_sha256": "3e1a2656caed01a9ff3ec602ae9a0929e743d51ac8b88591cf9e3e8c2fff4119",
+      "after_sha256": "549683a70d1c2b40e1aee41947aa224b286a743028637ce6f74f7379c2e35a55"
+    },
+    {
+      "path": "rhappo/__init__.py",
+      "before_sha256": "0fcc842626d17467fc139bcab6b40e333b351ef9ea1537ffe15aedf7982934dc",
+      "after_sha256": "313ac0dbe3fbbfd928fe3488b18b69467f1ac951d11040b6874fbe4c54fa1b01"
+    },
+    {
+      "path": "rhappo/algorithms/__init__.py",
+      "before_sha256": "2344b0cf884f96349ce12e461becdde88610f67af922f27e47598955bc6cf89e",
+      "after_sha256": "b8b405bb2c40dc4b07d36050e428fe3d56396beececb86c668b2a4e67dc699dd"
+    },
+    {
+      "path": "rhappo/algorithms/ratios.py",
+      "before_sha256": "423d224440602dee918078fff9669c2ef0e6e636d7dbbe5a0c24172aa6fac88f",
+      "after_sha256": "229eebe47e0fb8c1a2f7456dbce7f855ba30deb20f5f693386303c3354549a95"
+    },
+    {
+      "path": "rhappo/envs/__init__.py",
+      "before_sha256": "0684f762392191bce013d9a11ebf77527ea93da679402b64185babf1a71671ec",
+      "after_sha256": "a2b4dda50fb921e6874943324c15ac7de7fba2c72e1ca5cfeb17e301363cccb7"
+    },
+    {
+      "path": "rhappo/envs/grf.py",
+      "before_sha256": "9d013de177105d60f0f5bc586afef7126a0342d2a2a0f17ade47a8d38883f31d",
+      "after_sha256": "100c085dcfc0ee57e5bff7ed1af1327ac0926cb52a8558e0ae6cc127caf9f788"
+    },
+    {
+      "path": "rhappo/envs/ma_mujoco.py",
+      "before_sha256": "239ecea4b9b76b2b49d07f76575129164ae718e244775362d91ffdb058340370",
+      "after_sha256": "098ca78a2dd464a481ee12e324c238da3e2fc954cf1a7d9e4621747a8a3bd96c"
+    },
+    {
+      "path": "rhappo/envs/smac.py",
+      "before_sha256": "eadde43fdbe99ac49a21c3787d97d4bc0ba20cf33c54cb792ddea80bca94fb1f",
+      "after_sha256": "bc1abd2222ed24b2949705933a7bee93334ea2edbecd4c6baad7f7af57c152ec"
+    },
+    {
+      "path": "rhappo/experiments/common.py",
+      "before_sha256": "24adae8373c57881e03c7f62033347bfca46655a082d3c27080376e82d46bee7",
+      "after_sha256": "c290ddedf83cab33fdef77c433e3b44d6947a2a4dcfb5756a4231b1c50d30ee5"
+    },
+    {
+      "path": "rhappo/integrations/grf_marl/rhappo_support.py",
+      "before_sha256": "16839d49442f6b41ca100778f5a16a38671b1e9e339759517088e20f74196edb",
+      "after_sha256": "0a471671a95ca5a4b023627dcb45bbb63c619a8d60f8627cd7a4480d972c7628"
+    },
+    {
+      "path": "rhappo/integrations/harl/mamujoco_compat.py",
+      "before_sha256": "9ec8af2bf0ca17b9c8a720ec192cac5d5f9f29692ce38964ff3fc21fb1ebb4b0",
+      "after_sha256": "71e77f0cef6a1834dcb46f24ac0aec6e7521e3dd8f12a076b30fefd26fbf7fda"
+    },
+    {
+      "path": "rhappo/integrations/harl/r_clip_happo_runner.py",
+      "before_sha256": "585e642b907fee9c895ea95bb9c9b61436950bd400c702df4a4250a288d85906",
+      "after_sha256": "6731012b88bc6554a3e7df7a51fb9fef3ed08cd1c8b8aa9b166f0940453beb08"
+    },
+    {
+      "path": "rhappo/utils/__init__.py",
+      "before_sha256": "8e341c190cd8499542b5999ab301d7a9b38b9299479dfbc87aa8108f6ae64464",
+      "after_sha256": "850be137f2675d06ca4555ddba1cbb9d37e3a1d928799aff15a96b8460c5fde2"
+    },
+    {
+      "path": "rhappo/utils/dag_utils.py",
+      "before_sha256": "7eb67b0a30affe8e008336b13b23f8cacc98fb5d5be5b66c18e3f6e17dfa43a9",
+      "after_sha256": "9e821b6a83bf653bba106006fc9a0ee39c1142543d70abe78014d8fc8b4a0657"
+    },
+    {
+      "path": "rhappo/utils/metrics.py",
+      "before_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "after_sha256": "43cccc0d824600b90bdfc098df2994fa30cc8157caf778e5a8136ad95b2ab260"
+    },
+    {
+      "path": "tests/fixtures/coparent_eight.yaml",
+      "before_sha256": "16e8f0905c0cffb3065f96b49e53cf0b9f50ceb2183e4552f7ea0dee9b889df9",
+      "after_sha256": "f9f5167b3d2f292664805347aa8f6e1059458f1696deb27542ab723ab7df4b84"
+    },
+    {
+      "path": "tests/fixtures/coparent_six.yaml",
+      "before_sha256": "2a4e43b789cd8d30a3d4b19a49eb3d3f143bff9208aa909c7fe4a79e55374b01",
+      "after_sha256": "5cd5560438fc97326963f345af5e156d60e22a36472a0898e4356cd76b2b1676"
+    },
+    {
+      "path": "tests/test_release_contract.py",
+      "before_sha256": "5580f5d76fca30f44b4734f9ec486cdc8890ba990a5dee16d877b977f0e62d25",
+      "after_sha256": "d07cc9ad82f5e10aad6cf308ebb614412ea540336f0907374996e9d02b58118e"
+    }
+  ]
+}

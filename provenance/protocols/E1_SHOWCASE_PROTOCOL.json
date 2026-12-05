@@ -1,0 +1,19 @@
+{
+  "role": "Display contract for the published three-seed exploratory E1 evidence",
+  "seeds": [11, 12, 13],
+  "training_steps_per_arm": 10000000,
+  "endpoint_within_seed": "median of last ten evaluation win rates",
+  "endpoint_across_seeds": "arithmetic mean of three paired seed endpoints",
+  "diagnostic_source": "successful Semantic checkpoints at 1000000, 5000000 and 9500000 steps",
+  "scope": "all_agents",
+  "n_actors": 27,
+  "independent_buffers": 16,
+  "random_masks_per_actor": 32,
+  "stage_aggregation": "median of the per-seed diagnostic across three seeds",
+  "semantic_relative_mean_gap": "norm of the paired sample-mean Semantic-minus-Full actor-gradient difference divided by Full sample-mean gradient norm",
+  "semantic_paired_rms_relative": "sqrt(semantic_paired_gap_covariance / 16) divided by Full sample-mean gradient norm; computed per seed before taking the seed median",
+  "population_mean_shift": "not resolved by the present sample-mean differences and paired RMS sampling errors",
+  "manuscript_reference": "Separately maintained technical supplement, Tables 11 and 12",
+  "code_references": ["rhappo/studies/gradient_probe/checkpoint_audit.py", "rhappo/studies/mainmap/count_mask.py"],
+  "graph_reference": "rhappo/configs/dags/smac_27m_vs_30m_3x9_balanced.yaml"
+}

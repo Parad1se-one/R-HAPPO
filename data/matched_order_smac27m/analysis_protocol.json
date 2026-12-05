@@ -1,0 +1,29 @@
+{
+  "auc_initial_value": 0.0,
+  "auc_tail_rule": "last observation carried to expected_steps",
+  "batch_root": "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/input_step_normalized",
+  "bootstrap_reps": 20000,
+  "bootstrap_seed": 20270713,
+  "curve_grid_step": 100000,
+  "diagnostic_pooling": "sample-count-weighted first and second moments",
+  "diagnostic_scopes": {
+    "all_agents": "all logged actors in the diagnostic window",
+    "compressed_agents": "cond_set_size_happo > cond_set_size_anc"
+  },
+  "diagnostic_window": "steps >= 0.9 * expected_steps",
+  "expected_steps": 10000000,
+  "seed_score": "median of final 10 evaluation win rates",
+  "seeds": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "threshold": 0.5,
+  "variants": [
+    "happo_random_all",
+    "happo_random_topo",
+    "rhappo_random_topo"
+  ]
+}

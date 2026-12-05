@@ -1,0 +1,20 @@
+{
+  "horizon": 4,
+  "n_envs": 20,
+  "rollout_steps_per_env": 100,
+  "updates": 100,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "lr": 0.003,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_eps": 1e-05,
+  "epochs": 5,
+  "minibatches": 4,
+  "clip": 0.2,
+  "entropy_coef": 0.01,
+  "value_coef": 0.5,
+  "max_grad_norm": 10.0,
+  "advantage_eps": 1e-08,
+  "init_std": 0.1
+}

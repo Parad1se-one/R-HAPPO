@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "scope": "archived published pipeline reconstructed from source",
+  "mamujoco_mapping": {
+    "Ant-v2": "Ant-v5",
+    "Walker2d-v2": "Walker2d-v5",
+    "HalfCheetah-v2": "HalfCheetah-v5"
+  },
+  "archived_source_artifact": "R-HAPPO_AAAI27_Code_and_Data_Supplement_20260728",
+  "wrapper_source_path": "forest_happo/integrations/harl/mamujoco_compat.py",
+  "wrapper_source_sha256": "89bafa46d3abf219b520b7e88566878656808401149669c607acea83c3d850c7",
+  "historical_job_level_runtime_identity": "not sealed in available local job records",
+  "new_execution_receipts": [
+    "requested_scenario",
+    "effective_gymnasium_scenario",
+    "wrapper",
+    "package_versions"
+  ],
+  "archived_data_files_unchanged": 337
+}

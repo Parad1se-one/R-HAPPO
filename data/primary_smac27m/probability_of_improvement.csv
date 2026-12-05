@@ -1,0 +1,2 @@
+reference_method,challenger_method,n_reference,n_challenger,probability_of_improvement,ci_low,ci_high
+happo,rhappo,10,10,0.93,0.76,1.0

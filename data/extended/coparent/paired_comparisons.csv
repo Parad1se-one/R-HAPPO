@@ -1,0 +1,13 @@
+kappa,contrast,metric,role,n,paired_mean_difference,ci_low,ci_high,bootstrap_replicates,bootstrap_seed,positive_seeds,negative_seeds
+0.8,dag_safe-minus-ancestor,endpoint,primary,10,1.0983508024753341e-06,-1.94989196144163e-05,2.2531710016032386e-05,20000,2026102904,6,4
+0.8,dag_safe-minus-ancestor,learning_auc,descriptive_secondary,10,2.6902780483473167e-05,-7.268272893942995e-06,5.714120174963222e-05,20000,2026102904,8,2
+0.8,dag_safe-minus-full,endpoint,key_reference,10,-5.336449293924516e-06,-2.8831870055817945e-05,2.2141347980597618e-05,20000,2026102904,3,7
+0.8,dag_safe-minus-full,learning_auc,descriptive_secondary,10,-7.64717549565086e-06,-6.50356616924158e-05,5.339050097210585e-05,20000,2026102904,5,5
+0.0,dag_safe-minus-ancestor,endpoint,descriptive_secondary,10,0.0,0.0,0.0,20000,2026102904,0,0
+0.0,dag_safe-minus-ancestor,learning_auc,descriptive_secondary,10,0.0,0.0,0.0,20000,2026102904,0,0
+0.0,dag_safe-minus-full,endpoint,descriptive_secondary,10,-8.978298239015193e-06,-2.824098116892104e-05,1.2072656823486622e-05,20000,2026102904,3,7
+0.0,dag_safe-minus-full,learning_auc,descriptive_secondary,10,-3.0003283148027916e-05,-7.753679752227071e-05,1.9446868625578857e-05,20000,2026102904,3,7
+0.4,dag_safe-minus-ancestor,endpoint,descriptive_secondary,10,1.3741034360525983e-05,-3.6364178476855355e-07,2.892380852766905e-05,20000,2026102904,6,4
+0.4,dag_safe-minus-ancestor,learning_auc,descriptive_secondary,10,2.675671715439698e-05,3.1105788290064502e-06,5.488404735486782e-05,20000,2026102904,7,3
+0.4,dag_safe-minus-full,endpoint,descriptive_secondary,10,-1.8232438853482692e-05,-4.3734552445751083e-05,5.5911059418833545e-06,20000,2026102904,3,7
+0.4,dag_safe-minus-full,learning_auc,descriptive_secondary,10,-1.9444475383256776e-05,-8.165729770847257e-05,3.522885964125919e-05,20000,2026102904,6,4

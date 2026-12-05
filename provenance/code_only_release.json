@@ -1,0 +1,281 @@
+{
+  "version": "1.0.0rc7",
+  "previous_version": "1.0.0rc6",
+  "date": "2026-12-05",
+  "distribution": "code_and_data",
+  "repository": "https://github.com/Parad1se-one/R-HAPPO",
+  "scope": "Author-approved initial public release; manuscript and private administration files withheld",
+  "protected_payload": [
+    {
+      "directory": "data",
+      "files": 337,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "configs",
+      "files": 1,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "rhappo/configs/dags",
+      "files": 13,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "external",
+      "files": 453,
+      "status": "BYTE_IDENTICAL"
+    }
+  ],
+  "numerical_files_unchanged": 337,
+  "scientific_kernels_unchanged": 21,
+  "omitted_relocation_records": [
+    {
+      "source": "paper/aaai2027/aaai2027.bst",
+      "path": "paper/aaai2027.bst",
+      "source_sha256": "5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c",
+      "release_sha256": "5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/aaai2027.sty",
+      "path": "paper/aaai2027.sty",
+      "source_sha256": "01990f8d3716f8e39c5b28a7478f3ac6e28630d1161de6105a7217f5e7f60e43",
+      "release_sha256": "01990f8d3716f8e39c5b28a7478f3ac6e28630d1161de6105a7217f5e7f60e43",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/figures/continuous_control_returns.png",
+      "path": "paper/figures/continuous_control_returns.png",
+      "source_sha256": "e8641eb0d61a8ea0aa9a1351418106e09843b0c0f6fdfa698f77d25ddd62c500",
+      "release_sha256": "e8641eb0d61a8ea0aa9a1351418106e09843b0c0f6fdfa698f77d25ddd62c500",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/figures/exactness_and_dag_boundary.png",
+      "path": "paper/figures/exactness_and_dag_boundary.png",
+      "source_sha256": "72abf104c83bb63aa0fa7fc172d5d435705c1947eddad459686a28dd7d52165a",
+      "release_sha256": "72abf104c83bb63aa0fa7fc172d5d435705c1947eddad459686a28dd7d52165a",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/figures/rhappo_method_schematic.png",
+      "path": "paper/figures/rhappo_method_schematic.png",
+      "source_sha256": "7af151bde6984b8ae27505985d0192022c63f3608169ca8f6a6980c5a893a801",
+      "release_sha256": "7af151bde6984b8ae27505985d0192022c63f3608169ca8f6a6980c5a893a801",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/figures/smac27m_primary_and_compositions.png",
+      "path": "paper/figures/smac27m_primary_and_compositions.png",
+      "source_sha256": "b574ecebf673a7c3804a19d7c9dc7f16c19ed70696042ae1508a3b597d619624",
+      "release_sha256": "b574ecebf673a7c3804a19d7c9dc7f16c19ed70696042ae1508a3b597d619624",
+      "byte_identical": "true"
+    },
+    {
+      "source": "paper/aaai2027/main.tex",
+      "path": "paper/main.tex",
+      "source_sha256": "042ce219e43acefadfdb69e506348fea74f4a1135ad414908d12cf957b995485",
+      "release_sha256": "1a9ed19a6bea6f7e8be64b2185b75b95ea9d036f2e61d1da4f04efbacddee097",
+      "byte_identical": "false"
+    },
+    {
+      "source": "paper/aaai2027/post_review.tex",
+      "path": "paper/post_review.tex",
+      "source_sha256": "bef68b1a95d1fa64a28079484b26dfc93532b64df2e279e5f5d3c30d1821e947",
+      "release_sha256": "9f0eabd4e10b3dc70fcb363df10c3a3eaf3647377b16eb3bea6a17f518f62cea",
+      "byte_identical": "false"
+    },
+    {
+      "source": "paper/aaai2027/supplement.tex",
+      "path": "paper/supplement.tex",
+      "source_sha256": "c3d5dda26f4a553aa02cd2189538c247b7478e8734456b471db19313d372c1ca",
+      "release_sha256": "5017ecb5630740a4d2cfe03e04e29f6b57f4c13cbd061cb4122d2cb1dca88a96",
+      "byte_identical": "false"
+    }
+  ],
+  "changed_or_added": [
+    {
+      "path": ".gitattributes",
+      "before_sha256": "14156fd4d07f44dc919d76d5177c590cf66585c2ec8df095d2b5b29e3fdca9d7",
+      "after_sha256": "f13c5c8b4ae69917896695600bb4b470176fbeee2d19a2e6f6f8d72f9608347f"
+    },
+    {
+      "path": ".gitignore",
+      "before_sha256": "8ac9dbc2950a58cd37446e170014f5309734e935189821bd563bbed8ecf05a7d",
+      "after_sha256": "4f39d0ada735b65bcf93423b48b41162e9e86ed7eecd04e32a5655321fc7edd3"
+    },
+    {
+      "path": "CITATION.cff",
+      "before_sha256": "f818a7447d6ea274652566f2cb3f8d396b9206ebb09deccd5a3a2de679615634",
+      "after_sha256": "33b1583f9d9932f951e5856334d5cfbb3596be1aadf9e42ba696637bbd6eac17"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "24dc1a44373b541899e56fd560bf62974031c83930548f9a0e96b3445290f8e9",
+      "after_sha256": "4eef9ae25b99288eb2be22e6820f410debe5edffa5d0616652131b885299f7a5"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "before_sha256": "9f3052816a31b0c905cd7eaf70707772128002e4de4b88d71ed0025619c278d9",
+      "after_sha256": "bed488318b7b430c9d17a5a1401a4b8b7cee6ca5a2902e3c813b955482e56696"
+    },
+    {
+      "path": "demo/evidence.json",
+      "before_sha256": "4fb1740140539c36511d14428a25db575fd57e468cf0842a8f4454cb2a7dd666",
+      "after_sha256": "51258ca7abed827546f213cb4d4aff7e56e39b1b288db5e6ef9303f9df3f9ce1"
+    },
+    {
+      "path": "demo/index.en.html",
+      "before_sha256": "bf0a91319cdbddf9803e4e776ac7946d224b98eb42e8866446aa34e002670e27",
+      "after_sha256": "a275845cc29c40f24dc92152854d778facd056e66fbf4bb2125392f4eb35cbdc"
+    },
+    {
+      "path": "demo/index.html",
+      "before_sha256": "c6681feb59cb80e1032b408fc18cb7984cebe978825c4aedd841b866444ea9c0",
+      "after_sha256": "bd5586087b901af7c773e59d5530e126783cfd23b2dce17e04ec9da827be1649"
+    },
+    {
+      "path": "docs/MAINTAINING.md",
+      "before_sha256": "326c46b22cb89f3fbe75feca905ee9d98bcc847752e807d3fc6c49bc1f7e7db4",
+      "after_sha256": "5812fe6830e7ce276068f1e7295d2e5f88f8a5c8815ed29a18cf318eca655fe9"
+    },
+    {
+      "path": "docs/PAPER_MAP.md",
+      "before_sha256": "c0bddd602aaf1d7fe254174b7f7871bc10960e4a571ac27bdbaabf6dfdea81ba",
+      "after_sha256": "a91de6b64a9f891dbf1a3e8bb5c43173c27eecce6851c8492ac7bc0336bd8302"
+    },
+    {
+      "path": "paper/aaai2027.bst",
+      "before_sha256": "5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/aaai2027.sty",
+      "before_sha256": "01990f8d3716f8e39c5b28a7478f3ac6e28630d1161de6105a7217f5e7f60e43",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/figures/continuous_control_returns.png",
+      "before_sha256": "e8641eb0d61a8ea0aa9a1351418106e09843b0c0f6fdfa698f77d25ddd62c500",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/figures/exactness_and_dag_boundary.png",
+      "before_sha256": "72abf104c83bb63aa0fa7fc172d5d435705c1947eddad459686a28dd7d52165a",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/figures/rhappo_method_schematic.png",
+      "before_sha256": "7af151bde6984b8ae27505985d0192022c63f3608169ca8f6a6980c5a893a801",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/figures/smac27m_primary_and_compositions.png",
+      "before_sha256": "b574ecebf673a7c3804a19d7c9dc7f16c19ed70696042ae1508a3b597d619624",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/main.pdf",
+      "before_sha256": "bdda5bd562b2ab1461e1b754544f7c59107a5cda116d7c016f8927d4c7d32d2d",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/main.tex",
+      "before_sha256": "1a9ed19a6bea6f7e8be64b2185b75b95ea9d036f2e61d1da4f04efbacddee097",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/post_review.tex",
+      "before_sha256": "9f0eabd4e10b3dc70fcb363df10c3a3eaf3647377b16eb3bea6a17f518f62cea",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/references.bib",
+      "before_sha256": "00df99199834a10f4dc26802bf4a05308f5edf6b32aac711bf3eb756f7f4b3fb",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/reproducibility_checklist.tex",
+      "before_sha256": "306fb38e8c7748438ab2e015de28eafccd3e495a3634b2547538eabeb15682dd",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/supplement.pdf",
+      "before_sha256": "2a3483f29abaed286cd8ddf97b0e01276a6ed9fdf82cad9609c3ee2f2d4d5776",
+      "after_sha256": null
+    },
+    {
+      "path": "paper/supplement.tex",
+      "before_sha256": "5017ecb5630740a4d2cfe03e04e29f6b57f4c13cbd061cb4122d2cb1dca88a96",
+      "after_sha256": null
+    },
+    {
+      "path": "provenance/paper_reference_labels.json",
+      "before_sha256": null,
+      "after_sha256": "a29c5c7fc135de6b560e5555161f6be201537b5d05116d4a9907b2388e71f24c"
+    },
+    {
+      "path": "provenance/protocols/E1_SHOWCASE_PROTOCOL.json",
+      "before_sha256": "f5f5fde5adb246e70a78952de62d3bc72b0e0e8099ac2bf9a6b27dc30aebc67a",
+      "after_sha256": "2874f0362601bfcda014bce3fe59715586c00efa42c560af1df4aff64171dc64"
+    },
+    {
+      "path": "provenance/release_scope.json",
+      "before_sha256": null,
+      "after_sha256": "6e6f466ecf1ea0c575c86acb7d1fe5a6de72fea6d16f7f15e7c89793e861f553"
+    },
+    {
+      "path": "provenance/relocation.csv",
+      "before_sha256": "3f41cdb0a402967fb61fb38c42e9804bf45a95c461c003ea7da052c70ca56932",
+      "after_sha256": "cb3563c8363f9cac33bc5f7983b76f02fb0869bbb9ca107d275e1311a61da3a6"
+    },
+    {
+      "path": "pyproject.toml",
+      "before_sha256": "be58eb061d75100d675acd1f9337df1bed21fb2b7cd0710361568520b8c871fd",
+      "after_sha256": "0eea7a4ad83eb568b6634c04358bcd2f242e3b139f11b61cab998ac466158476"
+    },
+    {
+      "path": "rhappo/__init__.py",
+      "before_sha256": "6ddef1a7bebd819f2a0c58c438bef6169cb91932e45530c859e82dcf492754ec",
+      "after_sha256": "a815643444011369e2964171ce480f2efc7e03ff497761f26ab0c09b49d5969c"
+    },
+    {
+      "path": "scripts/build_paper.py",
+      "before_sha256": "31ed41bde9889db626d7532d2742e81d0f35b7d5365dc8881e6e665b20114b8f",
+      "after_sha256": null
+    },
+    {
+      "path": "scripts/check_release.py",
+      "before_sha256": "31987067d278bfafbfe9302ec641d4a545858d16c46650b9d2d0cf82847f5a27",
+      "after_sha256": "41696604a333dc275ce13502e6ecb6dad859a92444ff0f3619279a5a711979b8"
+    },
+    {
+      "path": "tests/test_camera_ready_release.py",
+      "before_sha256": "5c8979d7cf72438841a948d597afee671aa70392925f9a19aeb450f78911f544",
+      "after_sha256": null
+    },
+    {
+      "path": "tests/test_code_data_release.py",
+      "before_sha256": null,
+      "after_sha256": "ca6de688425b8643c4f01a95926671c6a7e0ed6020ed970028c17a4480322749"
+    },
+    {
+      "path": "tests/test_paper_probe_values.py",
+      "before_sha256": "07afc09ac2f600bb69c4d843235702dfb3aeb93ad0f1f8de115305ba5c3159a5",
+      "after_sha256": null
+    },
+    {
+      "path": "tests/test_paper_references.py",
+      "before_sha256": "c143e62b4e8d26fdb97547e070a6226e929fbd6779b6fda8743b071b3319b415",
+      "after_sha256": "467c2fa9561c7a0a589fbcf6d3b093ce94f87f8c6a7209c6b0b9928be537c548"
+    },
+    {
+      "path": "tests/test_probe_display_contract.py",
+      "before_sha256": null,
+      "after_sha256": "b9931d17ff4db3ff81a761580482317c7ea8a2556486cfa934fd1e2372998449"
+    }
+  ],
+  "tests": "Manuscript-file checks replaced by public metadata, conditioning-reference and source-backed probe-display checks",
+  "history": "New initial commit; no previous Git history imported"
+}

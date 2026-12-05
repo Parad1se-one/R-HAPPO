@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the associated AAAI-27 paper."
+type: software
+title: "R-HAPPO: Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization"
+version: "1.0.0rc7"
+url: "https://github.com/Parad1se-one/R-HAPPO"
+repository-code: "https://github.com/Parad1se-one/R-HAPPO"
+license: MIT
+authors:
+  - {family-names: Wang, given-names: Linyi, email: wanglinyi@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  - {family-names: Qiu, given-names: Ziao, email: ziao.qiu@zju.edu.cn, affiliation: "School of Software Technology, Zhejiang University"}
+  - {family-names: Ma, given-names: Jia, email: 2432018@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  - {family-names: Zhang, given-names: Yichao, email: yichaozhang@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  - {family-names: Guan, given-names: Jihong, email: jhguan@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  - {family-names: Liu, given-names: Lingcheng, email: 2512055@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  - {family-names: Chen, given-names: Lingrui, email: lingchan@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+preferred-citation:
+  type: conference-paper
+  title: "Not Every Predecessor Matters: Ancestor-Conditioned Sequential Policy Optimization"
+  authors:
+    - {family-names: Wang, given-names: Linyi, email: wanglinyi@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+    - {family-names: Qiu, given-names: Ziao, email: ziao.qiu@zju.edu.cn, affiliation: "School of Software Technology, Zhejiang University"}
+    - {family-names: Ma, given-names: Jia, email: 2432018@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+    - {family-names: Zhang, given-names: Yichao, email: yichaozhang@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+    - {family-names: Guan, given-names: Jihong, email: jhguan@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+    - {family-names: Liu, given-names: Lingcheng, email: 2512055@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+    - {family-names: Chen, given-names: Lingrui, email: lingchan@tongji.edu.cn, affiliation: "School of Computer Science and Technology, Tongji University"}
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  status: accepted
+  url: "https://openreview.net/forum?id=HvrqG8mKZY"

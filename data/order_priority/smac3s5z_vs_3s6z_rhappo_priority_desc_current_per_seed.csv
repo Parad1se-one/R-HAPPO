@@ -1,0 +1,6 @@
+variant,seed,manifest_state,assigned_gpu,last_step,completion_pct,n_eval_points,latest_eval_win_rate,seed_last10_median,seed_last10_mean,best_eval_win_rate
+rhappo_priority_desc,1,done,3,9993600,0.99936,1041,0.0,0.0,0.0,0.0
+rhappo_priority_desc,2,done,5,9993600,0.99936,1041,0.1,0.125,0.12701219512195122,0.325
+rhappo_priority_desc,3,done,7,9993600,0.99936,1041,0.075,0.025,0.025,0.075
+rhappo_priority_desc,4,done,0,9993600,0.99936,1041,0.1,0.1125,0.12000000000000002,0.325
+rhappo_priority_desc,5,done,4,9993600,0.99936,1041,0.2,0.2875,0.27,0.5365853658536586

@@ -1,0 +1,8 @@
+{
+  "method": "rhappo",
+  "seed": 0,
+  "total_env_steps": 200000,
+  "run_dir": "run_data/rhappo_seed0",
+  "diagnostics": "diagnostics_rhappo_random_topo_seed0.csv",
+  "dag_path": "forest_happo/configs/dags/toy_rf_tree7.yaml"
+}

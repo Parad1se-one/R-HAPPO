@@ -1,0 +1,61 @@
+n_agents: 27
+trainable: true
+topological_order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+metadata:
+  task: 27m_vs_30m
+  env: smac
+  partition: 3x9_wide
+  description: "Three independent wide 9-agent stars for SMAC 27m_vs_30m."
+edges:
+  - [0, 1]
+  - [0, 2]
+  - [0, 3]
+  - [0, 4]
+  - [0, 5]
+  - [0, 6]
+  - [0, 7]
+  - [0, 8]
+  - [9, 10]
+  - [9, 11]
+  - [9, 12]
+  - [9, 13]
+  - [9, 14]
+  - [9, 15]
+  - [9, 16]
+  - [9, 17]
+  - [18, 19]
+  - [18, 20]
+  - [18, 21]
+  - [18, 22]
+  - [18, 23]
+  - [18, 24]
+  - [18, 25]
+  - [18, 26]
+agent_names:
+  - agent_0
+  - agent_1
+  - agent_2
+  - agent_3
+  - agent_4
+  - agent_5
+  - agent_6
+  - agent_7
+  - agent_8
+  - agent_9
+  - agent_10
+  - agent_11
+  - agent_12
+  - agent_13
+  - agent_14
+  - agent_15
+  - agent_16
+  - agent_17
+  - agent_18
+  - agent_19
+  - agent_20
+  - agent_21
+  - agent_22
+  - agent_23
+  - agent_24
+  - agent_25
+  - agent_26

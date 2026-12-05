@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/jidiai/GRF_MARL",
+  "commit": "6cf67a509dc204f5f413adaa57619652580c80f1",
+  "source_observed_utc": "2026-10-30T02:31:03.233698+00:00",
+  "snapshot_sha256": "b2eeab27a82fffee5c053cece419bacca60fbb65ff7764c14f6169cefd334fcd",
+  "base_files": [
+    {
+      "path": "light_malib/algorithm/mappo/loss.py",
+      "git_blob": "ad2b6e1f359de08b568cfc122a23747836a15317",
+      "sha256": "00ed50376f0884ced7c3d593b86c0642d6a21a26d0dac081e59eab28b4fd66a6"
+    },
+    {
+      "path": "light_malib/envs/gr_football/env.py",
+      "git_blob": "2a1976f733c72a8164384f91d3e0efc87a005200",
+      "sha256": "18a7f3cdf1046142798fd5a0909eaa753703880fc1fff9cbecb59a692c97af8b"
+    },
+    {
+      "path": "light_malib/envs/gr_football/stats_basic.py",
+      "git_blob": "fd8b7769e590f461fa26c5ad987fa233ae032249",
+      "sha256": "e8005f6e5365dda3973779ce4362e5e396e8fd51e65d5d8e874c5ed148d52c97"
+    }
+  ],
+  "overlays": [
+    {
+      "path": "light_malib/algorithm/mappo/loss.py",
+      "source_sha256": "c31d10c8b98a26c0e858d86503ae1509868acf612151d95566a279146f9ac5dc",
+      "sha256": "121b3676bd9e516631a4ec7a9a172899e169f77427371e1a0dd03c148a42becd"
+    }
+  ],
+  "runtime_assets": [
+    {
+      "path": "light_malib/trained_models/gr_football/11_vs_11/built_in/desc.pkl",
+      "git_blob": "972c81499c3fb069fc79c80c7a28ea01033aaa8e",
+      "bytes": 31902,
+      "purpose": "Built-in opponent policy descriptor required by the benchmark template; never unpickled during preparation."
+    }
+  ]
+}

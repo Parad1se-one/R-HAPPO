@@ -1,0 +1,22 @@
+n_agents: 10
+agent_names:
+  - left_back
+  - left_center_back
+  - right_center_back
+  - right_back
+  - left_mid_support
+  - right_mid_support
+  - central_progressor
+  - left_mid_carrier
+  - right_mid_wide
+  - center_forward
+edges:
+  - [7, 6]
+  - [7, 8]
+  - [6, 9]
+  - [6, 4]
+  - [6, 5]
+  - [4, 1]
+  - [4, 0]
+  - [5, 2]
+  - [5, 3]

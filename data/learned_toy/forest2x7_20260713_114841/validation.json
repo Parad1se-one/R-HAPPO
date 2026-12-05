@@ -1,0 +1,80 @@
+{
+  "valid": true,
+  "expected_steps": 200000,
+  "graph_type": "forest2x7",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "runs": 20,
+  "checks": [
+    {
+      "seed": 0,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 1,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 2,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 3,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 4,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 5,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 6,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 7,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 8,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    },
+    {
+      "seed": 9,
+      "diagnostic_steps": 20,
+      "last_step": 200000,
+      "paired_orders_identical": true
+    }
+  ]
+}

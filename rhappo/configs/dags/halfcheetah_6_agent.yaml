@@ -1,0 +1,20 @@
+n_agents: 6
+trainable: true
+agent_names:
+  - bfoot
+  - bshin
+  - bthigh
+  - ffoot
+  - fshin
+  - fthigh
+topological_order: [0, 1, 2, 3, 4, 5]
+edges:
+  - [0, 1]
+  - [1, 2]
+  - [2, 3]
+  - [3, 4]
+  - [4, 5]
+metadata:
+  scenario: HalfCheetah-v2
+  agent_conf: 6x1
+  partition: default

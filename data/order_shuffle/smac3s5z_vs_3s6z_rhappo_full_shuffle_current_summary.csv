@@ -1,0 +1,2 @@
+variant,n_seeds,done_seeds,min_last_step,max_last_step,iqm,ci_low,ci_high,mean,std,pretty,values
+rhappo_full_shuffle,5,5,9993600,9993600,0.1416666666666667,0.0,0.5916666666666667,0.22249999999999998,0.27775888824662304,"0.142 [0.000, 0.592]",0.000/0.000/0.400/0.688/0.025

@@ -1,0 +1,2507 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "data/continuous_control_endpoint_summary.csv",
+      "sha256": "b581000c7f6217fb4e898fe0aa52137c562a7a5c8e73e95dc99fa2faa94b1d8a",
+      "source_path": "camera_ready/figures/continuous_control_endpoint_summary.csv",
+      "source_sha256": "b581000c7f6217fb4e898fe0aa52137c562a7a5c8e73e95dc99fa2faa94b1d8a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/evaluation_protocol/iqm_summary.csv",
+      "sha256": "0d68babb2af4259c4d230a7d4827a4f06fc6aac75782ea5d39cbfbc71fbeb9a7",
+      "source_path": "paper_data/evaluation_protocol/iqm_summary.csv",
+      "source_sha256": "f7de5c31f09a68f4168d084be7400452dacace740a291b71774843dc2aa782e0",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "data/evaluation_protocol/probability_of_improvement.csv",
+      "sha256": "375ad3ea263b630815bce154cb1cdaf02a64ea428b8a2671016a3a9ad3d6a587",
+      "source_path": "paper_data/evaluation_protocol/probability_of_improvement.csv",
+      "source_sha256": "375ad3ea263b630815bce154cb1cdaf02a64ea428b8a2671016a3a9ad3d6a587",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/evaluation_protocol/smac27m_clip_happo_vs_r_clip_happo_performance_profile.csv",
+      "sha256": "4ce3a0f99daf17494064a39e87182e3537e731e7a5be481d0b4f1b658d8d9ae0",
+      "source_path": "paper_data/evaluation_protocol/smac27m_clip_happo_vs_r_clip_happo_performance_profile.csv",
+      "source_sha256": "4ce3a0f99daf17494064a39e87182e3537e731e7a5be481d0b4f1b658d8d9ae0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/evaluation_protocol/smac27m_happo_vs_rhappo_performance_profile.csv",
+      "sha256": "a573bf68fdcf888d77e9984df8fd92ec584c2e2611dcfb482b68e4e1da22f41f",
+      "source_path": "paper_data/evaluation_protocol/smac27m_happo_vs_rhappo_performance_profile.csv",
+      "source_sha256": "a573bf68fdcf888d77e9984df8fd92ec584c2e2611dcfb482b68e4e1da22f41f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/evaluation_protocol/smac3s5z_happo_vs_rhappo_performance_profile.csv",
+      "sha256": "767e6934786cdbdd3b5bf11085494f8d1d6ee872c6141b778a392af36ffd5ea4",
+      "source_path": "paper_data/evaluation_protocol/smac3s5z_happo_vs_rhappo_performance_profile.csv",
+      "source_sha256": "767e6934786cdbdd3b5bf11085494f8d1d6ee872c6141b778a392af36ffd5ea4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/exact_dag_exhaustive_audit.json",
+      "sha256": "54e59259bca45bd5b5d18e64bbc16e776942e4e1744dbd2ad978aa4c58656aa9",
+      "source_path": "paper_data/exact_dag_exhaustive_audit.json",
+      "source_sha256": "54e59259bca45bd5b5d18e64bbc16e776942e4e1744dbd2ad978aa4c58656aa9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/checkpoint_diagnostics.csv",
+      "sha256": "eedc3d1ac7e1e1c8159d73c388e14e1daf0443cfe0bffaf44d7608cb71425f68",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/checkpoint_diagnostics.csv",
+      "source_sha256": "eedc3d1ac7e1e1c8159d73c388e14e1daf0443cfe0bffaf44d7608cb71425f68",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/diagnostic_summary.csv",
+      "sha256": "07f58e7855d5d75cb055291f6a44e38f527399f4516c585510719d5084494e50",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/diagnostic_summary.csv",
+      "source_sha256": "07f58e7855d5d75cb055291f6a44e38f527399f4516c585510719d5084494e50",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/exact_source_summary.csv",
+      "sha256": "d8d4b7e5fc21e162ad50f7eb2ec7e43f85888cb3326f0af26f0d39cd030f7d05",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/exact_source_summary.csv",
+      "source_sha256": "d8d4b7e5fc21e162ad50f7eb2ec7e43f85888cb3326f0af26f0d39cd030f7d05",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/paired_comparisons.csv",
+      "sha256": "fbe64348edf9c725d65161d49463e411ffe9b4550c2e46b0d0545159368297f6",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/paired_comparisons.csv",
+      "source_sha256": "fbe64348edf9c725d65161d49463e411ffe9b4550c2e46b0d0545159368297f6",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/per_seed_endpoints.csv",
+      "sha256": "cc7592cc6d66d781b924b4ef5f25b8c0c28c3ef268d9737b0e36471782e09d20",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/per_seed_endpoints.csv",
+      "source_sha256": "cc7592cc6d66d781b924b4ef5f25b8c0c28c3ef268d9737b0e36471782e09d20",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/per_seed_evaluations.csv",
+      "sha256": "51fd1a3eb2f8acc493d1dbf96c644d494062f115a9c08256a9c7b5c029c9589f",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/per_seed_evaluations.csv",
+      "source_sha256": "51fd1a3eb2f8acc493d1dbf96c644d494062f115a9c08256a9c7b5c029c9589f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/per_seed_paired_differences.csv",
+      "sha256": "10d942be995f0d3d08c612a459bfd1ba2cca665d8a22c8a383ddab20045315f5",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/per_seed_paired_differences.csv",
+      "source_sha256": "10d942be995f0d3d08c612a459bfd1ba2cca665d8a22c8a383ddab20045315f5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/coparent/training_config.json",
+      "sha256": "977b97f803b84779eda292cd806bd08b5402d9d472832e37670446d7cdf74831",
+      "source_path": "paper_data/post_review/e4_coparent_20261029_115637/training_config.json",
+      "source_sha256": "977b97f803b84779eda292cd806bd08b5402d9d472832e37670446d7cdf74831",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/football/corrected_endpoints.csv",
+      "sha256": "29a1edc2a2b3ce46a9d342ba64c397e9b040621f2831e736db618f37a20c1e40",
+      "source_path": "paper_data/post_review/grf_archive_audit_20261030/corrected_endpoints.csv",
+      "source_sha256": "29a1edc2a2b3ce46a9d342ba64c397e9b040621f2831e736db618f37a20c1e40",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/football/scientific_configurations.json",
+      "sha256": "1dcb6e46fea05664ebfd60e6e91dd91725fbba16288800a1e04636c900e5df81",
+      "source_path": "paper_data/post_review/grf_archive_audit_20261030/scientific_configurations.json",
+      "source_sha256": "1dcb6e46fea05664ebfd60e6e91dd91725fbba16288800a1e04636c900e5df81",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/football/win_evaluations.csv",
+      "sha256": "5b76365a7d71e3678afa46b0f71a0828ab37c56bdaac22cd8e41557b937ea709",
+      "source_path": "paper_data/post_review/grf_archive_audit_20261030/win_evaluations.csv",
+      "source_sha256": "5b76365a7d71e3678afa46b0f71a0828ab37c56bdaac22cd8e41557b937ea709",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_factorial/factorial_cells.csv",
+      "sha256": "71028e2d168888065dba95c6d658b5b6f45adf1e42b1bd379422909ae6bca7bc",
+      "source_path": "paper_data/post_review/e2_factorial_v1/factorial_cells.csv",
+      "source_sha256": "71028e2d168888065dba95c6d658b5b6f45adf1e42b1bd379422909ae6bca7bc",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_factorial/factorial_interactions.csv",
+      "sha256": "4e2c89cad0ed43b45e16fed9ad42a6fb7d8cfce62a7ec2bbf83defaafc880794",
+      "source_path": "paper_data/post_review/e2_factorial_v1/factorial_interactions.csv",
+      "source_sha256": "4e2c89cad0ed43b45e16fed9ad42a6fb7d8cfce62a7ec2bbf83defaafc880794",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_factorial/factorial_outer_fits.csv",
+      "sha256": "e6af97b26e659d60a6a4f30d14dbcf0ebc95778b91190605ee6a73f28370c1fd",
+      "source_path": "paper_data/post_review/e2_factorial_v1/factorial_outer_fits.csv",
+      "source_sha256": "e6af97b26e659d60a6a4f30d14dbcf0ebc95778b91190605ee6a73f28370c1fd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_factorial/paired_mse_covariance_effects.csv",
+      "sha256": "a9d8afa978fcb954cc5a049d2f70d8912b8fe1017e0e3b8e07b34fa654dfbac6",
+      "source_path": "paper_data/post_review/e2_factorial_v1/paired_mse_covariance_effects.csv",
+      "source_sha256": "a9d8afa978fcb954cc5a049d2f70d8912b8fe1017e0e3b8e07b34fa654dfbac6",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_stress/factorial_cells.csv",
+      "sha256": "fd767fb96e15299d37b805139cc2949653cc8c5baeebf34254515741d20afbad",
+      "source_path": "paper_data/post_review/e2_factorial_fixed_rms_stress/factorial_cells.csv",
+      "source_sha256": "fd767fb96e15299d37b805139cc2949653cc8c5baeebf34254515741d20afbad",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_stress/factorial_interactions.csv",
+      "sha256": "100ba1754ac337e66c0239f419d9734bb5a23ad954264ee20d214f8cdebc2ad2",
+      "source_path": "paper_data/post_review/e2_factorial_fixed_rms_stress/factorial_interactions.csv",
+      "source_sha256": "100ba1754ac337e66c0239f419d9734bb5a23ad954264ee20d214f8cdebc2ad2",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_stress/factorial_outer_fits.csv",
+      "sha256": "36a22ff96598b48c69913ec9c86ed5e6eb082359310ed95e02377df32dd55238",
+      "source_path": "paper_data/post_review/e2_factorial_fixed_rms_stress/factorial_outer_fits.csv",
+      "source_sha256": "36a22ff96598b48c69913ec9c86ed5e6eb082359310ed95e02377df32dd55238",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/gap_stress/paired_mse_covariance_effects.csv",
+      "sha256": "59cb814038b237c0df658b94b65e82edf02967a72d121b5ea245e4e715f7624b",
+      "source_path": "paper_data/post_review/e2_factorial_fixed_rms_stress/paired_mse_covariance_effects.csv",
+      "source_sha256": "59cb814038b237c0df658b94b65e82edf02967a72d121b5ea245e4e715f7624b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/all_graph_audit.csv",
+      "sha256": "116f406d95fa7a8e369ea57fce80ff0b81f053411507656fdff411bd4a17f89c",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/all_graph_audit.csv",
+      "source_sha256": "116f406d95fa7a8e369ea57fce80ff0b81f053411507656fdff411bd4a17f89c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/all_stage_sensitivity.csv",
+      "sha256": "ca97095693d05144899211da6a94764116df496a5e3864b9e275189c801e8d8f",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/all_stage_sensitivity.csv",
+      "source_sha256": "ca97095693d05144899211da6a94764116df496a5e3864b9e275189c801e8d8f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/arm_means.csv",
+      "sha256": "e6364cc8799723442588c24f2e099982c5ef98b325acb631997aaaeea4153c20",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/arm_means.csv",
+      "source_sha256": "e6364cc8799723442588c24f2e099982c5ef98b325acb631997aaaeea4153c20",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/graph_audit_policies.npz",
+      "sha256": "a1b9003b5a6132b7ebce4b9f904de3d964eb92b6f7db0b07a8d33aa6b7dcfed8",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/graph_audit_policies.npz",
+      "source_sha256": "a1b9003b5a6132b7ebce4b9f904de3d964eb92b6f7db0b07a8d33aa6b7dcfed8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/paired_results.csv",
+      "sha256": "185c36ea6749d083bdf8b3e3235beec8d888d5f28f98cbcea0daad707e9b3b85",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/paired_results.csv",
+      "source_sha256": "185c36ea6749d083bdf8b3e3235beec8d888d5f28f98cbcea0daad707e9b3b85",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_errors/per_seed_endpoints.csv",
+      "sha256": "45c8b2fa1f854863e7360b12e95be8d3fda69677b2c1c733b3a9bbad3bbc0180",
+      "source_path": "paper_data/post_review/e5_robustness_20261029_v1/per_seed_endpoints.csv",
+      "source_sha256": "45c8b2fa1f854863e7360b12e95be8d3fda69677b2c1c733b3a9bbad3bbc0180",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_shapes/per_seed_endpoints.csv",
+      "sha256": "c3518b85e8d844ba9677c9aa216bc0d0f1e2bf55cac279673f229ceaaac12081",
+      "source_path": "paper_data/post_review/graph_shape_endpoint_audit_20261026/per_seed_endpoints.csv",
+      "source_sha256": "c3518b85e8d844ba9677c9aa216bc0d0f1e2bf55cac279673f229ceaaac12081",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/graph_shapes/reproduced_table6.csv",
+      "sha256": "b01c7a9d2c3b2efe8c00a3d8710ffd1c76ced280571973c206e3b6c5e9a9f7b1",
+      "source_path": "paper_data/post_review/graph_shape_endpoint_audit_20261026/reproduced_table6.csv",
+      "source_sha256": "b01c7a9d2c3b2efe8c00a3d8710ffd1c76ced280571973c206e3b6c5e9a9f7b1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/mainmap_masks/descriptive_stage_summary.csv",
+      "sha256": "0e7d78e2f83bf1b586103a782cd33ea59ab0a3ec8ddd035da2d5713bdccc2c87",
+      "source_path": "paper_data/post_review/e1_interim_20261029_v1/descriptive_stage_summary.csv",
+      "source_sha256": "0e7d78e2f83bf1b586103a782cd33ea59ab0a3ec8ddd035da2d5713bdccc2c87",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/mainmap_masks/paired_training_endpoints.csv",
+      "sha256": "c0fbe9a67a6396848dd9db52f112e624a00544689bfa44c0dcfe66d0b305b5c8",
+      "source_path": "paper_data/post_review/e1_interim_20261029_v1/paired_training_endpoints.csv",
+      "source_sha256": "c0fbe9a67a6396848dd9db52f112e624a00544689bfa44c0dcfe66d0b305b5c8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/mainmap_masks/per_candidate_diagnostics.csv",
+      "sha256": "213a2b9bc379b89bdbc3cc3ae48399215efba904aa4d6675e841ba645f6e43f7",
+      "source_path": "paper_data/post_review/e1_interim_20261029_v1/per_candidate_diagnostics.csv",
+      "source_sha256": "213a2b9bc379b89bdbc3cc3ae48399215efba904aa4d6675e841ba645f6e43f7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/extended/mainmap_masks/per_seed_checkpoint_diagnostics.csv",
+      "sha256": "b60a194229cc60abbcb09fcebae319f177a2ba5adc57c8cc7b6f8d873c85c06a",
+      "source_path": "paper_data/post_review/e1_interim_20261029_v1/per_seed_checkpoint_diagnostics.csv",
+      "source_sha256": "b60a194229cc60abbcb09fcebae319f177a2ba5adc57c8cc7b6f8d873c85c06a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis/diagnostics_per_seed.csv",
+      "sha256": "69b3b62806155168b595b9de52757cce52081a1d7766d8ccbf091e7cdfa74f53",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis/diagnostics_per_seed.csv",
+      "source_sha256": "69b3b62806155168b595b9de52757cce52081a1d7766d8ccbf091e7cdfa74f53",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis/evaluation_curves.csv",
+      "sha256": "28d92d0767319cdb2a55f435ec5301ff20d91a9fdd1587fd8df27f907a4516d3",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis/evaluation_curves.csv",
+      "source_sha256": "28d92d0767319cdb2a55f435ec5301ff20d91a9fdd1587fd8df27f907a4516d3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis/per_seed.csv",
+      "sha256": "29e54a03f7a72fc479085e26a6fc3716a000f5f452f9e474e8e586fb43c945ea",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis/per_seed.csv",
+      "source_sha256": "29e54a03f7a72fc479085e26a6fc3716a000f5f452f9e474e8e586fb43c945ea",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis/rf_forest2x7_learned.png",
+      "sha256": "048db9714dd77cdd1e797f5a790e836695db0d2b3076bd4a874145bb988a0c2a",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis/rf_forest2x7_learned.png",
+      "source_sha256": "048db9714dd77cdd1e797f5a790e836695db0d2b3076bd4a874145bb988a0c2a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis/summary.json",
+      "sha256": "a32d01b74cf1f7c7918755c15be1c47ae50d0e5274605abd6ebacfca59c29ec0",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis/summary.json",
+      "source_sha256": "a32d01b74cf1f7c7918755c15be1c47ae50d0e5274605abd6ebacfca59c29ec0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/diagnostics_per_seed.csv",
+      "sha256": "69b3b62806155168b595b9de52757cce52081a1d7766d8ccbf091e7cdfa74f53",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/diagnostics_per_seed.csv",
+      "source_sha256": "69b3b62806155168b595b9de52757cce52081a1d7766d8ccbf091e7cdfa74f53",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/evaluation_curves.csv",
+      "sha256": "28d92d0767319cdb2a55f435ec5301ff20d91a9fdd1587fd8df27f907a4516d3",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/evaluation_curves.csv",
+      "source_sha256": "28d92d0767319cdb2a55f435ec5301ff20d91a9fdd1587fd8df27f907a4516d3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/per_seed.csv",
+      "sha256": "3fdfb71bb10f0c9ea848878cc56ce858f22c87019372478bf5026f113ce704b4",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/per_seed.csv",
+      "source_sha256": "3fdfb71bb10f0c9ea848878cc56ce858f22c87019372478bf5026f113ce704b4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/rf_forest2x7_learned.png",
+      "sha256": "048db9714dd77cdd1e797f5a790e836695db0d2b3076bd4a874145bb988a0c2a",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/rf_forest2x7_learned.png",
+      "source_sha256": "048db9714dd77cdd1e797f5a790e836695db0d2b3076bd4a874145bb988a0c2a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/summary.json",
+      "sha256": "9ee73777d526ae3257a56fc245d05b40bc475aa9f5c21de6a8cf63b1c2b333b3",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/analysis_original_rliable/summary.json",
+      "source_sha256": "9ee73777d526ae3257a56fc245d05b40bc475aa9f5c21de6a8cf63b1c2b333b3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/controller.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/controller.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed0.csv",
+      "sha256": "5d5bc8a26718ec262e41e19b260a0aa1c242d71faf70388985b861e2ad970981",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed0.csv",
+      "source_sha256": "5d5bc8a26718ec262e41e19b260a0aa1c242d71faf70388985b861e2ad970981",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed1.csv",
+      "sha256": "e5edbf77c952785df329df34f281818ab503413b6ae416e1ebc3fe3418a7244d",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed1.csv",
+      "source_sha256": "e5edbf77c952785df329df34f281818ab503413b6ae416e1ebc3fe3418a7244d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed2.csv",
+      "sha256": "bbd9815f11e1605bc41fb7be30bc6b3b67009683045102c945dbded1990ecda8",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed2.csv",
+      "source_sha256": "bbd9815f11e1605bc41fb7be30bc6b3b67009683045102c945dbded1990ecda8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed3.csv",
+      "sha256": "d0883da2e565bb2577ab7f0e502280929c160cf68a7992558d3c2698dd85efbb",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed3.csv",
+      "source_sha256": "d0883da2e565bb2577ab7f0e502280929c160cf68a7992558d3c2698dd85efbb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed4.csv",
+      "sha256": "502a975884696e095fe7e4cd08fba1f3a19da5d39acf2a9e15600a1f56b1f76e",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed4.csv",
+      "source_sha256": "502a975884696e095fe7e4cd08fba1f3a19da5d39acf2a9e15600a1f56b1f76e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed5.csv",
+      "sha256": "1b648186ddea50dd66e1a4fe743d702670699e57ed699b0e15af172459cc3ea8",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed5.csv",
+      "source_sha256": "1b648186ddea50dd66e1a4fe743d702670699e57ed699b0e15af172459cc3ea8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed6.csv",
+      "sha256": "c766602bd7aff3a792727d2190ab01c1faeb69b58612e0192f48465c21179bd4",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed6.csv",
+      "source_sha256": "c766602bd7aff3a792727d2190ab01c1faeb69b58612e0192f48465c21179bd4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed7.csv",
+      "sha256": "3d01f6c3dd60afd8980446bfbefaba5e30be1ac26eb4a0f3b253e65384d3903c",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed7.csv",
+      "source_sha256": "3d01f6c3dd60afd8980446bfbefaba5e30be1ac26eb4a0f3b253e65384d3903c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed8.csv",
+      "sha256": "dc77b27ee79f7332239b7d43befd0cb98e56b41b1b89fe4495c6c791fbc3fd88",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed8.csv",
+      "source_sha256": "dc77b27ee79f7332239b7d43befd0cb98e56b41b1b89fe4495c6c791fbc3fd88",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed9.csv",
+      "sha256": "4cae57bc769b626ad234ab38899febd90f515bf7215891e192162e2793b7bcdd",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_happo_random_topo_seed9.csv",
+      "source_sha256": "4cae57bc769b626ad234ab38899febd90f515bf7215891e192162e2793b7bcdd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed0.csv",
+      "sha256": "96096b4a15a4ddbea3b44345ca5b9b98b20fa06aedb614b4ed18127b7303cf25",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed0.csv",
+      "source_sha256": "96096b4a15a4ddbea3b44345ca5b9b98b20fa06aedb614b4ed18127b7303cf25",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed1.csv",
+      "sha256": "bc392670e92dac9a1c464a29a5af3aa045e9affbfe63702195d13913f269f129",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed1.csv",
+      "source_sha256": "bc392670e92dac9a1c464a29a5af3aa045e9affbfe63702195d13913f269f129",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed2.csv",
+      "sha256": "0b3bcdb7a3e692095365ad5b20cd55707584d949532be035b1750a6b96bbcfcf",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed2.csv",
+      "source_sha256": "0b3bcdb7a3e692095365ad5b20cd55707584d949532be035b1750a6b96bbcfcf",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed3.csv",
+      "sha256": "08c3f0e9d7adc029432c6356043bb4fefa5d55390cc924daf5ef8a15189e06ba",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed3.csv",
+      "source_sha256": "08c3f0e9d7adc029432c6356043bb4fefa5d55390cc924daf5ef8a15189e06ba",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed4.csv",
+      "sha256": "03a54a86492c83afe0aed07610ddf8d56963304cb44b69c5342d5544e15f70bb",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed4.csv",
+      "source_sha256": "03a54a86492c83afe0aed07610ddf8d56963304cb44b69c5342d5544e15f70bb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed5.csv",
+      "sha256": "f1f3bfdbee386285d3fd4ff3a25cea83fbf377a6bef1d1cd0d56705d573ccbac",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed5.csv",
+      "source_sha256": "f1f3bfdbee386285d3fd4ff3a25cea83fbf377a6bef1d1cd0d56705d573ccbac",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed6.csv",
+      "sha256": "43efdd38fd659e4f18e133395def5ef09ad5ac829c9669746fb6eae64c5be91b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed6.csv",
+      "source_sha256": "43efdd38fd659e4f18e133395def5ef09ad5ac829c9669746fb6eae64c5be91b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed7.csv",
+      "sha256": "6913f1ab4a6e84d5c5d1c4e681ee30a04e0e49225bc628f754006d5577dccc7d",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed7.csv",
+      "source_sha256": "6913f1ab4a6e84d5c5d1c4e681ee30a04e0e49225bc628f754006d5577dccc7d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed8.csv",
+      "sha256": "4106337b6462c5ee4f07612f485b4040c2fcaf3ffb92724d93376cea4b7bc3d7",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed8.csv",
+      "source_sha256": "4106337b6462c5ee4f07612f485b4040c2fcaf3ffb92724d93376cea4b7bc3d7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed9.csv",
+      "sha256": "543d9310c545fe5f3de7329be6e71f6f191ad4e80c76e3f03c056127af8fa139",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/diagnostics_rhappo_random_topo_seed9.csv",
+      "source_sha256": "543d9310c545fe5f3de7329be6e71f6f191ad4e80c76e3f03c056127af8fa139",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/environment_freeze.txt",
+      "sha256": "cd0bbabd4bc0b8bff3c38e7ac50259a50bd3bd7f54bf108bf900cdf7e46a779f",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/environment_freeze.txt",
+      "source_sha256": "cd0bbabd4bc0b8bff3c38e7ac50259a50bd3bd7f54bf108bf900cdf7e46a779f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/launch_manifest.tsv",
+      "sha256": "d6b998bed2770734ff3a6b8ab7a59a79c56a0be5e70a03f3ba1ad22d5ac09c75",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/launch_manifest.tsv",
+      "source_sha256": "d6b998bed2770734ff3a6b8ab7a59a79c56a0be5e70a03f3ba1ad22d5ac09c75",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/launch_protocol.json",
+      "sha256": "9976496df88959d62a3f82d837aa914a4757c431c215746670188b6517f870f1",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/launch_protocol.json",
+      "source_sha256": "9976496df88959d62a3f82d837aa914a4757c431c215746670188b6517f870f1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed0.log",
+      "sha256": "e69556dc027a57c5bfd09ec618914648f14d439b4ce4a748aa8e1d78d14749da",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed0.log",
+      "source_sha256": "e69556dc027a57c5bfd09ec618914648f14d439b4ce4a748aa8e1d78d14749da",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed1.log",
+      "sha256": "6ed46126431859708f236bdf9bd65752b43dba245195d6b2273152881054e37d",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed1.log",
+      "source_sha256": "6ed46126431859708f236bdf9bd65752b43dba245195d6b2273152881054e37d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed2.log",
+      "sha256": "4cee4ec0fc9eb15a84cef172679efd779dd7b72515ae6c2b12081cc8ff76cc64",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed2.log",
+      "source_sha256": "4cee4ec0fc9eb15a84cef172679efd779dd7b72515ae6c2b12081cc8ff76cc64",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed3.log",
+      "sha256": "3b9c0e8bdb15c30c08660430997829cf5d1f57717a3a90fe376c466e07238a2b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed3.log",
+      "source_sha256": "3b9c0e8bdb15c30c08660430997829cf5d1f57717a3a90fe376c466e07238a2b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed4.log",
+      "sha256": "6ccf3abe2d122ca64bc70669d5089c2440cb43e6c5d2d2982f4f5db72978b033",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed4.log",
+      "source_sha256": "6ccf3abe2d122ca64bc70669d5089c2440cb43e6c5d2d2982f4f5db72978b033",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed5.log",
+      "sha256": "9d51502e0e600237057929809bee41d668ea63e0e2e8454ac93d104047b7d3ba",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed5.log",
+      "source_sha256": "9d51502e0e600237057929809bee41d668ea63e0e2e8454ac93d104047b7d3ba",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed6.log",
+      "sha256": "4b54e391a852d97855663c64e8f5d15f3d866aab0b17817691156702fc6b2b01",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed6.log",
+      "source_sha256": "4b54e391a852d97855663c64e8f5d15f3d866aab0b17817691156702fc6b2b01",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed7.log",
+      "sha256": "2d9af2c4f9a34abcae99b83ad08ea2b1910b3b6e51bea1edae6c1d0945b469be",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed7.log",
+      "source_sha256": "2d9af2c4f9a34abcae99b83ad08ea2b1910b3b6e51bea1edae6c1d0945b469be",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed8.log",
+      "sha256": "45dcedaa2aec21e5f63e2983dda82e048692133bdf5471c6e309e3afb33b8967",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed8.log",
+      "source_sha256": "45dcedaa2aec21e5f63e2983dda82e048692133bdf5471c6e309e3afb33b8967",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/happo_seed9.log",
+      "sha256": "2a66c71ecf8901dd1b088f2faeed325106108ad9e4c83b65f8a6cf62a05dd1a9",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/happo_seed9.log",
+      "source_sha256": "2a66c71ecf8901dd1b088f2faeed325106108ad9e4c83b65f8a6cf62a05dd1a9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed0.log",
+      "sha256": "13808f88393f88b7e08aa63a614ae7665f337e084f1188fad87ae3ede84069cb",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed0.log",
+      "source_sha256": "13808f88393f88b7e08aa63a614ae7665f337e084f1188fad87ae3ede84069cb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed1.log",
+      "sha256": "632de4bff80d25f1bf206273f82cef11151e05e104d67b26b0dc756d3555dbfc",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed1.log",
+      "source_sha256": "632de4bff80d25f1bf206273f82cef11151e05e104d67b26b0dc756d3555dbfc",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed2.log",
+      "sha256": "1bf64d27013347b91ee3b7a2179024c366421e126db3d0e8f48004c7a5c8aebd",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed2.log",
+      "source_sha256": "1bf64d27013347b91ee3b7a2179024c366421e126db3d0e8f48004c7a5c8aebd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed3.log",
+      "sha256": "9a2bc88b0498a3ab329f8e99717a468180d64dc5dedbd3a22479b6ee381abbf3",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed3.log",
+      "source_sha256": "9a2bc88b0498a3ab329f8e99717a468180d64dc5dedbd3a22479b6ee381abbf3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed4.log",
+      "sha256": "337da3f2a6285b83125da76abe337ac8933152d8a87a61c7532f7e8003a01c21",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed4.log",
+      "source_sha256": "337da3f2a6285b83125da76abe337ac8933152d8a87a61c7532f7e8003a01c21",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed5.log",
+      "sha256": "e64aa4bc14cf6b94e1240ddac431aabff73b12a11a7149b10e3c6271fce91580",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed5.log",
+      "source_sha256": "e64aa4bc14cf6b94e1240ddac431aabff73b12a11a7149b10e3c6271fce91580",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed6.log",
+      "sha256": "d3d3fa483c1d36f50388cbd05fa4682a3d6bc30f7f675341b49baaceaecbd07a",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed6.log",
+      "source_sha256": "d3d3fa483c1d36f50388cbd05fa4682a3d6bc30f7f675341b49baaceaecbd07a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed7.log",
+      "sha256": "94674508f2ca049b21bd05ea8c0ad4caad337029081c5999043b8855c056dc17",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed7.log",
+      "source_sha256": "94674508f2ca049b21bd05ea8c0ad4caad337029081c5999043b8855c056dc17",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed8.log",
+      "sha256": "0cf72ac1cb20268041fd86f18a3ef76d3b35e70147440d7114ebc07dd3724ae5",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed8.log",
+      "source_sha256": "0cf72ac1cb20268041fd86f18a3ef76d3b35e70147440d7114ebc07dd3724ae5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed9.log",
+      "sha256": "990e6726905e0290b4bd653b894b3d41d3cda3ee2751710095a6c883b74c661b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/logs/rhappo_seed9.log",
+      "source_sha256": "990e6726905e0290b4bd653b894b3d41d3cda3ee2751710095a6c883b74c661b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed0/progress.txt",
+      "sha256": "8d4afbfb4e3615392d6d52b0234e587c2382e1261a1d0921d35b70f6cdac5721",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed0/progress.txt",
+      "source_sha256": "8d4afbfb4e3615392d6d52b0234e587c2382e1261a1d0921d35b70f6cdac5721",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed1/progress.txt",
+      "sha256": "d6ae3d30f65f166951c1099fef139713cfd248c076c9e3e8075c1b178cb56f61",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed1/progress.txt",
+      "source_sha256": "d6ae3d30f65f166951c1099fef139713cfd248c076c9e3e8075c1b178cb56f61",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed2/progress.txt",
+      "sha256": "692410079643cf9acc982af45c885d071484b51df5c68e6db59214fb9e37866e",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed2/progress.txt",
+      "source_sha256": "692410079643cf9acc982af45c885d071484b51df5c68e6db59214fb9e37866e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed3/progress.txt",
+      "sha256": "27da77a3f43c77737196ad53e0240f57a1c10952c177e946a5605d17d250734e",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed3/progress.txt",
+      "source_sha256": "27da77a3f43c77737196ad53e0240f57a1c10952c177e946a5605d17d250734e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed4/progress.txt",
+      "sha256": "ce29354f3b6ac46f7bb36b316b185908c3e82fa28326105328e2976907f023c8",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed4/progress.txt",
+      "source_sha256": "ce29354f3b6ac46f7bb36b316b185908c3e82fa28326105328e2976907f023c8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed5/progress.txt",
+      "sha256": "ccaafd56bbe6cc90b9716971f550dc11ddff2f9c975defd5f1767ce186ab0f3e",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed5/progress.txt",
+      "source_sha256": "ccaafd56bbe6cc90b9716971f550dc11ddff2f9c975defd5f1767ce186ab0f3e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed6/progress.txt",
+      "sha256": "65378344ac08f8061a4ce41c4af9901e62254e16699319d5be43a62f6c730d38",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed6/progress.txt",
+      "source_sha256": "65378344ac08f8061a4ce41c4af9901e62254e16699319d5be43a62f6c730d38",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed7/progress.txt",
+      "sha256": "d057b4ebc4db04dca85fe11ee40f67e1997a7c9c7718506a0bf00e794abd8a7b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed7/progress.txt",
+      "source_sha256": "d057b4ebc4db04dca85fe11ee40f67e1997a7c9c7718506a0bf00e794abd8a7b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed8/progress.txt",
+      "sha256": "af651bc3414d520ebcc0d694a34823553adfabc0d5fad0c58adce8d1555bb836",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed8/progress.txt",
+      "source_sha256": "af651bc3414d520ebcc0d694a34823553adfabc0d5fad0c58adce8d1555bb836",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed9/progress.txt",
+      "sha256": "0f1dfd8d7b5a1c39fdcbed5f5186ba12637fb3e96b1ae60374452074800cf482",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/happo_seed9/progress.txt",
+      "source_sha256": "0f1dfd8d7b5a1c39fdcbed5f5186ba12637fb3e96b1ae60374452074800cf482",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed0/progress.txt",
+      "sha256": "2cdc0ed755d16461b5c06c59af52c8663a420c2443dda6d33f6d3546fdb26aca",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed0/progress.txt",
+      "source_sha256": "2cdc0ed755d16461b5c06c59af52c8663a420c2443dda6d33f6d3546fdb26aca",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed1/progress.txt",
+      "sha256": "7f57b061a38627033794435a50620ba9635abe05d610edb271b2873ebf03729b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed1/progress.txt",
+      "source_sha256": "7f57b061a38627033794435a50620ba9635abe05d610edb271b2873ebf03729b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed2/progress.txt",
+      "sha256": "c77e86a69917c84992ff05878366ca86f4dd032c81a901ad97ce8c7c1c84a136",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed2/progress.txt",
+      "source_sha256": "c77e86a69917c84992ff05878366ca86f4dd032c81a901ad97ce8c7c1c84a136",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed3/progress.txt",
+      "sha256": "0a16ccf6588d31e5a7cedc384601578cfdf30457fda018967390b26eed1a3b1b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed3/progress.txt",
+      "source_sha256": "0a16ccf6588d31e5a7cedc384601578cfdf30457fda018967390b26eed1a3b1b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed4/progress.txt",
+      "sha256": "be3ca2d445c958ea718cb16d72d49a11f37a116a8d1edba70d8b9ea325e76d91",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed4/progress.txt",
+      "source_sha256": "be3ca2d445c958ea718cb16d72d49a11f37a116a8d1edba70d8b9ea325e76d91",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed5/progress.txt",
+      "sha256": "66cf9e329048a651fc1e24bf2bda4d5c18e6b55f9486cdbd1e93cc6baed087d3",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed5/progress.txt",
+      "source_sha256": "66cf9e329048a651fc1e24bf2bda4d5c18e6b55f9486cdbd1e93cc6baed087d3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed6/progress.txt",
+      "sha256": "a1423face986d87e0a9f1490bce57647d876daaec42254cceedda213eaf2e899",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed6/progress.txt",
+      "source_sha256": "a1423face986d87e0a9f1490bce57647d876daaec42254cceedda213eaf2e899",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed7/progress.txt",
+      "sha256": "ee2e33d77f540a746446581834a032673d7c4f30b32b8e232f7bee9e9751afa0",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed7/progress.txt",
+      "source_sha256": "ee2e33d77f540a746446581834a032673d7c4f30b32b8e232f7bee9e9751afa0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed8/progress.txt",
+      "sha256": "8efce39ca8801b850f52b3a07133e8a534b416696905c4ad27007f1e22f6ec3d",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed8/progress.txt",
+      "source_sha256": "8efce39ca8801b850f52b3a07133e8a534b416696905c4ad27007f1e22f6ec3d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed9/progress.txt",
+      "sha256": "e56acb3e0dafc65c0e4d66985d8bb54cc3d67f02b03e681c2cb54c24af16007f",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/run_data/rhappo_seed9/progress.txt",
+      "source_sha256": "e56acb3e0dafc65c0e4d66985d8bb54cc3d67f02b03e681c2cb54c24af16007f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed0.json",
+      "sha256": "7794cf8a9712f31a4ca3cedef6c43333a63e89f387d63d00c870b6f405e302d5",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed0.json",
+      "source_sha256": "7794cf8a9712f31a4ca3cedef6c43333a63e89f387d63d00c870b6f405e302d5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed1.json",
+      "sha256": "539680644db374c05a8008b877a9930293d5094ffaf1cef1459f93cbb9580e4d",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed1.json",
+      "source_sha256": "539680644db374c05a8008b877a9930293d5094ffaf1cef1459f93cbb9580e4d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed2.json",
+      "sha256": "de6f13c1ea5ec62e6a9f0d174dbfc8e67a34ab60e5f5d165a916d1af595adc15",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed2.json",
+      "source_sha256": "de6f13c1ea5ec62e6a9f0d174dbfc8e67a34ab60e5f5d165a916d1af595adc15",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed3.json",
+      "sha256": "11548ed8cb27509d32b985a9ac972fa1f82a24ac28b16156d6ff6949baa77b3c",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed3.json",
+      "source_sha256": "11548ed8cb27509d32b985a9ac972fa1f82a24ac28b16156d6ff6949baa77b3c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed4.json",
+      "sha256": "73a2bff52acb8b67d5f6e72c1163b3ccce18ec3ffc29a152ff08856cd6375356",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed4.json",
+      "source_sha256": "73a2bff52acb8b67d5f6e72c1163b3ccce18ec3ffc29a152ff08856cd6375356",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed5.json",
+      "sha256": "4a73537683325fe110bc0ada3c0dffb3a14e1cb186e676e95c1ba7efa9db2660",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed5.json",
+      "source_sha256": "4a73537683325fe110bc0ada3c0dffb3a14e1cb186e676e95c1ba7efa9db2660",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed6.json",
+      "sha256": "4bb2d8bb3833420ca6b97919c52d609cbdd17b077bb365c7227761f78cc18509",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed6.json",
+      "source_sha256": "4bb2d8bb3833420ca6b97919c52d609cbdd17b077bb365c7227761f78cc18509",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed7.json",
+      "sha256": "17b1a1a4e8e62e2db03046f9f870846a0260c39ed110f05e25d5635dc2f80234",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed7.json",
+      "source_sha256": "17b1a1a4e8e62e2db03046f9f870846a0260c39ed110f05e25d5635dc2f80234",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed8.json",
+      "sha256": "d81e8350b9876e1b10103fb61f6db2f72d92da5d1fb2378a3c8d6bf5a2896c6f",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed8.json",
+      "source_sha256": "d81e8350b9876e1b10103fb61f6db2f72d92da5d1fb2378a3c8d6bf5a2896c6f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed9.json",
+      "sha256": "3281997fe479310904761dcd940d57b5548fe5e159c8d259ae87820e4f454e6b",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_happo_random_topo_seed9.json",
+      "source_sha256": "3281997fe479310904761dcd940d57b5548fe5e159c8d259ae87820e4f454e6b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed0.json",
+      "sha256": "38ed1349589d896be7936584848aeb7c7c36b7bd68e61021da7395665e2ec918",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed0.json",
+      "source_sha256": "38ed1349589d896be7936584848aeb7c7c36b7bd68e61021da7395665e2ec918",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed1.json",
+      "sha256": "27f7b5e067f68a12e251b64204f63e82d47ae0d3aff914822e9d3fd1ceea6785",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed1.json",
+      "source_sha256": "27f7b5e067f68a12e251b64204f63e82d47ae0d3aff914822e9d3fd1ceea6785",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed2.json",
+      "sha256": "949c8dcd37c831b7e4414ed9ca42fea7ecb25ff01d939c3e1e9e26e3a0abcbf7",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed2.json",
+      "source_sha256": "949c8dcd37c831b7e4414ed9ca42fea7ecb25ff01d939c3e1e9e26e3a0abcbf7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed3.json",
+      "sha256": "55c4e2ed985fdf5a1b77cca4cc71d1b9104a547e28fcad603680d645f3cd5178",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed3.json",
+      "source_sha256": "55c4e2ed985fdf5a1b77cca4cc71d1b9104a547e28fcad603680d645f3cd5178",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed4.json",
+      "sha256": "3ee0931f50bd077544515e236e3a1705d6a424e30ecbee6a706bbb6c24573e37",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed4.json",
+      "source_sha256": "3ee0931f50bd077544515e236e3a1705d6a424e30ecbee6a706bbb6c24573e37",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed5.json",
+      "sha256": "1e88025d3ce496038a941887b90ea0550c83c803a6a814fff5a7d610fd660b15",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed5.json",
+      "source_sha256": "1e88025d3ce496038a941887b90ea0550c83c803a6a814fff5a7d610fd660b15",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed6.json",
+      "sha256": "ac3eb72322b85678901bd03eb71304e7930a7d031f911f1dc68f6643d423e923",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed6.json",
+      "source_sha256": "ac3eb72322b85678901bd03eb71304e7930a7d031f911f1dc68f6643d423e923",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed7.json",
+      "sha256": "7cb25edb1752641dda581e2df402700cdb712ba5515105a5c84f74a39bb623d9",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed7.json",
+      "source_sha256": "7cb25edb1752641dda581e2df402700cdb712ba5515105a5c84f74a39bb623d9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed8.json",
+      "sha256": "e93d210267e394688aafe7785bcbc1a6b30886fe6390b3f22a836ce7cf285df5",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed8.json",
+      "source_sha256": "e93d210267e394688aafe7785bcbc1a6b30886fe6390b3f22a836ce7cf285df5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed9.json",
+      "sha256": "f4cdc04da76018289e3f6c19e66e05a8aa309d339dcbb8cd0e4083c494da594a",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/summary_rhappo_random_topo_seed9.json",
+      "source_sha256": "f4cdc04da76018289e3f6c19e66e05a8aa309d339dcbb8cd0e4083c494da594a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/forest2x7_20260713_114841/validation.json",
+      "sha256": "454c24d9105d9efdfdd8a21bb0e754c2b33c67a43fb7d7ecf28a29d40d97ec18",
+      "source_path": "paper_data/learned_toy/forest2x7_20260713_114841/validation.json",
+      "source_sha256": "454c24d9105d9efdfdd8a21bb0e754c2b33c67a43fb7d7ecf28a29d40d97ec18",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis/diagnostics_per_seed.csv",
+      "sha256": "33446b8692b58283df7416a6fc204a77cc086767a1cbf55ddfbe503762d44536",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis/diagnostics_per_seed.csv",
+      "source_sha256": "33446b8692b58283df7416a6fc204a77cc086767a1cbf55ddfbe503762d44536",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis/evaluation_curves.csv",
+      "sha256": "36b9ce53c1d21ea04d9db5749d4ffd2fbf135d17acbba2ac2ccd3f247c1e5402",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis/evaluation_curves.csv",
+      "source_sha256": "36b9ce53c1d21ea04d9db5749d4ffd2fbf135d17acbba2ac2ccd3f247c1e5402",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis/per_seed.csv",
+      "sha256": "ad55828cbd383eaca9725799d4db7615e3ab716428aca91bc9ec6a4f77231126",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis/per_seed.csv",
+      "source_sha256": "ad55828cbd383eaca9725799d4db7615e3ab716428aca91bc9ec6a4f77231126",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis/rf_tree7_learned.png",
+      "sha256": "41892803af8b32b3eb8e1c90108514ea1eab60270ce5af5cc1975071e155935b",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis/rf_tree7_learned.png",
+      "source_sha256": "41892803af8b32b3eb8e1c90108514ea1eab60270ce5af5cc1975071e155935b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis/summary.json",
+      "sha256": "bcdabd11893b3ab5fc007baad7b4ecbed4a4ed37b619711435cb14d6448c5d77",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis/summary.json",
+      "source_sha256": "bcdabd11893b3ab5fc007baad7b4ecbed4a4ed37b619711435cb14d6448c5d77",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis_original_rliable/diagnostics_per_seed.csv",
+      "sha256": "33446b8692b58283df7416a6fc204a77cc086767a1cbf55ddfbe503762d44536",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis_original_rliable/diagnostics_per_seed.csv",
+      "source_sha256": "33446b8692b58283df7416a6fc204a77cc086767a1cbf55ddfbe503762d44536",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis_original_rliable/evaluation_curves.csv",
+      "sha256": "36b9ce53c1d21ea04d9db5749d4ffd2fbf135d17acbba2ac2ccd3f247c1e5402",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis_original_rliable/evaluation_curves.csv",
+      "source_sha256": "36b9ce53c1d21ea04d9db5749d4ffd2fbf135d17acbba2ac2ccd3f247c1e5402",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis_original_rliable/per_seed.csv",
+      "sha256": "4637af87a041bdab40df0a6669cc2252ff727872a41e1ed88efb25d3d008f39e",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis_original_rliable/per_seed.csv",
+      "source_sha256": "4637af87a041bdab40df0a6669cc2252ff727872a41e1ed88efb25d3d008f39e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis_original_rliable/rf_tree7_learned.png",
+      "sha256": "41892803af8b32b3eb8e1c90108514ea1eab60270ce5af5cc1975071e155935b",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis_original_rliable/rf_tree7_learned.png",
+      "source_sha256": "41892803af8b32b3eb8e1c90108514ea1eab60270ce5af5cc1975071e155935b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/analysis_original_rliable/summary.json",
+      "sha256": "e3e04237bd7f015447a97d1711d18171ecb128ffee34a8400f8dfca946bba5e2",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/analysis_original_rliable/summary.json",
+      "source_sha256": "e3e04237bd7f015447a97d1711d18171ecb128ffee34a8400f8dfca946bba5e2",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/controller.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/controller.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed0.csv",
+      "sha256": "e535ac67da97363fbf7a3f5ce7c538b10804b3a437637f3cadbc6b8788bab9d7",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed0.csv",
+      "source_sha256": "e535ac67da97363fbf7a3f5ce7c538b10804b3a437637f3cadbc6b8788bab9d7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed1.csv",
+      "sha256": "3faa2a51bf9acedc56e1d3ff946683019b47bfeddf1935eb895ba60e80491696",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed1.csv",
+      "source_sha256": "3faa2a51bf9acedc56e1d3ff946683019b47bfeddf1935eb895ba60e80491696",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed2.csv",
+      "sha256": "08663a4fcbb86077f9fa57e1278b195f23e83f513365232d9c20e62ca12c3a41",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed2.csv",
+      "source_sha256": "08663a4fcbb86077f9fa57e1278b195f23e83f513365232d9c20e62ca12c3a41",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed3.csv",
+      "sha256": "c39b2026e29fdf1b014f730a1d85573919a3aa62fb043bf90cdd86ac1294c3c1",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed3.csv",
+      "source_sha256": "c39b2026e29fdf1b014f730a1d85573919a3aa62fb043bf90cdd86ac1294c3c1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed4.csv",
+      "sha256": "7351670e5fb15e73094e657e35e8283b9d24ab72d92f112e6db53783d18c46bf",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed4.csv",
+      "source_sha256": "7351670e5fb15e73094e657e35e8283b9d24ab72d92f112e6db53783d18c46bf",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed5.csv",
+      "sha256": "e3962435ffe3055659e59c1d7ec426f705088354ca6020df4f07d5d7165f67fe",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed5.csv",
+      "source_sha256": "e3962435ffe3055659e59c1d7ec426f705088354ca6020df4f07d5d7165f67fe",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed6.csv",
+      "sha256": "ceae303fa426b68b93e828c9f6f6488674c5141112f1b6861930d556b74dd069",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed6.csv",
+      "source_sha256": "ceae303fa426b68b93e828c9f6f6488674c5141112f1b6861930d556b74dd069",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed7.csv",
+      "sha256": "681e5340e4dde0f8ee16624c42f661f18e48fcc0b2e318a42bce3fb5044d30d5",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed7.csv",
+      "source_sha256": "681e5340e4dde0f8ee16624c42f661f18e48fcc0b2e318a42bce3fb5044d30d5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed8.csv",
+      "sha256": "ffdf723cecc467d6380b7aa481d99a72d529ec3934ca22cff0395d630ba3a360",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed8.csv",
+      "source_sha256": "ffdf723cecc467d6380b7aa481d99a72d529ec3934ca22cff0395d630ba3a360",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed9.csv",
+      "sha256": "dc2e84416b0ec6fedce0586661a6e05e22052611522578d7d8d519561e0b126c",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_happo_random_topo_seed9.csv",
+      "source_sha256": "dc2e84416b0ec6fedce0586661a6e05e22052611522578d7d8d519561e0b126c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed0.csv",
+      "sha256": "586f694cbc91a2c8fda4c167419a32e432d73fa1048a37e81049ad96f43ff685",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed0.csv",
+      "source_sha256": "586f694cbc91a2c8fda4c167419a32e432d73fa1048a37e81049ad96f43ff685",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed1.csv",
+      "sha256": "89814e047962e2af43c7886a483423bc842f49d78ca6bf8d249347a3c50ba1ac",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed1.csv",
+      "source_sha256": "89814e047962e2af43c7886a483423bc842f49d78ca6bf8d249347a3c50ba1ac",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed2.csv",
+      "sha256": "84091e96e0b43d550fe14974b9cc0e256ac4534f2c03bcb368ffa19fc23a2b91",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed2.csv",
+      "source_sha256": "84091e96e0b43d550fe14974b9cc0e256ac4534f2c03bcb368ffa19fc23a2b91",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed3.csv",
+      "sha256": "77e589eda8d535149a1c829852c8d507e4bea9cc6128ee8b47f215c5478e328b",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed3.csv",
+      "source_sha256": "77e589eda8d535149a1c829852c8d507e4bea9cc6128ee8b47f215c5478e328b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed4.csv",
+      "sha256": "056624bdbc9b8bb88053cb0ff9e3259c95b26b905dc8968fce4d76f7ac091b56",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed4.csv",
+      "source_sha256": "056624bdbc9b8bb88053cb0ff9e3259c95b26b905dc8968fce4d76f7ac091b56",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed5.csv",
+      "sha256": "eff1017b71591882bd5019c579497c9746115a405f97da7e8b6596f6adb699db",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed5.csv",
+      "source_sha256": "eff1017b71591882bd5019c579497c9746115a405f97da7e8b6596f6adb699db",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed6.csv",
+      "sha256": "f0f61861cb8e9c3f0c452b46666c90dc6051b1cce823123d135f7482e599b21b",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed6.csv",
+      "source_sha256": "f0f61861cb8e9c3f0c452b46666c90dc6051b1cce823123d135f7482e599b21b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed7.csv",
+      "sha256": "b812b430d43daa38a4c511e4e278ab13685c52b18bd2b9c595e5e0954b0abe10",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed7.csv",
+      "source_sha256": "b812b430d43daa38a4c511e4e278ab13685c52b18bd2b9c595e5e0954b0abe10",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed8.csv",
+      "sha256": "aabd0307991947ff72007d57c67c5b4345f97de92c63728ada49bb23d2acb841",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed8.csv",
+      "source_sha256": "aabd0307991947ff72007d57c67c5b4345f97de92c63728ada49bb23d2acb841",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed9.csv",
+      "sha256": "2c2d4b156194184e4c9356c09385f93d4efc50b0721d43bebc08f7884ea0e612",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/diagnostics_rhappo_random_topo_seed9.csv",
+      "source_sha256": "2c2d4b156194184e4c9356c09385f93d4efc50b0721d43bebc08f7884ea0e612",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/environment_freeze.txt",
+      "sha256": "cd0bbabd4bc0b8bff3c38e7ac50259a50bd3bd7f54bf108bf900cdf7e46a779f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/environment_freeze.txt",
+      "source_sha256": "cd0bbabd4bc0b8bff3c38e7ac50259a50bd3bd7f54bf108bf900cdf7e46a779f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/launch_manifest.tsv",
+      "sha256": "0ec220a5daae3dea5e532e727f03ed1b1af1653f0f029173394088332846a5cf",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/launch_manifest.tsv",
+      "source_sha256": "0ec220a5daae3dea5e532e727f03ed1b1af1653f0f029173394088332846a5cf",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/launch_protocol.json",
+      "sha256": "335ed555a2be606badd7ae1b6a7a927c305a755f8c5c90536d43ffa07df28018",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/launch_protocol.json",
+      "source_sha256": "335ed555a2be606badd7ae1b6a7a927c305a755f8c5c90536d43ffa07df28018",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed0.log",
+      "sha256": "11528271b0b463aa92853d32ed2ef20a617964651024ee8dc3d0ef4558f9ba91",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed0.log",
+      "source_sha256": "11528271b0b463aa92853d32ed2ef20a617964651024ee8dc3d0ef4558f9ba91",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed1.log",
+      "sha256": "dac739bcb1dab1a007011987fac788c920c624a5addb6a9bcc51aa45bc2839d4",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed1.log",
+      "source_sha256": "dac739bcb1dab1a007011987fac788c920c624a5addb6a9bcc51aa45bc2839d4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed2.log",
+      "sha256": "b1fe6eded59120d9c5edfd1b99eb3e3b1b9378998571808e1a2013b7aef15ad4",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed2.log",
+      "source_sha256": "b1fe6eded59120d9c5edfd1b99eb3e3b1b9378998571808e1a2013b7aef15ad4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed3.log",
+      "sha256": "278ff901c7fa5d5c597127aa2614443c1a2e68dc14de6a51a661c5ddfcf3f334",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed3.log",
+      "source_sha256": "278ff901c7fa5d5c597127aa2614443c1a2e68dc14de6a51a661c5ddfcf3f334",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed4.log",
+      "sha256": "77c39d704a0140774c1fac0f93d89ed5b1f8b2a2a860836131d5bcd3b12b339c",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed4.log",
+      "source_sha256": "77c39d704a0140774c1fac0f93d89ed5b1f8b2a2a860836131d5bcd3b12b339c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed5.log",
+      "sha256": "dab0e7ab6d4311797c4063ee0998c80d66ed45f6adce1daf831816f5f8a7ed02",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed5.log",
+      "source_sha256": "dab0e7ab6d4311797c4063ee0998c80d66ed45f6adce1daf831816f5f8a7ed02",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed6.log",
+      "sha256": "5f090ab77a5ee2a6bea262cf40574d223bb0a392a50a32b0be20202291fbf35d",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed6.log",
+      "source_sha256": "5f090ab77a5ee2a6bea262cf40574d223bb0a392a50a32b0be20202291fbf35d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed7.log",
+      "sha256": "8ddb43ccb3a6ac23c89adc42c2da0b6b613934f094069cad98aab3062f383ea9",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed7.log",
+      "source_sha256": "8ddb43ccb3a6ac23c89adc42c2da0b6b613934f094069cad98aab3062f383ea9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed8.log",
+      "sha256": "debed71cbbd26b8728c9fb27dfdbd44ab3b9779e001fcbbf33f5455f0d44f197",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed8.log",
+      "source_sha256": "debed71cbbd26b8728c9fb27dfdbd44ab3b9779e001fcbbf33f5455f0d44f197",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/happo_seed9.log",
+      "sha256": "df91405c79cb7019bf26d0f3ba9d2852d601d85caea165b04481f3d8a0d68266",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/happo_seed9.log",
+      "source_sha256": "df91405c79cb7019bf26d0f3ba9d2852d601d85caea165b04481f3d8a0d68266",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed0.log",
+      "sha256": "d24d619e0c7db3468898308148e0406ce7b8e1ce8290b2ba0b3ae7c59e2f6a83",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed0.log",
+      "source_sha256": "d24d619e0c7db3468898308148e0406ce7b8e1ce8290b2ba0b3ae7c59e2f6a83",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed1.log",
+      "sha256": "289a343318e2a43e8406e0001de39000fd33ac6ad6a37d3a830e3ed448fa392f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed1.log",
+      "source_sha256": "289a343318e2a43e8406e0001de39000fd33ac6ad6a37d3a830e3ed448fa392f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed2.log",
+      "sha256": "d8f3743d45b7ff37f5c92ed0c3acb6711296d4ad168c1c358f293a748a940d09",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed2.log",
+      "source_sha256": "d8f3743d45b7ff37f5c92ed0c3acb6711296d4ad168c1c358f293a748a940d09",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed3.log",
+      "sha256": "82b5934e3429b2a467c5254dc0e497727a9d2bd85f99c8a72bb837453932c662",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed3.log",
+      "source_sha256": "82b5934e3429b2a467c5254dc0e497727a9d2bd85f99c8a72bb837453932c662",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed4.log",
+      "sha256": "f591c0b63775e3907cf40e142cb9a0ca178be7e7761df0da87dc4a6dae92ce99",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed4.log",
+      "source_sha256": "f591c0b63775e3907cf40e142cb9a0ca178be7e7761df0da87dc4a6dae92ce99",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed5.log",
+      "sha256": "e9ae4d307290d24f1edbfe1ac9bde4a33e6db7a5fba6d3a7533ffca0da9fb82e",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed5.log",
+      "source_sha256": "e9ae4d307290d24f1edbfe1ac9bde4a33e6db7a5fba6d3a7533ffca0da9fb82e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed6.log",
+      "sha256": "be120c4fbd2494470190dfce132d2337bbbe886954b49681b13e64a9af52978a",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed6.log",
+      "source_sha256": "be120c4fbd2494470190dfce132d2337bbbe886954b49681b13e64a9af52978a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed7.log",
+      "sha256": "b43f3023aae947dfd6b4509da7bb7e8b25eed19342a74fbe60c2b9b7bad643d4",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed7.log",
+      "source_sha256": "b43f3023aae947dfd6b4509da7bb7e8b25eed19342a74fbe60c2b9b7bad643d4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed8.log",
+      "sha256": "0119c6a655f8eb2d8ebea9fda26b236b8a17871adbebaf16fb269b3627145652",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed8.log",
+      "source_sha256": "0119c6a655f8eb2d8ebea9fda26b236b8a17871adbebaf16fb269b3627145652",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/logs/rhappo_seed9.log",
+      "sha256": "72854a612591df223106745938a3ac80c4741c0b7226d8aae6059729f3c7a83a",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/logs/rhappo_seed9.log",
+      "source_sha256": "72854a612591df223106745938a3ac80c4741c0b7226d8aae6059729f3c7a83a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed0/progress.txt",
+      "sha256": "ba449651a7823e33017de0552c0f8b7ad9311023c09fe2391e799792ff54b91c",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed0/progress.txt",
+      "source_sha256": "ba449651a7823e33017de0552c0f8b7ad9311023c09fe2391e799792ff54b91c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed1/progress.txt",
+      "sha256": "869f1a02275ff2c9c1a77ee77f70a4bbbf227ae50ae0a20079c769eed3ecb8df",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed1/progress.txt",
+      "source_sha256": "869f1a02275ff2c9c1a77ee77f70a4bbbf227ae50ae0a20079c769eed3ecb8df",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed2/progress.txt",
+      "sha256": "fa59cb81d6123936dd6e306800463d2429f8ce3148b454ba0e11369bc2ff2296",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed2/progress.txt",
+      "source_sha256": "fa59cb81d6123936dd6e306800463d2429f8ce3148b454ba0e11369bc2ff2296",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed3/progress.txt",
+      "sha256": "dbfe0fa6138c3a809ba774b8ae5e565da85579f32c18099d77110af32554175d",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed3/progress.txt",
+      "source_sha256": "dbfe0fa6138c3a809ba774b8ae5e565da85579f32c18099d77110af32554175d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed4/progress.txt",
+      "sha256": "c04d34521e1b00b76cfa3279bea2cc5c5215f10e52b3bff23e61d7d3bbd52b2c",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed4/progress.txt",
+      "source_sha256": "c04d34521e1b00b76cfa3279bea2cc5c5215f10e52b3bff23e61d7d3bbd52b2c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed5/progress.txt",
+      "sha256": "0c1303fd2394b2d7034983e6b61ce300c23fc55f621dac5050cda5391ae32e9c",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed5/progress.txt",
+      "source_sha256": "0c1303fd2394b2d7034983e6b61ce300c23fc55f621dac5050cda5391ae32e9c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed6/progress.txt",
+      "sha256": "80a04c59c890a9adba2d5859995c3ab8b0a63f5afa04fe0007ba9d51c99ac296",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed6/progress.txt",
+      "source_sha256": "80a04c59c890a9adba2d5859995c3ab8b0a63f5afa04fe0007ba9d51c99ac296",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed7/progress.txt",
+      "sha256": "701f930240b53d5dfc7558ea64a328143b880aadb535ad09f3b730910a019c36",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed7/progress.txt",
+      "source_sha256": "701f930240b53d5dfc7558ea64a328143b880aadb535ad09f3b730910a019c36",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed8/progress.txt",
+      "sha256": "3acfba0b30a5b95fab2e5244ba7e50991cc9b6512e4ee13f21df8de5e04dfc0f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed8/progress.txt",
+      "source_sha256": "3acfba0b30a5b95fab2e5244ba7e50991cc9b6512e4ee13f21df8de5e04dfc0f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/happo_seed9/progress.txt",
+      "sha256": "2f2f8bd371a00e340c2d823083cef20e103d9b06e7abbba8c8889666254ebec5",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/happo_seed9/progress.txt",
+      "source_sha256": "2f2f8bd371a00e340c2d823083cef20e103d9b06e7abbba8c8889666254ebec5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed0/progress.txt",
+      "sha256": "0d5e92ac5b3b803ec4d8ef3413c0445b2269af724097d3dffa572ed9d8a61f78",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed0/progress.txt",
+      "source_sha256": "0d5e92ac5b3b803ec4d8ef3413c0445b2269af724097d3dffa572ed9d8a61f78",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed1/progress.txt",
+      "sha256": "426fe7d129bdb924a66941db7ec5bdc205bdbe93fb961662b3fb41374da0185e",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed1/progress.txt",
+      "source_sha256": "426fe7d129bdb924a66941db7ec5bdc205bdbe93fb961662b3fb41374da0185e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed2/progress.txt",
+      "sha256": "0c9a7a03507e3ebba7cfd78457870aa436cd180bec26fb8226b1201e9175403d",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed2/progress.txt",
+      "source_sha256": "0c9a7a03507e3ebba7cfd78457870aa436cd180bec26fb8226b1201e9175403d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed3/progress.txt",
+      "sha256": "89f4bb3ddc2ef38203c847a88c29f662d2df21754b8a885b9219ac110c6022d8",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed3/progress.txt",
+      "source_sha256": "89f4bb3ddc2ef38203c847a88c29f662d2df21754b8a885b9219ac110c6022d8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed4/progress.txt",
+      "sha256": "652380c1b9625f7b65660adf63fac027f03f0201b9fd743dd3f0a78f41508e30",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed4/progress.txt",
+      "source_sha256": "652380c1b9625f7b65660adf63fac027f03f0201b9fd743dd3f0a78f41508e30",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed5/progress.txt",
+      "sha256": "dc40d41c1dbd1cf15c50ce51d477a5d6a511ebb4ff024c0b1700acd2670e06ff",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed5/progress.txt",
+      "source_sha256": "dc40d41c1dbd1cf15c50ce51d477a5d6a511ebb4ff024c0b1700acd2670e06ff",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed6/progress.txt",
+      "sha256": "0663208757f1b331ed83a0436116610d109103183cba43105e4b325cbef8bc98",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed6/progress.txt",
+      "source_sha256": "0663208757f1b331ed83a0436116610d109103183cba43105e4b325cbef8bc98",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed7/progress.txt",
+      "sha256": "f494830289c4de54beb978c51fe386044a8f22d562e66708c2b9f254c14b5c3b",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed7/progress.txt",
+      "source_sha256": "f494830289c4de54beb978c51fe386044a8f22d562e66708c2b9f254c14b5c3b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed8/progress.txt",
+      "sha256": "ec660a5440524da37ccb1ed35e161f3b0ec09b7af351bc16feb68a87ed847a2a",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed8/progress.txt",
+      "source_sha256": "ec660a5440524da37ccb1ed35e161f3b0ec09b7af351bc16feb68a87ed847a2a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed9/progress.txt",
+      "sha256": "d8cf33af1aab4a7ae36131d631ecf4f43e90c4ef994ab949c7c91e733226eba7",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/run_data/rhappo_seed9/progress.txt",
+      "source_sha256": "d8cf33af1aab4a7ae36131d631ecf4f43e90c4ef994ab949c7c91e733226eba7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed0.json",
+      "sha256": "3780ebfef2cc521e5ba76a5f7b1a3c411b9305f04daa9d503dd3132b83c44d8f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed0.json",
+      "source_sha256": "3780ebfef2cc521e5ba76a5f7b1a3c411b9305f04daa9d503dd3132b83c44d8f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed1.json",
+      "sha256": "44e9e2fc54c409ab75c70c83fbe8f52c2762794030b5f74f45e0235baa7268d0",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed1.json",
+      "source_sha256": "44e9e2fc54c409ab75c70c83fbe8f52c2762794030b5f74f45e0235baa7268d0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed2.json",
+      "sha256": "65ffc916c26ff56f32d846aabb4c175a05999d1d5736b8dc2cf12563f340896d",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed2.json",
+      "source_sha256": "65ffc916c26ff56f32d846aabb4c175a05999d1d5736b8dc2cf12563f340896d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed3.json",
+      "sha256": "3c429353bdccd9eb2d9d6b3bc4c66470eb15fe4c7a48b887d9425f49bdea19cc",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed3.json",
+      "source_sha256": "3c429353bdccd9eb2d9d6b3bc4c66470eb15fe4c7a48b887d9425f49bdea19cc",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed4.json",
+      "sha256": "c7a62ed60dd2f65d2057fbc242d15a01f8058e9f92fba249d135573eaff9ff0e",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed4.json",
+      "source_sha256": "c7a62ed60dd2f65d2057fbc242d15a01f8058e9f92fba249d135573eaff9ff0e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed5.json",
+      "sha256": "7338b53f5143f2785465fd75041bbb600b1659d70f4c2244378c511fc8002c3f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed5.json",
+      "source_sha256": "7338b53f5143f2785465fd75041bbb600b1659d70f4c2244378c511fc8002c3f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed6.json",
+      "sha256": "61340779fbf12c6e44f1a12423657b55576a9c17c2d85fdc228d58f974ab0f34",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed6.json",
+      "source_sha256": "61340779fbf12c6e44f1a12423657b55576a9c17c2d85fdc228d58f974ab0f34",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed7.json",
+      "sha256": "d51adc4f9ad6469903fb894d4bfc41fd164ad88cdf1c5f039d5112177e199d88",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed7.json",
+      "source_sha256": "d51adc4f9ad6469903fb894d4bfc41fd164ad88cdf1c5f039d5112177e199d88",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed8.json",
+      "sha256": "5876794da32783cd033980915953d76cab9ae39f15d1d17b18a10640fd3babbd",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed8.json",
+      "source_sha256": "5876794da32783cd033980915953d76cab9ae39f15d1d17b18a10640fd3babbd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed9.json",
+      "sha256": "0195c6fa3b5f505e64ada59f67f2053f7901ecc199c08e76019996238e3e3a40",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_happo_random_topo_seed9.json",
+      "source_sha256": "0195c6fa3b5f505e64ada59f67f2053f7901ecc199c08e76019996238e3e3a40",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed0.json",
+      "sha256": "c2b9077494b88452cbeaab2d0f9ce3483e4e0733ccb29ec79fba607e45b40278",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed0.json",
+      "source_sha256": "c2b9077494b88452cbeaab2d0f9ce3483e4e0733ccb29ec79fba607e45b40278",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed1.json",
+      "sha256": "fcd3bef322524d9ec50ecad0b1440fc83ec8b4e2eb7bbcbb02235245cae62232",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed1.json",
+      "source_sha256": "fcd3bef322524d9ec50ecad0b1440fc83ec8b4e2eb7bbcbb02235245cae62232",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed2.json",
+      "sha256": "8a8c59e390cbf52c3d8582e4fe2f4dbfa4407430bc14973dbec265934124ea7f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed2.json",
+      "source_sha256": "8a8c59e390cbf52c3d8582e4fe2f4dbfa4407430bc14973dbec265934124ea7f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed3.json",
+      "sha256": "127d23cdcb3b677c5e52989a58029f2a3dbe74a7b6c0971d2e4c32b63dad2d34",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed3.json",
+      "source_sha256": "127d23cdcb3b677c5e52989a58029f2a3dbe74a7b6c0971d2e4c32b63dad2d34",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed4.json",
+      "sha256": "1c31417525397df9101710d6aea05b3eb2bcce797aa6daec838bab9683f9e86a",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed4.json",
+      "source_sha256": "1c31417525397df9101710d6aea05b3eb2bcce797aa6daec838bab9683f9e86a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed5.json",
+      "sha256": "5a6be0b4f5c0b2828296969828ca2fdbe947ac3d893d61128a5aa9b6685783e0",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed5.json",
+      "source_sha256": "5a6be0b4f5c0b2828296969828ca2fdbe947ac3d893d61128a5aa9b6685783e0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed6.json",
+      "sha256": "027a779ea882a5360182cc17e70576d4cce7457e2afff7410ae2e66642c3924f",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed6.json",
+      "source_sha256": "027a779ea882a5360182cc17e70576d4cce7457e2afff7410ae2e66642c3924f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed7.json",
+      "sha256": "e70da171e5b00c07fbb5a8ad0f0e94a81477a36e28bb1fa891d12caf218d5408",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed7.json",
+      "source_sha256": "e70da171e5b00c07fbb5a8ad0f0e94a81477a36e28bb1fa891d12caf218d5408",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed8.json",
+      "sha256": "30db0b9fd4e4343bd525cff43ba0931a6940d7485c5fd5c481c92c3f3396ccde",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed8.json",
+      "source_sha256": "30db0b9fd4e4343bd525cff43ba0931a6940d7485c5fd5c481c92c3f3396ccde",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed9.json",
+      "sha256": "248f8e4060caa5fd7a918a2bf66950aa78acd428e53891d96377c8fdd7b9e92e",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/summary_rhappo_random_topo_seed9.json",
+      "source_sha256": "248f8e4060caa5fd7a918a2bf66950aa78acd428e53891d96377c8fdd7b9e92e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/learned_toy/tree7_20260713_110253/validation.json",
+      "sha256": "7c02bcecca43bcf7486f0501995e00381d65898ab594870b1bb4bb0394369311",
+      "source_path": "paper_data/learned_toy/tree7_20260713_110253/validation.json",
+      "source_sha256": "7c02bcecca43bcf7486f0501995e00381d65898ab594870b1bb4bb0394369311",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/analysis_protocol.json",
+      "sha256": "3561362d9233f1f595784f7eaa517d7fd4a4e7fae76d1217fb4905dd9ee933a1",
+      "source_path": "paper_data/confirmatory/analysis_protocol.json",
+      "source_sha256": "3561362d9233f1f595784f7eaa517d7fd4a4e7fae76d1217fb4905dd9ee933a1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/completion_audit.json",
+      "sha256": "e4cd8c671cb5cf61771bd092462d3c6679ce9c61f75888a71423a4c39041dff7",
+      "source_path": "paper_data/confirmatory/completion_audit.json",
+      "source_sha256": "e4cd8c671cb5cf61771bd092462d3c6679ce9c61f75888a71423a4c39041dff7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/completion_audit_addendum.json",
+      "sha256": "4af90d779583e1eb0d3b580e65427f1864563b7a1df3dbfd6d8c560ef87414b7",
+      "source_path": "paper_data/confirmatory/completion_audit_addendum.json",
+      "source_sha256": "4af90d779583e1eb0d3b580e65427f1864563b7a1df3dbfd6d8c560ef87414b7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/confirmatory_curve.png",
+      "sha256": "a4e2cd0442d0845a8ec1527e679612c5ca171ccc6f68a638f0fe0f7af6169ba5",
+      "source_path": "paper_data/confirmatory/confirmatory_curve.png",
+      "source_sha256": "a4e2cd0442d0845a8ec1527e679612c5ca171ccc6f68a638f0fe0f7af6169ba5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/curve_iqm.csv",
+      "sha256": "7ec89735c807b75b116a019c27e1963d43a15f7dfe045f4fcdbb0b2b63c6020a",
+      "source_path": "paper_data/confirmatory/curve_iqm.csv",
+      "source_sha256": "7ec89735c807b75b116a019c27e1963d43a15f7dfe045f4fcdbb0b2b63c6020a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/curves_raw.csv",
+      "sha256": "076b7e2c04e664791f1ec05b8c48c1e43b40db776433be722bd90afd12cfcd14",
+      "source_path": "paper_data/confirmatory/curves_raw.csv",
+      "source_sha256": "076b7e2c04e664791f1ec05b8c48c1e43b40db776433be722bd90afd12cfcd14",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/diagnostic_step_normalization_audit.json",
+      "sha256": "1b3d0cfe7b61bcf4f05517894ee55ea71f4020e4fcd18468624ed6dec432b61d",
+      "source_path": "paper_data/confirmatory/diagnostic_step_normalization_audit.json",
+      "source_sha256": "1b3d0cfe7b61bcf4f05517894ee55ea71f4020e4fcd18468624ed6dec432b61d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/diagnostics_iqm_summary.csv",
+      "sha256": "6122b586c42bd95cfca5a137896248854047919fdfbd0bdbc7f8c634065fc25b",
+      "source_path": "paper_data/confirmatory/diagnostics_iqm_summary.csv",
+      "source_sha256": "6122b586c42bd95cfca5a137896248854047919fdfbd0bdbc7f8c634065fc25b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/diagnostics_per_seed.csv",
+      "sha256": "5acb941b6c033a33952bc3a0d9da49fd4ed9fb805183d3712785f00aa03e295d",
+      "source_path": "paper_data/confirmatory/diagnostics_per_seed.csv",
+      "source_sha256": "5acb941b6c033a33952bc3a0d9da49fd4ed9fb805183d3712785f00aa03e295d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/editorial_decision.json",
+      "sha256": "b225bcb35058ec039966997ea1890f66b2784aea70573dd413bd2341c7f49282",
+      "source_path": "paper_data/confirmatory/editorial_decision.json",
+      "source_sha256": "b225bcb35058ec039966997ea1890f66b2784aea70573dd413bd2341c7f49282",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/environment_freeze.txt",
+      "sha256": "940b271b4ec60058e0533967a727432a6297bd5845a0b96f80fc38353791f6a5",
+      "source_path": "paper_data/confirmatory/environment_freeze.txt",
+      "source_sha256": "940b271b4ec60058e0533967a727432a6297bd5845a0b96f80fc38353791f6a5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/iqm_summary.csv",
+      "sha256": "1765a055dd70493bfa7b0188c63a54ef12ea5f26f25177d6c0a99840fec8a554",
+      "source_path": "paper_data/confirmatory/iqm_summary.csv",
+      "source_sha256": "1765a055dd70493bfa7b0188c63a54ef12ea5f26f25177d6c0a99840fec8a554",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/launch_manifest.tsv",
+      "sha256": "19153a50793e759ba94c7358e4cebf3b53f26219a4afaa8c846fbf5db1bd611c",
+      "source_path": "paper_data/confirmatory/launch_manifest.tsv",
+      "source_sha256": "19153a50793e759ba94c7358e4cebf3b53f26219a4afaa8c846fbf5db1bd611c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/launch_protocol.json",
+      "sha256": "dc7d914bd21d01994a78c36a5ec0a247d1e88b1894aafe3f6cb60a004786980f",
+      "source_path": "paper_data/confirmatory/launch_protocol.json",
+      "source_sha256": "dc7d914bd21d01994a78c36a5ec0a247d1e88b1894aafe3f6cb60a004786980f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/paired_differences.csv",
+      "sha256": "175d729a151ab6d383fe8cd3fed5a240df21c58ad9012782a8f05cabfa713793",
+      "source_path": "paper_data/confirmatory/paired_differences.csv",
+      "source_sha256": "175d729a151ab6d383fe8cd3fed5a240df21c58ad9012782a8f05cabfa713793",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/per_seed.csv",
+      "sha256": "b2564d3cf514422276b4bb71b561364acc773c9f956c4294625b8f63c84b5e53",
+      "source_path": "paper_data/confirmatory/per_seed.csv",
+      "source_sha256": "b2564d3cf514422276b4bb71b561364acc773c9f956c4294625b8f63c84b5e53",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/probability_of_improvement.csv",
+      "sha256": "8bf9aaf037a873fd8c5573552d5eef64b5437e8cb9a10ebd063463eee96a58c1",
+      "source_path": "paper_data/confirmatory/probability_of_improvement.csv",
+      "source_sha256": "8bf9aaf037a873fd8c5573552d5eef64b5437e8cb9a10ebd063463eee96a58c1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/source_provenance_audit.json",
+      "sha256": "5936dfd2fa85dd65138ad85b9dfbee72b7606100aac8633eea70e2f1f1eecd1c",
+      "source_path": "paper_data/confirmatory/source_provenance_audit.json",
+      "source_sha256": "5936dfd2fa85dd65138ad85b9dfbee72b7606100aac8633eea70e2f1f1eecd1c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/source_provenance_repair_20260719.json",
+      "sha256": "bdb3aa3bf6552b2f245f9a8d66634976740b3842fe1c19ea08a350ecb07ba295",
+      "source_path": "paper_data/confirmatory/source_provenance_repair_20260719.json",
+      "source_sha256": "bdb3aa3bf6552b2f245f9a8d66634976740b3842fe1c19ea08a350ecb07ba295",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/matched_order_smac27m/source_provenance_repair_addendum_20260719.json",
+      "sha256": "c621e9927096601a56c47dd2fa5f4e0df3110862808fe1835c2f7159018ed25c",
+      "source_path": "paper_data/confirmatory/source_provenance_repair_addendum_20260719.json",
+      "source_sha256": "c621e9927096601a56c47dd2fa5f4e0df3110862808fe1835c2f7159018ed25c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_iqm.csv",
+      "sha256": "d6480671871d5b6f6091834a5a88d7d764070dd37d2ef723014ac1b108dc9725",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_iqm.csv",
+      "source_sha256": "d6480671871d5b6f6091834a5a88d7d764070dd37d2ef723014ac1b108dc9725",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_per_seed.csv",
+      "sha256": "e1b0287439ba32b409c47739ade3ce2a96b1b8f68d512993d96077d3ee1b57bd",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_per_seed.csv",
+      "source_sha256": "e1b0287439ba32b409c47739ade3ce2a96b1b8f68d512993d96077d3ee1b57bd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_plot.csv",
+      "sha256": "b09c90a3698accdfc4af38cd98c01afcf946961b1a91f4b5180b9147d5b3d68b",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_plot.csv",
+      "source_sha256": "b09c90a3698accdfc4af38cd98c01afcf946961b1a91f4b5180b9147d5b3d68b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_probability_of_improvement.csv",
+      "sha256": "45c01b86a444e3d85f6fc6431c808a9b24e872c3971f1d2f663b2b6157d5682a",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_probability_of_improvement.csv",
+      "source_sha256": "45c01b86a444e3d85f6fc6431c808a9b24e872c3971f1d2f663b2b6157d5682a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_profile.csv",
+      "sha256": "53e2b8a76a22b56dc968d35ab82f6f3fc00d30b712aac04055bfd38ebd3e5274",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_profile.csv",
+      "source_sha256": "53e2b8a76a22b56dc968d35ab82f6f3fc00d30b712aac04055bfd38ebd3e5274",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_raw.csv",
+      "sha256": "f3def3961b686de20305351fec95828d8b21aa2309daf5ada6d5bf789042908e",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_raw.csv",
+      "source_sha256": "f3def3961b686de20305351fec95828d8b21aa2309daf5ada6d5bf789042908e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_ablation/smac3s5z_vs_3s6z_order_ablation_current_summary.csv",
+      "sha256": "57d6fd5ceb0a5d152c4cf9280b734982f7343ea786c8b2d3c4ec37b3803a6459",
+      "source_path": "paper_data/e12_order_ablation_current/data/smac3s5z_vs_3s6z_order_ablation_current_summary.csv",
+      "source_sha256": "57d6fd5ceb0a5d152c4cf9280b734982f7343ea786c8b2d3c4ec37b3803a6459",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_iqm.csv",
+      "sha256": "b3497fe246be0a813082075aaa98799160208981752b28fee6b84a8f7cc59002",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_iqm.csv",
+      "source_sha256": "b3497fe246be0a813082075aaa98799160208981752b28fee6b84a8f7cc59002",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_per_seed.csv",
+      "sha256": "60b75a63d1e3de4b010ed8e10bed1dd91d63a44a59dfc7677b1601b9a45c63b9",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_per_seed.csv",
+      "source_sha256": "60b75a63d1e3de4b010ed8e10bed1dd91d63a44a59dfc7677b1601b9a45c63b9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_plot.csv",
+      "sha256": "eb7f115b12d0ac997af15696f06269fc6ffa211e65ed7b6a75f528841da62d0c",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_plot.csv",
+      "source_sha256": "eb7f115b12d0ac997af15696f06269fc6ffa211e65ed7b6a75f528841da62d0c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_probability_of_improvement.csv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_probability_of_improvement.csv",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_profile.csv",
+      "sha256": "e9afa821480e175bd1b7e35b7971e537803be88d540567adb9456012a8926f26",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_profile.csv",
+      "source_sha256": "e9afa821480e175bd1b7e35b7971e537803be88d540567adb9456012a8926f26",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_raw.csv",
+      "sha256": "f5811b5b1f68fbabfbc0187bf1512dfdfb76da8a3f2f4322d21f36d6a4d2e412",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_raw.csv",
+      "source_sha256": "f5811b5b1f68fbabfbc0187bf1512dfdfb76da8a3f2f4322d21f36d6a4d2e412",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_priority/smac3s5z_vs_3s6z_rhappo_priority_desc_current_summary.csv",
+      "sha256": "6384c878e3fcbd75b607f800d1a813ed486735c274765409fc866d9e7d8e1420",
+      "source_path": "paper_data/e14_current/data/smac3s5z_vs_3s6z_rhappo_priority_desc_current_summary.csv",
+      "source_sha256": "6384c878e3fcbd75b607f800d1a813ed486735c274765409fc866d9e7d8e1420",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_iqm.csv",
+      "sha256": "74f2f0377523b49c969c2daf230d73a1ae456eb86067636f2f75f0194f5ee51a",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_iqm.csv",
+      "source_sha256": "74f2f0377523b49c969c2daf230d73a1ae456eb86067636f2f75f0194f5ee51a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_per_seed.csv",
+      "sha256": "a60a379efd8001aa3112efc7ebe0f3515385ce258a5271418b3ffac562af08b1",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_per_seed.csv",
+      "source_sha256": "a60a379efd8001aa3112efc7ebe0f3515385ce258a5271418b3ffac562af08b1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_plot.csv",
+      "sha256": "e0a0684b2005a4a871c883f54283393079a8c660b9c3e79910733b85c87dca02",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_plot.csv",
+      "source_sha256": "e0a0684b2005a4a871c883f54283393079a8c660b9c3e79910733b85c87dca02",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_probability_of_improvement.csv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_probability_of_improvement.csv",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_profile.csv",
+      "sha256": "7f07df428b1a0714aebcd1c190b3c01b0e19e6f447290a77dd1fefc3bd21d5ce",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_profile.csv",
+      "source_sha256": "7f07df428b1a0714aebcd1c190b3c01b0e19e6f447290a77dd1fefc3bd21d5ce",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_raw.csv",
+      "sha256": "450bf6342ed4efe52bbe05d13180dad053a95a613e8488e2e6e096b1a4652b2a",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_raw.csv",
+      "source_sha256": "450bf6342ed4efe52bbe05d13180dad053a95a613e8488e2e6e096b1a4652b2a",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/order_shuffle/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_summary.csv",
+      "sha256": "384def4eeda82c7567b29bc6d929763f66d310772983ac8bc176591917374100",
+      "source_path": "paper_data/e12_full_shuffle_current/data/smac3s5z_vs_3s6z_rhappo_full_shuffle_current_summary.csv",
+      "source_sha256": "384def4eeda82c7567b29bc6d929763f66d310772983ac8bc176591917374100",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/a2po_curve_iqm.csv",
+      "sha256": "f3f878e914fad2686314b75d67365817a36bb74d0fc1ce6f6bf9ae368872630d",
+      "source_path": "paper_data/pooled_27m/a2po_curve_iqm.csv",
+      "source_sha256": "f3f878e914fad2686314b75d67365817a36bb74d0fc1ce6f6bf9ae368872630d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/a2po_curves_raw.csv",
+      "sha256": "705b787abef788c81bef7a00c2d36aa2a89c0dab611f402cd431816e1a37919e",
+      "source_path": "paper_data/pooled_27m/a2po_curves_raw.csv",
+      "source_sha256": "705b787abef788c81bef7a00c2d36aa2a89c0dab611f402cd431816e1a37919e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/analysis_protocol.json",
+      "sha256": "847204305bcbd1b6b775f286edb8c683599a00f6ee51fef300108ba27fe3cefb",
+      "source_path": "paper_data/pooled_27m/analysis_protocol.json",
+      "source_sha256": "847204305bcbd1b6b775f286edb8c683599a00f6ee51fef300108ba27fe3cefb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/clip_curve_iqm.csv",
+      "sha256": "7b9a4a54f121b9b421b1b7cbbd01b37d1b905243f4b4a1459c12df99a980d2f5",
+      "source_path": "paper_data/pooled_27m/clip_curve_iqm.csv",
+      "source_sha256": "7b9a4a54f121b9b421b1b7cbbd01b37d1b905243f4b4a1459c12df99a980d2f5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/clip_curves_raw.csv",
+      "sha256": "6ae31c6f74834f12903bac43bba6cb52f966ce3ed733956af1a82211d70d0375",
+      "source_path": "paper_data/pooled_27m/clip_curves_raw.csv",
+      "source_sha256": "6ae31c6f74834f12903bac43bba6cb52f966ce3ed733956af1a82211d70d0375",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/iqm_summary.csv",
+      "sha256": "1e934ee401403f3cdcd37f700cce774d0ddee04a022022539015932e3a568526",
+      "source_path": "paper_data/pooled_27m/iqm_summary.csv",
+      "source_sha256": "1e934ee401403f3cdcd37f700cce774d0ddee04a022022539015932e3a568526",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/paired_differences.csv",
+      "sha256": "5916539a556a14509f0eef38ad687fe62810b8d19c44627f2834f9ac0ce516e1",
+      "source_path": "paper_data/pooled_27m/paired_differences.csv",
+      "source_sha256": "5916539a556a14509f0eef38ad687fe62810b8d19c44627f2834f9ac0ce516e1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/per_seed.csv",
+      "sha256": "2e466734869c636081b5712215a111cd349b6d246bdf7c38035ab361146fa948",
+      "source_path": "paper_data/pooled_27m/per_seed.csv",
+      "source_sha256": "2e466734869c636081b5712215a111cd349b6d246bdf7c38035ab361146fa948",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/primary_curve_iqm.csv",
+      "sha256": "7c80ac0550eeb3775d94f77a14c16cdbc441607d75b2c2ed1f34b86e3f526115",
+      "source_path": "paper_data/pooled_27m/primary_curve_iqm.csv",
+      "source_sha256": "7c80ac0550eeb3775d94f77a14c16cdbc441607d75b2c2ed1f34b86e3f526115",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/primary_curves_raw.csv",
+      "sha256": "ccbf942bac9842edf96b1a0d5c7d4837ab98854076cdb764ea78dfe916ea8928",
+      "source_path": "paper_data/pooled_27m/primary_curves_raw.csv",
+      "source_sha256": "ccbf942bac9842edf96b1a0d5c7d4837ab98854076cdb764ea78dfe916ea8928",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/primary_smac27m/probability_of_improvement.csv",
+      "sha256": "2734b09921cc405929ee1d11558bfbb9ddae165248bbb596c04bd3aaf5c0c866",
+      "source_path": "paper_data/pooled_27m/probability_of_improvement.csv",
+      "source_sha256": "2734b09921cc405929ee1d11558bfbb9ddae165248bbb596c04bd3aaf5c0c866",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_iqm.csv",
+      "sha256": "d7c9dc0d80eb3ffcba9356fb6219b831ed3eb299093671ec800072495a780b22",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_iqm.csv",
+      "source_sha256": "d7c9dc0d80eb3ffcba9356fb6219b831ed3eb299093671ec800072495a780b22",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_per_seed.csv",
+      "sha256": "481d2c8bad75b66aa56872ea9cdc1d3d15321e98493787bc620245da93ba5094",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_per_seed.csv",
+      "source_sha256": "481d2c8bad75b66aa56872ea9cdc1d3d15321e98493787bc620245da93ba5094",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_plot.csv",
+      "sha256": "c35a86534b97c4d061e2b5419f822ba2c031f1eab52b3734ca924f1be9d49ea0",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_plot.csv",
+      "source_sha256": "c35a86534b97c4d061e2b5419f822ba2c031f1eab52b3734ca924f1be9d49ea0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_probability_of_improvement.csv",
+      "sha256": "6fda4ab0078fb838f44d13e58ae5852aaf70912cc6d205488a6dac6d743a0e47",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_probability_of_improvement.csv",
+      "source_sha256": "6fda4ab0078fb838f44d13e58ae5852aaf70912cc6d205488a6dac6d743a0e47",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_profile.csv",
+      "sha256": "9909b671e72d8c158f9930ec4d149df799dd7e46cbc98fd6b656e0ad889454ff",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_profile.csv",
+      "source_sha256": "9909b671e72d8c158f9930ec4d149df799dd7e46cbc98fd6b656e0ad889454ff",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_raw.csv",
+      "sha256": "19d980c814b6a3c1ac462a38df2a9eb4475897745235d34653881294fe2a91d1",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_raw.csv",
+      "source_sha256": "19d980c814b6a3c1ac462a38df2a9eb4475897745235d34653881294fe2a91d1",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_3s5z_vs_3s6z/smac3s5z_vs_3s6z_happo_vs_rhappo_current_summary.csv",
+      "sha256": "5320564a57f804f34c08cb9eb9cd1e49f406a04fc6ce1ddff7afae5ab2384e39",
+      "source_path": "paper_data/e12_current/data/smac3s5z_vs_3s6z_happo_vs_rhappo_current_summary.csv",
+      "source_sha256": "5320564a57f804f34c08cb9eb9cd1e49f406a04fc6ce1ddff7afae5ab2384e39",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_completed_iqm_summary.csv",
+      "sha256": "cbdd04b0b6c7d956696ca98304124eb6f4f34f32a7aa3433085252a2661d88eb",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_completed_iqm_summary.csv",
+      "source_sha256": "cbdd04b0b6c7d956696ca98304124eb6f4f34f32a7aa3433085252a2661d88eb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_completed_seed_summary.csv",
+      "sha256": "d0a65e043646d9d237a85eb95c4665aaff84273a804fc239072760fbe0ddf2a8",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_completed_seed_summary.csv",
+      "source_sha256": "d0a65e043646d9d237a85eb95c4665aaff84273a804fc239072760fbe0ddf2a8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_iqm.csv",
+      "sha256": "4095fb13f100e6af6bf8a7c35dcdd14a04d4359949cde088d4412e0b5c37a95c",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_iqm.csv",
+      "source_sha256": "4095fb13f100e6af6bf8a7c35dcdd14a04d4359949cde088d4412e0b5c37a95c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_per_seed.csv",
+      "sha256": "d0a65e043646d9d237a85eb95c4665aaff84273a804fc239072760fbe0ddf2a8",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_per_seed.csv",
+      "source_sha256": "d0a65e043646d9d237a85eb95c4665aaff84273a804fc239072760fbe0ddf2a8",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_plot.csv",
+      "sha256": "c3caac4313c052245885dd42a0259c09072e1c382e3267a802e52d6590fec0d0",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_plot.csv",
+      "source_sha256": "c3caac4313c052245885dd42a0259c09072e1c382e3267a802e52d6590fec0d0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_probability_of_improvement.csv",
+      "sha256": "c43deb8fdfcd5b9e36cf8cfecdbe81ed4d2ba53b7a905dd5a022bb44e8c46022",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_probability_of_improvement.csv",
+      "source_sha256": "c43deb8fdfcd5b9e36cf8cfecdbe81ed4d2ba53b7a905dd5a022bb44e8c46022",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_profile.csv",
+      "sha256": "432a7bf9b36202446f53366b87e4ebf88aae692ea1d7441656a5eba5f800f6a7",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_profile.csv",
+      "source_sha256": "432a7bf9b36202446f53366b87e4ebf88aae692ea1d7441656a5eba5f800f6a7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_raw.csv",
+      "sha256": "95f6fb609fe24134e48a9e31172acbf8f52f7d6c18a1762649ea9c259cc5c404",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_raw.csv",
+      "source_sha256": "95f6fb609fe24134e48a9e31172acbf8f52f7d6c18a1762649ea9c259cc5c404",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_a2po/smac27m_a2po_vs_r_a2po_official_current_summary.csv",
+      "sha256": "cbdd04b0b6c7d956696ca98304124eb6f4f34f32a7aa3433085252a2661d88eb",
+      "source_path": "paper_data/official_faithful_current/data/smac27m_a2po_vs_r_a2po_official_current_summary.csv",
+      "source_sha256": "cbdd04b0b6c7d956696ca98304124eb6f4f34f32a7aa3433085252a2661d88eb",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_iqm.csv",
+      "sha256": "037eb6282e13c81157e003f4b639bd67522af0d732a445ace2b45e4d2ca20c66",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_iqm.csv",
+      "source_sha256": "037eb6282e13c81157e003f4b639bd67522af0d732a445ace2b45e4d2ca20c66",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_per_seed.csv",
+      "sha256": "492327e0cd2523ca106d068f86cbce6328a488d91d741843fc0a8aa21e892980",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_per_seed.csv",
+      "source_sha256": "492327e0cd2523ca106d068f86cbce6328a488d91d741843fc0a8aa21e892980",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_plot.csv",
+      "sha256": "e6b4af8b6d5a49ee3d0cf580e071677a9d90ca3d61d7686fe15a3aba97ef0b25",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_plot.csv",
+      "source_sha256": "e6b4af8b6d5a49ee3d0cf580e071677a9d90ca3d61d7686fe15a3aba97ef0b25",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_probability_of_improvement.csv",
+      "sha256": "9cc5d2c148a087829a8b4fa7efb1a2bb6580f59ef412220d7745963cecfea5db",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_probability_of_improvement.csv",
+      "source_sha256": "9cc5d2c148a087829a8b4fa7efb1a2bb6580f59ef412220d7745963cecfea5db",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_profile.csv",
+      "sha256": "589f2dd598fd73690842bbe6cba4d7c1fb1d1c0152f2079519172a8b8f9a496d",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_profile.csv",
+      "source_sha256": "589f2dd598fd73690842bbe6cba4d7c1fb1d1c0152f2079519172a8b8f9a496d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_raw.csv",
+      "sha256": "11d67a9f8502db4329fbca39a14fe926a76ae236d810d35464cd125cc85dc510",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_raw.csv",
+      "source_sha256": "11d67a9f8502db4329fbca39a14fe926a76ae236d810d35464cd125cc85dc510",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/smac_mmm2/smacMMM2_happo_vs_rhappo_current_summary.csv",
+      "sha256": "9f14f9f72ad83694375e4a23248224b6f0a95dbdbaf44e65643b2cb999c41517",
+      "source_path": "paper_data/e13_current/data/smacMMM2_happo_vs_rhappo_current_summary.csv",
+      "source_sha256": "9f14f9f72ad83694375e4a23248224b6f0a95dbdbaf44e65643b2cb999c41517",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_compression_diagnostics_iqm.csv",
+      "sha256": "92f9bcf66b57a15c7642c46b028c10831bc72bb0ad1521bf059f23faaf8c9e1d",
+      "source_path": "paper_data/figures/data/ant_compression_diagnostics_iqm.csv",
+      "source_sha256": "92f9bcf66b57a15c7642c46b028c10831bc72bb0ad1521bf059f23faaf8c9e1d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_compression_diagnostics_raw.csv",
+      "sha256": "c3d53622995a2fcc218751ec05811bae41f2f98ed0d2ee929fa3a3b2c49ba063",
+      "source_path": "paper_data/figures/data/ant_compression_diagnostics_raw.csv",
+      "source_sha256": "c3d53622995a2fcc218751ec05811bae41f2f98ed0d2ee929fa3a3b2c49ba063",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_compression_late50_diagnostics_iqm.csv",
+      "sha256": "aee23b5cf7ec4efd96aabdd09860a0e83190a34d93fb84ee09c716ebf41d20d7",
+      "source_path": "paper_data/figures/data/ant_compression_late50_diagnostics_iqm.csv",
+      "source_sha256": "aee23b5cf7ec4efd96aabdd09860a0e83190a34d93fb84ee09c716ebf41d20d7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_compression_late50_diagnostics_raw.csv",
+      "sha256": "842bd92dead23b4f0e5a61879c578645483b6f0a196cc9a12009e76aa03e63bc",
+      "source_path": "paper_data/figures/data/ant_compression_late50_diagnostics_raw.csv",
+      "source_sha256": "842bd92dead23b4f0e5a61879c578645483b6f0a196cc9a12009e76aa03e63bc",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ess_iqm.csv",
+      "sha256": "e7dc12310ebc8c6a0dbece4a143ce3adeefd845328cacc9cee9a612de3256b5d",
+      "source_path": "paper_data/figures/data/ant_ess_iqm.csv",
+      "source_sha256": "e7dc12310ebc8c6a0dbece4a143ce3adeefd845328cacc9cee9a612de3256b5d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ess_plot.csv",
+      "sha256": "b654de75a66bba5908788f5aedda9046e591431b6d3d243f3e820df4792af7c0",
+      "source_path": "paper_data/figures/data/ant_ess_plot.csv",
+      "source_sha256": "b654de75a66bba5908788f5aedda9046e591431b6d3d243f3e820df4792af7c0",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ess_raw.csv",
+      "sha256": "0b6407a02e2c953f835fe2b4a510e2bde5a08b29696ccf99ad5564e9a839767e",
+      "source_path": "paper_data/figures/data/ant_ess_raw.csv",
+      "source_sha256": "0b6407a02e2c953f835fe2b4a510e2bde5a08b29696ccf99ad5564e9a839767e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ratio_variance_iqm.csv",
+      "sha256": "22c47aebd85b055c1a62e446bbe094e01350d2066a0b21c1eb75db703d82f704",
+      "source_path": "paper_data/figures/data/ant_ratio_variance_iqm.csv",
+      "source_sha256": "22c47aebd85b055c1a62e446bbe094e01350d2066a0b21c1eb75db703d82f704",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ratio_variance_plot.csv",
+      "sha256": "10294896934c71b1bc4e460a34403370b572cde9995df2b64f34f8b88b8a6237",
+      "source_path": "paper_data/figures/data/ant_ratio_variance_plot.csv",
+      "source_sha256": "10294896934c71b1bc4e460a34403370b572cde9995df2b64f34f8b88b8a6237",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_ratio_variance_raw.csv",
+      "sha256": "eb303e3f6606962e0d398fa12535f84779fdd3239a4694d031557459b515641f",
+      "source_path": "paper_data/figures/data/ant_ratio_variance_raw.csv",
+      "source_sha256": "eb303e3f6606962e0d398fa12535f84779fdd3239a4694d031557459b515641f",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_return_iqm.csv",
+      "sha256": "a36206e77ed0e31c8475ac49ab82f07015b30150dfd3866a3cb96019cf58a4b4",
+      "source_path": "paper_data/figures/data/ant_return_iqm.csv",
+      "source_sha256": "a36206e77ed0e31c8475ac49ab82f07015b30150dfd3866a3cb96019cf58a4b4",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_return_plot.csv",
+      "sha256": "3b016b8ea47842b4fe6772cafd3ee4616a12797d1e6124bb0e206dc87cd28c0d",
+      "source_path": "paper_data/figures/data/ant_return_plot.csv",
+      "source_sha256": "3b016b8ea47842b4fe6772cafd3ee4616a12797d1e6124bb0e206dc87cd28c0d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/ant_return_raw.csv",
+      "sha256": "4e178da3f9f507576b5588885bf506a32bf22b62c8dab84b158ff42bd0fdf061",
+      "source_path": "paper_data/figures/data/ant_return_raw.csv",
+      "source_sha256": "4e178da3f9f507576b5588885bf506a32bf22b62c8dab84b158ff42bd0fdf061",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/exact_dag_boundary.csv",
+      "sha256": "f08fb5a4894dc78f9edec04239c0e58988c825a283f4dba770ad8c47e3c99141",
+      "source_path": "paper_data/figures/data/exact_dag_boundary.csv",
+      "source_sha256": "f08fb5a4894dc78f9edec04239c0e58988c825a283f4dba770ad8c47e3c99141",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/exact_forest_scaling.csv",
+      "sha256": "612f5d23d8e44f40030fc19f6357ef2d638824dd007310768b363c839136eb2c",
+      "source_path": "paper_data/figures/data/exact_forest_scaling.csv",
+      "source_sha256": "612f5d23d8e44f40030fc19f6357ef2d638824dd007310768b363c839136eb2c",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/halfcheetah_sanity_iqm.csv",
+      "sha256": "5a50d690aea959d0a802a9e76a126643924ddcd47be90d339b85a65ddfa7f6b9",
+      "source_path": "paper_data/figures/data/halfcheetah_sanity_iqm.csv",
+      "source_sha256": "5a50d690aea959d0a802a9e76a126643924ddcd47be90d339b85a65ddfa7f6b9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/halfcheetah_sanity_plot.csv",
+      "sha256": "d053a561ca63b687760fba541d76b3e3d95cc15a4169086649654cdffb4e9ebf",
+      "source_path": "paper_data/figures/data/halfcheetah_sanity_plot.csv",
+      "source_sha256": "d053a561ca63b687760fba541d76b3e3d95cc15a4169086649654cdffb4e9ebf",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/halfcheetah_sanity_raw.csv",
+      "sha256": "c7e9b94b1865f42b167cf7b7b297bcff69331b1c57167eb0cf6084c35a268765",
+      "source_path": "paper_data/figures/data/halfcheetah_sanity_raw.csv",
+      "source_sha256": "c7e9b94b1865f42b167cf7b7b297bcff69331b1c57167eb0cf6084c35a268765",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_clip_happo_vs_r_clip_happo_iqm.csv",
+      "sha256": "f75a0d5fa1ce121cd589630ecf401d6f106488a226cecc82e5638f5c36481c65",
+      "source_path": "paper_data/figures/data/smac27m_clip_happo_vs_r_clip_happo_iqm.csv",
+      "source_sha256": "f75a0d5fa1ce121cd589630ecf401d6f106488a226cecc82e5638f5c36481c65",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_clip_happo_vs_r_clip_happo_plot.csv",
+      "sha256": "7492a0e672ef1e352f63ded841c0f5c678c87ca56ec510ea14e2d00f04c0f3c5",
+      "source_path": "paper_data/figures/data/smac27m_clip_happo_vs_r_clip_happo_plot.csv",
+      "source_sha256": "7492a0e672ef1e352f63ded841c0f5c678c87ca56ec510ea14e2d00f04c0f3c5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_clip_happo_vs_r_clip_happo_raw.csv",
+      "sha256": "dc308843c1c35ec6c93f6f21b4b737ff9345d3bd2e53ba0cdcac0903de1dafa7",
+      "source_path": "paper_data/figures/data/smac27m_clip_happo_vs_r_clip_happo_raw.csv",
+      "source_sha256": "dc308843c1c35ec6c93f6f21b4b737ff9345d3bd2e53ba0cdcac0903de1dafa7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_happo_vs_rhappo_iqm.csv",
+      "sha256": "40ed50fb7d50dca1a08599c479e55f79c8d3a14c0f90b2141170b1b3ce3cad04",
+      "source_path": "paper_data/figures/data/smac27m_happo_vs_rhappo_iqm.csv",
+      "source_sha256": "40ed50fb7d50dca1a08599c479e55f79c8d3a14c0f90b2141170b1b3ce3cad04",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_happo_vs_rhappo_plot.csv",
+      "sha256": "4259e8eec645b2050fd27df5afff30e643ab0f018e13279807678133cebcf8c3",
+      "source_path": "paper_data/figures/data/smac27m_happo_vs_rhappo_plot.csv",
+      "source_sha256": "4259e8eec645b2050fd27df5afff30e643ab0f018e13279807678133cebcf8c3",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_happo_vs_rhappo_raw.csv",
+      "sha256": "04485eaeed53b041b875e5585805f39b6f65b37159a167b1025fee71fb1e716e",
+      "source_path": "paper_data/figures/data/smac27m_happo_vs_rhappo_raw.csv",
+      "source_sha256": "04485eaeed53b041b875e5585805f39b6f65b37159a167b1025fee71fb1e716e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_shape_sensitivity_iqm.csv",
+      "sha256": "f9b8bd042f6ce76847863f1b94b2e7a52185ee8d331e6ae6b3546ebcea78fa84",
+      "source_path": "paper_data/figures/data/smac27m_shape_sensitivity_iqm.csv",
+      "source_sha256": "f9b8bd042f6ce76847863f1b94b2e7a52185ee8d331e6ae6b3546ebcea78fa84",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_shape_sensitivity_plot.csv",
+      "sha256": "44e91d13130c47faf3835fba5477f22cb1daf29b69f1837f7a519214251803fd",
+      "source_path": "paper_data/figures/data/smac27m_shape_sensitivity_plot.csv",
+      "source_sha256": "44e91d13130c47faf3835fba5477f22cb1daf29b69f1837f7a519214251803fd",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac27m_shape_sensitivity_raw.csv",
+      "sha256": "b3ae2e6687a931ebb46f3f8da61efc358a4e3800ac0f7bc677933c17b5e9aa93",
+      "source_path": "paper_data/figures/data/smac27m_shape_sensitivity_raw.csv",
+      "source_sha256": "b3ae2e6687a931ebb46f3f8da61efc358a4e3800ac0f7bc677933c17b5e9aa93",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac3s5z_happo_vs_rhappo_iqm.csv",
+      "sha256": "2170dc507071d4c494f804b59f619e41934b518d4fa2dfba2047f75e4e9e5cb7",
+      "source_path": "paper_data/figures/data/smac3s5z_happo_vs_rhappo_iqm.csv",
+      "source_sha256": "2170dc507071d4c494f804b59f619e41934b518d4fa2dfba2047f75e4e9e5cb7",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac3s5z_happo_vs_rhappo_plot.csv",
+      "sha256": "a50852649ffc591507d41c5866b4360117a7d4de2c53d5dd66952031d612155b",
+      "source_path": "paper_data/figures/data/smac3s5z_happo_vs_rhappo_plot.csv",
+      "source_sha256": "a50852649ffc591507d41c5866b4360117a7d4de2c53d5dd66952031d612155b",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/smac3s5z_happo_vs_rhappo_raw.csv",
+      "sha256": "2845eeef9c7ae55b885af298bff1f18cc9be579695d2b6ba09ddce3b0d57bb97",
+      "source_path": "paper_data/figures/data/smac3s5z_happo_vs_rhappo_raw.csv",
+      "source_sha256": "2845eeef9c7ae55b885af298bff1f18cc9be579695d2b6ba09ddce3b0d57bb97",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/structural_factor_counts.csv",
+      "sha256": "fcf043e54ebebf873a46ae7e015b572911635113c1afd187a07408b892da710e",
+      "source_path": "paper_data/figures/data/structural_factor_counts.csv",
+      "source_sha256": "fcf043e54ebebf873a46ae7e015b572911635113c1afd187a07408b892da710e",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/walker2d_main_iqm.csv",
+      "sha256": "30bfff88e7e19fc4021aa6ba734fa5ab4474f685220a834b171c57453f9b1446",
+      "source_path": "paper_data/figures/data/walker2d_main_iqm.csv",
+      "source_sha256": "30bfff88e7e19fc4021aa6ba734fa5ab4474f685220a834b171c57453f9b1446",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/walker2d_main_plot.csv",
+      "sha256": "871bf0cedf8fc75217ff3ca7571ba7bab2411d2ccb111679776e3827b08558ef",
+      "source_path": "paper_data/figures/data/walker2d_main_plot.csv",
+      "source_sha256": "871bf0cedf8fc75217ff3ca7571ba7bab2411d2ccb111679776e3827b08558ef",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "data/traces/walker2d_main_raw.csv",
+      "sha256": "fd9bef323891f8e03d8fff1d68f4ed7869737b886978fcadcce986165a91d4bf",
+      "source_path": "paper_data/figures/data/walker2d_main_raw.csv",
+      "source_sha256": "fd9bef323891f8e03d8fff1d68f4ed7869737b886978fcadcce986165a91d4bf",
+      "byte_identical_to_source": true
+    }
+  ],
+  "source_kernels": [
+    {
+      "path": "rhappo/studies/__init__.py",
+      "sha256": "70709e80c4a10c533d5fd85490e20003268ee331d1202160c9ef052cadc8da08"
+    },
+    {
+      "path": "rhappo/studies/coparent/__init__.py",
+      "sha256": "3a9e089d9e275cf14c40469b19ff638148c92086ddcba353703edfa328998183",
+      "source_path": "post_review/controlled/e4_coparent/__init__.py",
+      "source_sha256": "3a9e089d9e275cf14c40469b19ff638148c92086ddcba353703edfa328998183",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/coparent/environment.py",
+      "sha256": "46f85f8201cb7e0948a4ba4ce4d9bfaed11dcb44470d7114b83fbdce27782660",
+      "source_path": "post_review/controlled/e4_coparent/environment.py",
+      "source_sha256": "46f85f8201cb7e0948a4ba4ce4d9bfaed11dcb44470d7114b83fbdce27782660",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/coparent/exact_oracle.py",
+      "sha256": "c66a1bde8dbf8c0a18413cc1084374b2ba8da9aac05bf6e9acce9a23eaca0c72",
+      "source_path": "post_review/controlled/e4_coparent/exact_oracle.py",
+      "source_sha256": "c66a1bde8dbf8c0a18413cc1084374b2ba8da9aac05bf6e9acce9a23eaca0c72",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/coparent/masks.py",
+      "sha256": "12162b94da7c3c741211ec93428074b40fd840d2082f4a2402a7134ac9ea6a62",
+      "source_path": "post_review/controlled/e4_coparent/masks.py",
+      "source_sha256": "12162b94da7c3c741211ec93428074b40fd840d2082f4a2402a7134ac9ea6a62",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/coparent/tabular_ppo.py",
+      "sha256": "d973d33945c7ea8df7dc88d6ab8cbf82bdbbdb6895068190c68547eadbb4c182",
+      "source_path": "post_review/controlled/e4_coparent/tabular_ppo.py",
+      "source_sha256": "d973d33945c7ea8df7dc88d6ab8cbf82bdbbdb6895068190c68547eadbb4c182",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/gap/__init__.py",
+      "sha256": "70709e80c4a10c533d5fd85490e20003268ee331d1202160c9ef052cadc8da08"
+    },
+    {
+      "path": "rhappo/studies/gap/gap_factorial.py",
+      "sha256": "984cbd5c56960f46b5fae730c39fc2d882bd885d40efc0f7d3f47c92f3d1573d",
+      "source_path": "post_review/controlled/e2/gap_factorial.py",
+      "source_sha256": "984cbd5c56960f46b5fae730c39fc2d882bd885d40efc0f7d3f47c92f3d1573d",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/gap/gap_factorial_stress.py",
+      "sha256": "1a4d5b98a5276c389bfd44bdea1d92b2347dc456d305ce2726784a738ec7a591",
+      "source_path": "post_review/controlled/e2/gap_factorial_stress.py",
+      "source_sha256": "5be89bc8f52407dad82cd9f0d424a0d7ff8e31529553ca7f15508e5b65890463",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "rhappo/studies/gradient_probe/__init__.py",
+      "sha256": "70709e80c4a10c533d5fd85490e20003268ee331d1202160c9ef052cadc8da08"
+    },
+    {
+      "path": "rhappo/studies/gradient_probe/audit_core.py",
+      "sha256": "06a450f1c6558f72bd6de9336edfac8e1587f931ee7231caf8fd56d4f96db707",
+      "source_path": "post_review/controlled/e1_audit/audit_core.py",
+      "source_sha256": "06a450f1c6558f72bd6de9336edfac8e1587f931ee7231caf8fd56d4f96db707",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/gradient_probe/checkpoint_audit.py",
+      "sha256": "6866899c7943a19be77b9da1811de7baea029742583ce827b47a04f543f69d90",
+      "source_path": "post_review/controlled/e1_audit/checkpoint_audit.py",
+      "source_sha256": "cbf55848e33085d0688d865de26f1fb4477ae69439a45182bb0e6802d9095ed9",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "rhappo/studies/graph_audit.py",
+      "sha256": "9657b3697c6c1f549cfa9570966822c8f14bd8b84c4f9a5b86b87b12c643907f",
+      "source_path": "post_review/controlled/audit_dags.py",
+      "source_sha256": "5572bb5e050ecdd36470f5cbe99d303b40715f1a4ea2b0604bebde455a424145",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "rhappo/studies/graph_errors/__init__.py",
+      "sha256": "4c30d5abec62f4a159fc1358a1b1afbf206ba3bd9cf64d30ebddd2fdde76cf69",
+      "source_path": "post_review/controlled/e5_graph_misspec/__init__.py",
+      "source_sha256": "4c30d5abec62f4a159fc1358a1b1afbf206ba3bd9cf64d30ebddd2fdde76cf69",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/graph_errors/core.py",
+      "sha256": "0ce6ca87d05178fc0951b9bb55bb2b7aaf8dca02f67ccdedef39f5357cc421b7",
+      "source_path": "post_review/controlled/e5_graph_misspec/core.py",
+      "source_sha256": "2661f3173612afd954c940b61ba4aff4cb4c8be1499d87bc9c222ee2d146cae8",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "rhappo/studies/learning.py",
+      "sha256": "cf042c508d9a5130fe234e9b95df7238c52562438d30c2a91f6aaab0f5db8b9d",
+      "source_path": "post_review/controlled/run_learning.py",
+      "source_sha256": "82702b84ed1eefbb1556975c82c1d59fb50bb96470f4ec4509ec877b81830d16",
+      "byte_identical_to_source": false,
+      "previous_release_sha256_20261204": "27b5c2693134faa7413d339f7935bff324206b3f11ebf34d5825a329782b6636",
+      "release_transformation_20261205": "Public execution/validation contract repair; archived numerical evidence unchanged."
+    },
+    {
+      "path": "rhappo/studies/mainmap/__init__.py",
+      "sha256": "70709e80c4a10c533d5fd85490e20003268ee331d1202160c9ef052cadc8da08"
+    },
+    {
+      "path": "rhappo/studies/mainmap/count_mask.py",
+      "sha256": "fc2c70ba0a4d8b110a279c335ad58fa48e5fd94c1d351009498721c4f64e00b5",
+      "source_path": "post_review/controlled/e1_v2/count_mask.py",
+      "source_sha256": "fc2c70ba0a4d8b110a279c335ad58fa48e5fd94c1d351009498721c4f64e00b5",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/mainmap/count_mask_runner.py",
+      "sha256": "4d10db4d278f250c5e3831a7cd06a87b32bd5bc3896b46bcde774c2ad67fa57a",
+      "source_path": "post_review/controlled/e1_v2/count_mask_runner.py",
+      "source_sha256": "72411d87b293d0fac77155e03849273246dbfa8953e5c3439464fe4a051ed566",
+      "byte_identical_to_source": false
+    },
+    {
+      "path": "rhappo/studies/mainmap/snapshot_state.py",
+      "sha256": "d9949788e2cf43a8ad40c8ab4fe7ba281c452a0b94a5fa6e9e0809141f2353b9",
+      "source_path": "post_review/controlled/e1_v2/snapshot_state.py",
+      "source_sha256": "d9949788e2cf43a8ad40c8ab4fe7ba281c452a0b94a5fa6e9e0809141f2353b9",
+      "byte_identical_to_source": true
+    },
+    {
+      "path": "rhappo/studies/verify.py",
+      "sha256": "de2090f832894cc22af9d63221e2214854f61f9ad9e5860d61973ce44b6fee8a",
+      "source_path": "verify_post_review.py",
+      "source_sha256": "26f416d477f406610b3efa832f8e289d0475a337e6f337aa8d924b7c27522d8e",
+      "byte_identical_to_source": false,
+      "previous_release_sha256_20261204": "29b06ecdd7a76977259b373df1349d1928bac9998079676851556b362993261d",
+      "release_transformation_20261205": "Public execution/validation contract repair; archived numerical evidence unchanged."
+    }
+  ],
+  "data_policy": "Copied numerical evidence; curated benchmark summary retains only paper rows. Original source hashes are retained.",
+  "code_policy": "Canonical package imports and locations; training semantics verified separately by tests and source comparisons."
+}

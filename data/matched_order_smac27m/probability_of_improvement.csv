@@ -1,0 +1,4 @@
+contrast,reference,challenger,probability_of_improvement,ci_low,ci_high,mean_paired_difference
+confirmatory,happo_random_all,rhappo_random_topo,0.88,0.6,1.0,0.13012195121951226
+factor_reduction,happo_random_topo,rhappo_random_topo,0.82,0.48,1.0,0.15176829268292685
+scheduling,happo_random_all,happo_random_topo,0.46,0.08,0.84,-0.021646341463414577

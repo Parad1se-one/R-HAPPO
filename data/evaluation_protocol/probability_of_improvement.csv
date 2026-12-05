@@ -1,0 +1,4 @@
+group,reference_method,challenger_method,probability_of_improvement,ci_low,ci_high,pretty
+smac_27m_main,happo_shuffle,rhappo_shuffle,1.0,1.0,1.0,"1.000 [1.000, 1.000]"
+smac_27m_clip,clip_happo_shuffle,r_clip_happo_shuffle,0.38,0.04,0.76,"0.380 [0.040, 0.760]"
+smac_3s5z_main,happo_shuffle,rhappo_shuffle,0.32,0.0,0.68,"0.320 [0.000, 0.680]"

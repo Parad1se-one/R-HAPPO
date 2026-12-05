@@ -1,0 +1,144 @@
+{
+  "version": "1.0.0rc6",
+  "previous_version": "1.0.0rc5",
+  "date": "2026-12-05",
+  "scope": "Complete English entry point and state-preserving bilingual navigation; shared source-bound evidence",
+  "original_module": "R-HAPPO 1.0.0rc5 demo/index.html",
+  "original_module_sha256": "f9ee77c1cbeaee84e3bc917776a6b9c1d10a42f2b6fc80fcc45e151c355c66b0",
+  "original_platform_modified": false,
+  "data_files_unchanged": 337,
+  "protected_payload": [
+    {
+      "directory": "data",
+      "files": 337,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "paper",
+      "files": 13,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "configs",
+      "files": 1,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "rhappo/configs/dags",
+      "files": 13,
+      "status": "BYTE_IDENTICAL"
+    },
+    {
+      "directory": "external",
+      "files": 453,
+      "status": "BYTE_IDENTICAL"
+    }
+  ],
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "english_catalog_entries": 288,
+  "changed_or_added": [
+    {
+      "path": "CITATION.cff",
+      "before_sha256": "23fa778488de363cd6e592b0fe814c744a0cc3db5612fd4ed210379b47901814",
+      "after_sha256": "f818a7447d6ea274652566f2cb3f8d396b9206ebb09deccd5a3a2de679615634"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "55a41272add7ae0e5eda0e4645caf3ecd87a00737dc10c1c6794ebb0b8bd5335",
+      "after_sha256": "24dc1a44373b541899e56fd560bf62974031c83930548f9a0e96b3445290f8e9"
+    },
+    {
+      "path": "demo/README.md",
+      "before_sha256": "746a26a8c08bd21a6b4cfacf5af3efbfda56f4afbe93bdad813da93c7d158a3c",
+      "after_sha256": "3b3a6e8a5c262635b655be509d59bada98dfba517054f0fe33c108b0535d604b"
+    },
+    {
+      "path": "demo/evidence.json",
+      "before_sha256": "33cd2f3b06e328be0adc23360660e1eb696910de3ef0163ce22d5b6988fd0f82",
+      "after_sha256": "4fb1740140539c36511d14428a25db575fd57e468cf0842a8f4454cb2a7dd666"
+    },
+    {
+      "path": "demo/i18n-qa.mjs",
+      "before_sha256": null,
+      "after_sha256": "f253950c4bb65ed076d0aebc5fcaf1d3a070871a8164162debd918747692aee0"
+    },
+    {
+      "path": "demo/index.en.html",
+      "before_sha256": null,
+      "after_sha256": "bf0a91319cdbddf9803e4e776ac7946d224b98eb42e8866446aa34e002670e27"
+    },
+    {
+      "path": "demo/index.html",
+      "before_sha256": "f9ee77c1cbeaee84e3bc917776a6b9c1d10a42f2b6fc80fcc45e151c355c66b0",
+      "after_sha256": "c6681feb59cb80e1032b408fc18cb7984cebe978825c4aedd841b866444ea9c0"
+    },
+    {
+      "path": "demo/src/app.js",
+      "before_sha256": "889e5e05a047d8be79f07c93907c02e1e6430e2ac1a2963e319c67f41977b88a",
+      "after_sha256": "0df7afa3dacd07e7d4c4761a4eb4b0218fc8ede042a2982bbe3082cf191c202d"
+    },
+    {
+      "path": "demo/src/en.json",
+      "before_sha256": null,
+      "after_sha256": "1b813e0a09e736c0e3036704bb8fb028c1fb918aa93289b235335891a9758b82"
+    },
+    {
+      "path": "demo/src/index.html",
+      "before_sha256": "f27e8485a180032e154c357e3bdff9687a86a2443cf6b4bf928047744bdfd9ee",
+      "after_sha256": "7717dcd2fe0191967c11644f2e00bf88d7ea8a946f4f7924d78016094729177b"
+    },
+    {
+      "path": "demo/src/style.css",
+      "before_sha256": "40466fefa5feb27f6919405637dde7f7069dd9ba7b9b7817320e4d7bc40f367d",
+      "after_sha256": "a126af44485b5c6075956718f83ff7115701c751e5a6de75e2b9b02dba5b11e4"
+    },
+    {
+      "path": "demo/verify.mjs",
+      "before_sha256": "9e2a2229e8bbd9b2ac1dceb9fcfbb25361fde6589ce6caa3761a110ef62b46c1",
+      "after_sha256": "82e2feee4f633fa791db3d8a524e465f640561ce744e9cbe96bb0e03022dd410"
+    },
+    {
+      "path": "docs/MAINTAINING.md",
+      "before_sha256": "baed9cc83f958ba77f4a10362bc45b79aa3fa6d6c3f9b5df0dd106cf8a328269",
+      "after_sha256": "326c46b22cb89f3fbe75feca905ee9d98bcc847752e807d3fc6c49bc1f7e7db4"
+    },
+    {
+      "path": "provenance/relocation.csv",
+      "before_sha256": "39eba359c73be20daf5999b5afad8a3f920b29dfe2d0f02a75d14d4ee815856e",
+      "after_sha256": "3f41cdb0a402967fb61fb38c42e9804bf45a95c461c003ea7da052c70ca56932"
+    },
+    {
+      "path": "pyproject.toml",
+      "before_sha256": "4f12917f700328b8efea5c4d067d81f51915cae846e1539730f62fb4de49c099",
+      "after_sha256": "be58eb061d75100d675acd1f9337df1bed21fb2b7cd0710361568520b8c871fd"
+    },
+    {
+      "path": "rhappo/__init__.py",
+      "before_sha256": "777270fc7e823dcc6aa44dfb778e44bf575ad4974153a39307942d7ce02eeb2c",
+      "after_sha256": "6ddef1a7bebd819f2a0c58c438bef6169cb91932e45530c859e82dcf492754ec"
+    },
+    {
+      "path": "scripts/build_demo.py",
+      "before_sha256": "2df769dfd6ed8e7c9567157670d5e9aea93808310e5b48da3c61cf6e9f9c7fc3",
+      "after_sha256": "799f275b904de554b57209d4b6aa9eb8b268bdbce5df0533c2a8549bda666f29"
+    },
+    {
+      "path": "tests/test_demo_i18n.py",
+      "before_sha256": null,
+      "after_sha256": "73e7df6a74f00586072001c4a110eb2f0e3a05a378eaa5558164a200ccd27d49"
+    }
+  ],
+  "github_pushed": false,
+  "website_published": false,
+  "validation_entrypoints": [
+    "python scripts/build_demo.py --check",
+    "node demo/verify.mjs",
+    "python -m pytest -q",
+    "node demo/visual-qa.mjs",
+    "node demo/i18n-qa.mjs",
+    "python scripts/check_release.py"
+  ]
+}

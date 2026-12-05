@@ -1,0 +1,72 @@
+{
+  "category": "factor_supported",
+  "contrasts": {
+    "confirmatory": {
+      "direction": "stable_positive",
+      "mean_paired_difference": 0.13012195121951226,
+      "negative_pairs": 1,
+      "paired_differences": [
+        0.19085365853658542,
+        -0.07499999999999996,
+        0.1625000000000001,
+        0.15731707317073174,
+        0.21493902439024404
+      ],
+      "poi_ci": [
+        0.6,
+        1.0
+      ],
+      "positive_pairs": 4,
+      "probability_of_improvement": 0.88,
+      "ties": 0
+    },
+    "factor_reduction": {
+      "direction": "stable_positive",
+      "mean_paired_difference": 0.15176829268292685,
+      "negative_pairs": 0,
+      "paired_differences": [
+        0.07835365853658538,
+        0.20579268292682928,
+        0.1625000000000001,
+        0.2875,
+        0.02469512195121948
+      ],
+      "poi_ci": [
+        0.48,
+        1.0
+      ],
+      "positive_pairs": 5,
+      "probability_of_improvement": 0.82,
+      "ties": 0
+    },
+    "scheduling": {
+      "direction": "mixed",
+      "mean_paired_difference": -0.021646341463414577,
+      "negative_pairs": 2,
+      "paired_differences": [
+        0.11250000000000004,
+        -0.28079268292682924,
+        0.0,
+        -0.13018292682926824,
+        0.19024390243902456
+      ],
+      "poi_ci": [
+        0.08,
+        0.84
+      ],
+      "positive_pairs": 2,
+      "probability_of_improvement": 0.46,
+      "ties": 1
+    }
+  },
+  "interpretation_guardrails": [
+    "This is an editorial consistency rule, not a conventional significance test.",
+    "Bootstrap intervals are reported but are not converted into binary significance decisions.",
+    "Original seeds 1--5 and confirmatory seeds 6--10 remain separate.",
+    "All complete outcomes remain in the anonymous archive."
+  ],
+  "paper_action": "Report separate confirmatory replication and factor-reduction support; keep original and confirmatory seeds separate.",
+  "rubric_version": 1,
+  "scheduling_share_of_primary_mean_gap": -0.1663542642924081,
+  "schema_version": 1
+}

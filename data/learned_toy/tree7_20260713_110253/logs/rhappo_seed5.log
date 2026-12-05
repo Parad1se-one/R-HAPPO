@@ -1,0 +1,136 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+choose to use cpu...
+share_observation_space:  [Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32), Box(0.0, 1.0, (8,), float32)]
+observation_space:  [Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32), Box(-1.0, 1.0, (8,), float32)]
+action_space:  [Discrete(2), Discrete(2), Discrete(2), Discrete(2), Discrete(2), Discrete(2), Discrete(2)]
+start running
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 5/100 episodes, total num timesteps 10000/200000, FPS 536.
+Average step reward is 0.5094285607337952.
+Some episodes done, average episode reward is 2.016171525257826.
+
+Evaluation average episode reward is 2.3885715007781982.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 10/100 episodes, total num timesteps 20000/200000, FPS 501.
+Average step reward is 0.5604285597801208.
+Some episodes done, average episode reward is 2.1524001075029373.
+
+Evaluation average episode reward is 2.930000066757202.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 15/100 episodes, total num timesteps 30000/200000, FPS 526.
+Average step reward is 0.7053571343421936.
+Some episodes done, average episode reward is 2.571771554225683.
+
+Evaluation average episode reward is 3.4657142162323.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 20/100 episodes, total num timesteps 40000/200000, FPS 528.
+Average step reward is 0.8299285173416138.
+Some episodes done, average episode reward is 3.157885820567608.
+
+Evaluation average episode reward is 3.488571882247925.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 25/100 episodes, total num timesteps 50000/200000, FPS 533.
+Average step reward is 0.8697856664657593.
+Some episodes done, average episode reward is 3.4227429319977762.
+
+Evaluation average episode reward is 3.5557146072387695.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 30/100 episodes, total num timesteps 60000/200000, FPS 540.
+Average step reward is 0.8827142119407654.
+Some episodes done, average episode reward is 3.5100000585913658.
+
+Evaluation average episode reward is 3.5585713386535645.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 35/100 episodes, total num timesteps 70000/200000, FPS 545.
+Average step reward is 0.8869999647140503.
+Some episodes done, average episode reward is 3.5437143407940863.
+
+Evaluation average episode reward is 3.5971429347991943.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 40/100 episodes, total num timesteps 80000/200000, FPS 547.
+Average step reward is 0.8941428065299988.
+Some episodes done, average episode reward is 3.579485761666298.
+
+Evaluation average episode reward is 3.5957143306732178.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 45/100 episodes, total num timesteps 90000/200000, FPS 549.
+Average step reward is 0.8994999527931213.
+Some episodes done, average episode reward is 3.5844000458836556.
+
+Evaluation average episode reward is 3.617142915725708.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 50/100 episodes, total num timesteps 100000/200000, FPS 553.
+Average step reward is 0.8991428017616272.
+Some episodes done, average episode reward is 3.5965714728951452.
+
+Evaluation average episode reward is 3.6371428966522217.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 55/100 episodes, total num timesteps 110000/200000, FPS 553.
+Average step reward is 0.9036428332328796.
+Some episodes done, average episode reward is 3.6071428999304773.
+
+Evaluation average episode reward is 3.6414289474487305.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 60/100 episodes, total num timesteps 120000/200000, FPS 554.
+Average step reward is 0.9047856330871582.
+Some episodes done, average episode reward is 3.6193714688301086.
+
+Evaluation average episode reward is 3.6542856693267822.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 65/100 episodes, total num timesteps 130000/200000, FPS 553.
+Average step reward is 0.9051428437232971.
+Some episodes done, average episode reward is 3.624285753786564.
+
+Evaluation average episode reward is 3.645714521408081.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 70/100 episodes, total num timesteps 140000/200000, FPS 555.
+Average step reward is 0.9062142372131348.
+Some episodes done, average episode reward is 3.6247428965449333.
+
+Evaluation average episode reward is 3.630000352859497.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 75/100 episodes, total num timesteps 150000/200000, FPS 554.
+Average step reward is 0.9089998602867126.
+Some episodes done, average episode reward is 3.629200039589405.
+
+Evaluation average episode reward is 3.664285659790039.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 80/100 episodes, total num timesteps 160000/200000, FPS 553.
+Average step reward is 0.9096428155899048.
+Some episodes done, average episode reward is 3.630228610265255.
+
+Evaluation average episode reward is 3.6442856788635254.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 85/100 episodes, total num timesteps 170000/200000, FPS 554.
+Average step reward is 0.9089999198913574.
+Some episodes done, average episode reward is 3.635142895269394.
+
+Evaluation average episode reward is 3.617143154144287.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 90/100 episodes, total num timesteps 180000/200000, FPS 552.
+Average step reward is 0.9098570346832275.
+Some episodes done, average episode reward is 3.6355428944587707.
+
+Evaluation average episode reward is 3.6257145404815674.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 95/100 episodes, total num timesteps 190000/200000, FPS 551.
+Average step reward is 0.9080713391304016.
+Some episodes done, average episode reward is 3.632514323711395.
+
+Evaluation average episode reward is 3.6285715103149414.
+
+Env gym Task RF-Tree-7 Algo rhappo Exp aaai2027_toy_rhappo_random_topo_seed5 updates 100/100 episodes, total num timesteps 200000/200000, FPS 551.
+Average step reward is 0.9132856726646423.
+Some episodes done, average episode reward is 3.634685751926899.
+
+Evaluation average episode reward is 3.6414289474487305.
+
+{
+  "method": "rhappo",
+  "seed": 5,
+  "total_env_steps": 200000,
+  "run_dir": "results/gym/RF-Tree-7/rhappo/aaai2027_toy_rhappo_random_topo_seed5/seed-00005-2026-07-13-11-17-21",
+  "diagnostics": "results/aaai2027_toy_rf_tree7/20260713_110253/diagnostics_rhappo_random_topo_seed5.csv",
+  "dag_path": "forest_happo/configs/dags/toy_rf_tree7.yaml"
+}

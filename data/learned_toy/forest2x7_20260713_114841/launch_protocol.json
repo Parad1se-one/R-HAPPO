@@ -1,0 +1,48 @@
+{
+  "frozen_at": "2026-07-13T11:49:03+0800",
+  "methods": [
+    "happo",
+    "rhappo"
+  ],
+  "graph_type": "forest2x7",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "total_env_steps": 200000,
+  "log_interval": 10000,
+  "n_rollout_threads": 20,
+  "max_parallel": 4,
+  "device": "cpu",
+  "git_commit": "3d8591452eee968a229dcee23413a37236147699",
+  "git_status_sha256": "d57aff8e1802acb547896f417a537dc70955bb13f26332f8429b12813ff49496",
+  "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+  "source_sha256": {
+    "paper/aaai2027/TOY_ENV_PROTOCOL.md": "700f072eed94d13c49ebc75e3db2ee952e246e4a811c55bb1e8535bbb883ce39",
+    "paper/aaai2027/TOY_FOREST_PROTOCOL.md": "cadd414d9e952826534970a10ad8b6b84082cd9d34aa0f47b40f965531dd18e1",
+    "scripts/launch_aaai2027_toy.py": "38f21e1820b2eb83a141c0b90f718f0d3521024bbc73ce89e5f79679f6eebe58",
+    "scripts/analyze_aaai2027_toy.py": "c15920fa8d1c61d598b5c20592ad7fffcce45217ddea414b18d7467312fc6dc8",
+    "forest_happo/configs/dags/toy_rf_tree7.yaml": "d935319aac51285dce7072ed9781082489e1309ed1ee3e2118beb7204d3df3e3",
+    "forest_happo/configs/dags/toy_rf_forest2x7.yaml": "f55e5a0555c5df94ec1731e0ee402014c616a103aca5bc08e0a9b2a022729ef2",
+    "forest_happo/envs/rooted_forest_toy.py": "473c01f1824f62a52612324b4c805308e103eadccdc7f8d30223b48100dc8e50",
+    "forest_happo/experiments/toy_rf.py": "7e1ac6c068657db715d60b18b93957e0177c7274e7166f690ebe34c93c7000f5",
+    "forest_happo/integrations/harl/rooted_forest_toy.py": "1bf9cf5e807ae7b6de182498a9bf6784e9d9cfa6788000c52e3af0f592290953",
+    "forest_happo/integrations/harl/rhappo_runner.py": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36",
+    "forest_happo/utils/dag_utils.py": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1",
+    "forest_happo/utils/metrics.py": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+    "external/HARL/harl/configs/algos_cfgs/happo.yaml": "34a439fbc08180eafada1dc18c2325584463c4a46094886a35760805418fdf7a",
+    "external/HARL/harl/configs/envs_cfgs/gym.yaml": "8014be9573dc0797c4e5f06ecc78b408e97293c3819ed1f28cfb1e1abbe99c65",
+    "external/HARL/harl/runners/on_policy_base_runner.py": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+    "external/HARL/harl/runners/on_policy_ha_runner.py": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+    "external/HARL/harl/algorithms/actors/happo.py": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+    "external/HARL/harl/common/buffers/on_policy_actor_buffer.py": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694"
+  }
+}

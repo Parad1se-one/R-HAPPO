@@ -1,0 +1,193 @@
+{
+  "version": "1.0.0rc3",
+  "previous_version": "1.0.0rc2",
+  "date": "2026-12-05",
+  "archived_data_files_unchanged": 337,
+  "changed_or_added": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "before_sha256": "987c917007a1abbb4ba5547f0694f02330b916269db172f4fe57a77ec96eb111",
+      "after_sha256": "6ae0e9f3e1fefcc6988fca042b9ed5f6631d65a63b0ee319759a3c0250dc72fd"
+    },
+    {
+      "path": "CITATION.cff",
+      "before_sha256": "5893d92f8ca040b7ca9da5589c9e7ed530d64e33e6e61d18ed671c850de971ea",
+      "after_sha256": "7d8eff902f0861f4129c7f3542570b58b566979fef5562e8848e018ca1b5a4f5"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "42c2f0e35949ec70a62707d94c1c57a8779d6015c59d842cd2c34fccbf71db7a",
+      "after_sha256": "70c2c02c0c72b29aa7b3555dcdcaf20af32011a4a24a220fdf08242a588bfb24"
+    },
+    {
+      "path": "constraints/analysis-py312.txt",
+      "before_sha256": null,
+      "after_sha256": "9c818a392ca2db45934dcc8952104f08da39dce63de4d14e8b661b7e40930d23"
+    },
+    {
+      "path": "docs/MAINTAINING.md",
+      "before_sha256": null,
+      "after_sha256": "af69acf758f95f9432ed24ce938835853a2116b8aa56cc78cdfa312aa9c4f99b"
+    },
+    {
+      "path": "docs/REPRODUCING.md",
+      "before_sha256": "d0229c6cf9e9297b0274765b48a64d9cf76718c947492228749de9c6eefa4e15",
+      "after_sha256": "99bd7df87a3054da93af365e41ce547f1b98408b0351f6d40b8645379939c7cf"
+    },
+    {
+      "path": "paper/main.pdf",
+      "before_sha256": "ac1f6d404a1c1fa5aa4462a6bb24333478f0f3961c2cca40cfd3d88614b6a999",
+      "after_sha256": "bdda5bd562b2ab1461e1b754544f7c59107a5cda116d7c016f8927d4c7d32d2d"
+    },
+    {
+      "path": "paper/main.tex",
+      "before_sha256": "70e8eb1ede2f7a72e23bc0eae1e20ca23d3f8e07ee3f675ea1d48c3f1a1a421b",
+      "after_sha256": "1a9ed19a6bea6f7e8be64b2185b75b95ea9d036f2e61d1da4f04efbacddee097"
+    },
+    {
+      "path": "paper/post_review.tex",
+      "before_sha256": "58ab70d326b55aaba548ee10fec5bbd8d12994c42335859e4eb8041bcc347a5b",
+      "after_sha256": "9f0eabd4e10b3dc70fcb363df10c3a3eaf3647377b16eb3bea6a17f518f62cea"
+    },
+    {
+      "path": "paper/supplement.pdf",
+      "before_sha256": "ed9b219a62395610a9cb492b1b630e31a8e590aeb14bdbc5ec668ed5315bcd90",
+      "after_sha256": "2a3483f29abaed286cd8ddf97b0e01276a6ed9fdf82cad9609c3ee2f2d4d5776"
+    },
+    {
+      "path": "paper/supplement.tex",
+      "before_sha256": "32fffa0e9084f23c2849b99d7f9bfccf6c40ac05c0063f2447c99a6e74d7e0c3",
+      "after_sha256": "5017ecb5630740a4d2cfe03e04e29f6b57f4c13cbd061cb4122d2cb1dca88a96"
+    },
+    {
+      "path": "provenance/environment_identity.json",
+      "before_sha256": null,
+      "after_sha256": "443d9397dd98e88442349f7c446f5962ad961b42c42d628cd16432f9aae78a91"
+    },
+    {
+      "path": "pyproject.toml",
+      "before_sha256": "1b18b87f6c1f69f1ee787d68c8ab42a6a60aef6638ae762b6315260f813016af",
+      "after_sha256": "3e1a2656caed01a9ff3ec602ae9a0929e743d51ac8b88591cf9e3e8c2fff4119"
+    },
+    {
+      "path": "rhappo/__init__.py",
+      "before_sha256": "85bf309a8775ae9ae8a32cb41e723209847550fd614706dc72dad849db18f922",
+      "after_sha256": "0fcc842626d17467fc139bcab6b40e333b351ef9ea1537ffe15aedf7982934dc"
+    },
+    {
+      "path": "rhappo/cli.py",
+      "before_sha256": "4534ac8062dd891efb6ade6fba672eb6130ed3e957eac86ff2ad5b568679cda2",
+      "after_sha256": "021c92c047f29a8738a413dce6fffc4ece9626d25484129ec922b96c607eaaa7"
+    },
+    {
+      "path": "rhappo/envs/identity.py",
+      "before_sha256": null,
+      "after_sha256": "ea140442a18bfb7e0d2828504bb235e8bdd588109c1815cf6a5f0330c820d002"
+    },
+    {
+      "path": "rhappo/envs/ma_mujoco.py",
+      "before_sha256": "2eaca287f8d547c8b1c3538c9f6173b07fa1da82752ac1000aed83e8dca5dd8e",
+      "after_sha256": "239ecea4b9b76b2b49d07f76575129164ae718e244775362d91ffdb058340370"
+    },
+    {
+      "path": "rhappo/envs/mpe.py",
+      "before_sha256": "b9da1f90b2a20584c9fb4303f41107c922cb867961bd20625aa7af4848377611",
+      "after_sha256": "6d58b1030c2067e02d1b77eddf22ced6be2a35780b85fae0d0b56720c0ec0007"
+    },
+    {
+      "path": "rhappo/execution.py",
+      "before_sha256": null,
+      "after_sha256": "03b035d21c2580cb432df1594f06131c8ea87726b1fc08ccf92fe5c0aa6e8c61"
+    },
+    {
+      "path": "rhappo/experiments/football.py",
+      "before_sha256": "6ba9e6696ffef654e8456bb83486643ca687f6548d3560bc956a8e86b99401aa",
+      "after_sha256": "b31869dae56a436ea103eb4a6aaab084bdafc7e266d6d5ee49896a886e9e331f"
+    },
+    {
+      "path": "rhappo/integrations/a2po_official/smac_runner.py",
+      "before_sha256": "90df00680f26f5444e7cac0a2031df112cd24bcf4df17afa2da471475bd58d8e",
+      "after_sha256": "724bc427b9465635bf7b8b7e848e8ff05532b0a413b84e128bb0edc9db3e7093"
+    },
+    {
+      "path": "rhappo/integrations/harl/mamujoco_compat.py",
+      "before_sha256": "bd85f739f07a93223d2cd40973da1f8d6a7b8440180b064e2c9b38ada5ea9d4c",
+      "after_sha256": "9ec8af2bf0ca17b9c8a720ec192cac5d5f9f29692ce38964ff3fc21fb1ebb4b0"
+    },
+    {
+      "path": "rhappo/integrations/harl/r_clip_happo_runner.py",
+      "before_sha256": "95d90d58c47492a0cb1804e4b9e9ea84a3bf609499a0ee384b34232532f6f5f0",
+      "after_sha256": "585e642b907fee9c895ea95bb9c9b61436950bd400c702df4a4250a288d85906"
+    },
+    {
+      "path": "rhappo/registry.py",
+      "before_sha256": "213bb633adfb83e8864c2aacf109f7e91da82c8d583d74a2739da0926cfcd037",
+      "after_sha256": "f2cffd6bafef5c6f102db86d4993be88f59738667548fc19d61a7fa8ba1e8f31"
+    },
+    {
+      "path": "rhappo/studies/learning.py",
+      "before_sha256": "27b5c2693134faa7413d339f7935bff324206b3f11ebf34d5825a329782b6636",
+      "after_sha256": "cf042c508d9a5130fe234e9b95df7238c52562438d30c2a91f6aaab0f5db8b9d"
+    },
+    {
+      "path": "rhappo/studies/verify.py",
+      "before_sha256": "29b06ecdd7a76977259b373df1349d1928bac9998079676851556b362993261d",
+      "after_sha256": "de2090f832894cc22af9d63221e2214854f61f9ad9e5860d61973ce44b6fee8a"
+    },
+    {
+      "path": "rhappo/verify.py",
+      "before_sha256": "776ce8ecce632a7fac9843fbbd09fe4ec4def2ee1173443fdbdc38954293d8e0",
+      "after_sha256": "9bbd826180c2fa5ae3128c5e74a20a5c324b319a0d63ad4edf83ab8ee99fab00"
+    },
+    {
+      "path": "scripts/check_release.py",
+      "before_sha256": null,
+      "after_sha256": "31987067d278bfafbfe9302ec641d4a545858d16c46650b9d2d0cf82847f5a27"
+    },
+    {
+      "path": "scripts/setup_football.py",
+      "before_sha256": "a4ed25efec6ec122ea7e5cbd35939da0b030f88d75c6318e0a62fa81630bfcef",
+      "after_sha256": "761063f43fc5f93e3f989679e0a7c81f20f86a8e759aee625a11c2a3c9dc91bb"
+    },
+    {
+      "path": "scripts/smoke_training.py",
+      "before_sha256": "bb51e0cd2c96cd89a0798d8f8d5012bc7f33e219c2046b4a3f4bbf7b2c31e295",
+      "after_sha256": "aea74643c8cf33d57e3ceb5366020b9bd43d428cd2d5442773ef621505afb255"
+    },
+    {
+      "path": "tests/test_execution_receipts.py",
+      "before_sha256": null,
+      "after_sha256": "813f3863432f9bf434730dc0d39485276c9f6c1b59637350d17de8dda0da350d"
+    },
+    {
+      "path": "tests/test_football_runtime_contract.py",
+      "before_sha256": null,
+      "after_sha256": "4b3da3cc8d1f8579f2e4759e0660395fa8b33835e136be52b5be76937378addd"
+    },
+    {
+      "path": "tests/test_integrity_guards.py",
+      "before_sha256": null,
+      "after_sha256": "ae9f9ef03a1bf4e6c49c7e3b935680573271bace06cfe974049ed7be1d90e623"
+    },
+    {
+      "path": "tests/test_paper_probe_values.py",
+      "before_sha256": null,
+      "after_sha256": "07afc09ac2f600bb69c4d843235702dfb3aeb93ad0f1f8de115305ba5c3159a5"
+    },
+    {
+      "path": "tests/test_release_r_clip_runner.py",
+      "before_sha256": null,
+      "after_sha256": "6be3017c91cd06049b01b706b5a493eabac8a357928d04e47585fa48bf70d442"
+    },
+    {
+      "path": "tests/test_rhappo_dag_safe_runner.py",
+      "before_sha256": "1f269d61f885a8153d459440319daecda5bfeccfbd0d9fd1ee430bb987790ca9",
+      "after_sha256": "c3ac151be96f85b74386b7e88988175d397f90f48a5ce097e56ea079dfb6f9ae"
+    }
+  ],
+  "provenance_refresh": [
+    "sources.json current hashes",
+    "relocation.csv current hashes",
+    "MANIFEST.sha256 full payload; historical source hashes retained"
+  ]
+}

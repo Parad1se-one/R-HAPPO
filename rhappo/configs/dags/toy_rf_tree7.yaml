@@ -1,0 +1,23 @@
+n_agents: 7
+trainable: true
+topological_order: [0, 1, 2, 3, 4, 5, 6]
+metadata:
+  task: RF-Tree-7
+  env: rooted_forest_toy
+  partition: balanced_binary_tree
+  description: "Exact seven-agent parent-local rooted-tree toy environment."
+edges:
+  - [0, 1]
+  - [0, 2]
+  - [1, 3]
+  - [1, 4]
+  - [2, 5]
+  - [2, 6]
+agent_names:
+  - root
+  - left_internal
+  - right_internal
+  - left_leaf_0
+  - left_leaf_1
+  - right_leaf_0
+  - right_leaf_1

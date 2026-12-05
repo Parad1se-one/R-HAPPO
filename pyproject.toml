@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhappo"
+version = "1.0.0rc7"
+description = "Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.23,<3", "PyYAML>=6", "absl-py>=2,<3"]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2,<4", "matplotlib>=3.7,<4"]
+test = ["pytest>=7,<10", "pandas>=2,<4", "matplotlib>=3.7,<4"]
+training = ["torch>=2", "gym==0.26.2", "gymnasium>=0.29,<2", "setproctitle", "tensorboardX", "tensorboard", "absl-py", "wandb"]
+
+[project.scripts]
+rhappo = "rhappo.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Parad1se-one/R-HAPPO"
+
+[tool.setuptools.packages.find]
+include = ["rhappo*"]
+exclude = ["tests*", "external*"]
+
+[tool.setuptools.package-data]
+rhappo = ["configs/dags/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+

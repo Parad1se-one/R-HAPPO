@@ -1,0 +1,8 @@
+# Portable analysis validation, macOS arm64 / Python 3.12, 2026-12-05.
+# Historical Linux simulator freezes are retained separately under data/.
+numpy==2.5.5
+PyYAML==6.0.4
+pandas==3.1.2
+matplotlib==3.11.2
+pytest==9.2.0
+absl-py==2.5.1

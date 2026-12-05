@@ -1,0 +1,36 @@
+n_agents: 14
+trainable: true
+topological_order: [0, 7, 1, 2, 8, 9, 3, 4, 5, 6, 10, 11, 12, 13]
+metadata:
+  task: RF-Forest-2x7
+  env: rooted_forest_toy
+  partition: two_balanced_binary_trees
+  description: "Two independent parent-local seven-agent trees."
+edges:
+  - [0, 1]
+  - [0, 2]
+  - [1, 3]
+  - [1, 4]
+  - [2, 5]
+  - [2, 6]
+  - [7, 8]
+  - [7, 9]
+  - [8, 10]
+  - [8, 11]
+  - [9, 12]
+  - [9, 13]
+agent_names:
+  - tree0_root
+  - tree0_left_internal
+  - tree0_right_internal
+  - tree0_left_leaf_0
+  - tree0_left_leaf_1
+  - tree0_right_leaf_0
+  - tree0_right_leaf_1
+  - tree1_root
+  - tree1_left_internal
+  - tree1_right_internal
+  - tree1_left_leaf_0
+  - tree1_left_leaf_1
+  - tree1_right_leaf_0
+  - tree1_right_leaf_1

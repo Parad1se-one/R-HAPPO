@@ -1,0 +1,255 @@
+{
+  "audited_at": "2026-07-19T05:04:22.288829+00:00",
+  "batch_root": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922",
+  "controller_cwd": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713",
+  "controller_pid": 1783485,
+  "controller_screen": "aaai2027_p1a_frozen_controller",
+  "frozen_runtime_all_hashes_match": true,
+  "frozen_runtime_root": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713",
+  "interpretation": "Completed and currently running jobs began before the live tracked source files diverged. All future pending jobs must launch from frozen_runtime_root; the live worktree is not valid for this batch.",
+  "jobs": [
+    {
+      "finished_at": null,
+      "seed": 6,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-18 22:05:19",
+      "state": "running",
+      "variant": "happo_random_all"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 6,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-15 13:56:52",
+      "state": "done",
+      "variant": "happo_random_topo"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 6,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 09:58:13",
+      "state": "done",
+      "variant": "rhappo_random_topo"
+    },
+    {
+      "finished_at": null,
+      "seed": 7,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-18 22:05:19",
+      "state": "running",
+      "variant": "happo_random_all"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 7,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:12:17",
+      "state": "done",
+      "variant": "happo_random_topo"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 7,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:01:43",
+      "state": "done",
+      "variant": "rhappo_random_topo"
+    },
+    {
+      "finished_at": null,
+      "seed": 8,
+      "source_provenance": "frozen_runtime_required",
+      "started_at": null,
+      "state": "pending",
+      "variant": "happo_random_all"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 8,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:18:22",
+      "state": "done",
+      "variant": "happo_random_topo"
+    },
+    {
+      "finished_at": null,
+      "seed": 8,
+      "source_provenance": "frozen_runtime_required",
+      "started_at": null,
+      "state": "pending",
+      "variant": "rhappo_random_topo"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 9,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:24:29",
+      "state": "done",
+      "variant": "happo_random_all"
+    },
+    {
+      "finished_at": null,
+      "seed": 9,
+      "source_provenance": "frozen_runtime_required",
+      "started_at": null,
+      "state": "pending",
+      "variant": "happo_random_topo"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 9,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:30:37",
+      "state": "done",
+      "variant": "rhappo_random_topo"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 10,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-14 10:33:42",
+      "state": "done",
+      "variant": "happo_random_all"
+    },
+    {
+      "finished_at": "2026-07-18 21:54:15",
+      "seed": 10,
+      "source_provenance": "started_before_live_source_divergence",
+      "started_at": "2026-07-15 14:08:05",
+      "state": "done",
+      "variant": "happo_random_topo"
+    },
+    {
+      "finished_at": null,
+      "seed": 10,
+      "source_provenance": "frozen_runtime_required",
+      "started_at": null,
+      "state": "pending",
+      "variant": "rhappo_random_topo"
+    }
+  ],
+  "live_source_first_divergence_mtime_utc": "2026-07-19T03:41:13.573383+00:00",
+  "schema_version": 1,
+  "tracked_sources": {
+    "external/HARL/harl/algorithms/actors/happo.py": {
+      "frozen_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+      "live_mtime": "2026-04-16T03:28:54.896284+00:00",
+      "live_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+      "runtime_matches": true,
+      "runtime_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000"
+    },
+    "external/HARL/harl/common/buffers/on_policy_actor_buffer.py": {
+      "frozen_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+      "live_mtime": "2026-04-16T03:28:55.025284+00:00",
+      "live_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+      "runtime_matches": true,
+      "runtime_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694"
+    },
+    "external/HARL/harl/runners/on_policy_base_runner.py": {
+      "frozen_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+      "live_mtime": "2026-04-16T03:28:59.510275+00:00",
+      "live_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+      "runtime_matches": true,
+      "runtime_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10"
+    },
+    "external/HARL/harl/runners/on_policy_ha_runner.py": {
+      "frozen_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+      "live_mtime": "2026-04-16T03:28:59.512275+00:00",
+      "live_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+      "runtime_matches": true,
+      "runtime_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c"
+    },
+    "external/HARL/tuned_configs/smac/27m_vs_30m/happo/config.json": {
+      "frozen_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+      "live_mtime": "2026-04-16T03:28:59.805274+00:00",
+      "live_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+      "runtime_matches": true,
+      "runtime_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4"
+    },
+    "forest_happo/configs/dags/smac_27m_vs_30m_3x9_balanced.yaml": {
+      "frozen_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+      "live_mtime": "2026-05-17T06:22:17.485034+00:00",
+      "live_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+      "runtime_matches": true,
+      "runtime_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492"
+    },
+    "forest_happo/envs/smac.py": {
+      "frozen_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+      "live_mtime": "2026-06-28T03:26:31.293478+00:00",
+      "live_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+      "runtime_matches": true,
+      "runtime_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4"
+    },
+    "forest_happo/experiments/e5_smac.py": {
+      "frozen_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+      "live_mtime": "2026-07-13T01:18:50.444250+00:00",
+      "live_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+      "runtime_matches": true,
+      "runtime_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f"
+    },
+    "forest_happo/integrations/harl/rhappo_runner.py": {
+      "frozen_sha256": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36",
+      "live_mtime": "2026-07-19T03:53:17.590607+00:00",
+      "live_sha256": "5c49bc1337ffe08503b76c1a3e6b984b7b17a8a730beea88f4257cb22260bb49",
+      "runtime_matches": true,
+      "runtime_sha256": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36"
+    },
+    "forest_happo/utils/dag_utils.py": {
+      "frozen_sha256": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1",
+      "live_mtime": "2026-07-19T03:41:13.573383+00:00",
+      "live_sha256": "cd75f6cc82192beea60d90c032521a741b8145223528e3d2294f85c7b9dfa91d",
+      "runtime_matches": true,
+      "runtime_sha256": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1"
+    },
+    "forest_happo/utils/metrics.py": {
+      "frozen_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "live_mtime": "2026-07-13T01:17:43.325960+00:00",
+      "live_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "runtime_matches": true,
+      "runtime_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d"
+    },
+    "paper/aaai2027/CONFIRMATORY_PROTOCOL.md": {
+      "frozen_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+      "live_mtime": "2026-07-13T02:03:27.694905+00:00",
+      "live_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+      "runtime_matches": true,
+      "runtime_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093"
+    },
+    "scripts/analyze_aaai2027_confirmatory.py": {
+      "frozen_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+      "live_mtime": "2026-07-13T02:03:27.692905+00:00",
+      "live_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+      "runtime_matches": true,
+      "runtime_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a"
+    },
+    "scripts/e5_smac_common.py": {
+      "frozen_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+      "live_mtime": "2026-07-13T01:46:34.871487+00:00",
+      "live_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+      "runtime_matches": true,
+      "runtime_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc"
+    },
+    "scripts/launch_e5_smac.py": {
+      "frozen_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+      "live_mtime": "2026-07-13T01:59:43.967932+00:00",
+      "live_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+      "runtime_matches": true,
+      "runtime_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490"
+    },
+    "scripts/recompute_iclr2027_results.py": {
+      "frozen_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+      "live_mtime": "2026-06-28T02:25:08.309726+00:00",
+      "live_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+      "runtime_matches": true,
+      "runtime_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce"
+    },
+    "scripts/validate_aaai2027_smoke.py": {
+      "frozen_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3",
+      "live_mtime": "2026-07-13T01:51:31.890784+00:00",
+      "live_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3",
+      "runtime_matches": true,
+      "runtime_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3"
+    }
+  }
+}

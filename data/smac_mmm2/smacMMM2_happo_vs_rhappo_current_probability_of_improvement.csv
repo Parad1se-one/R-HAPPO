@@ -1,0 +1,2 @@
+reference_method,challenger_method,probability_of_improvement,ci_low,ci_high,pretty
+happo,rhappo,0.54,0.16,0.9004999999999928,"0.540 [0.160, 0.900]"

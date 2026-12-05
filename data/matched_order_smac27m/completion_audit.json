@@ -1,0 +1,70 @@
+{
+  "batch_root": "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/input_step_normalized",
+  "classifier_command": [
+    "/root/anaconda3/bin/python",
+    "ANONYMIZED_REPOSITORY_ROOT/scripts/classify_aaai2027_confirmatory.py",
+    "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/final.building"
+  ],
+  "classifier_sha256": "fd5853efe7d8ca19c667650271f8aec28e30c3d7b5e0c9731ce3e080026a376a",
+  "command": [
+    "/root/anaconda3/bin/python",
+    "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/input_step_normalized/frozen_runtime_20260713/scripts/analyze_aaai2027_confirmatory.py",
+    "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/input_step_normalized",
+    "--output-dir",
+    "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/final.building",
+    "--expected-steps",
+    "10000000",
+    "--bootstrap-reps",
+    "20000",
+    "--bootstrap-seed",
+    "20270713"
+  ],
+  "editorial_category": "factor_supported",
+  "frozen_runtime": "ANONYMIZED_REPOSITORY_ROOT/results/analysis/aaai2027_confirmatory/20260714_094922/input_step_normalized/frozen_runtime_20260713",
+  "launch_protocol_sha256": "dc7d914bd21d01994a78c36a5ec0a247d1e88b1894aafe3f6cb60a004786980f",
+  "output_sha256": {
+    "analysis_protocol.json": "91fb3ddefc26b177312456e60212400ba39b0cb3af7efa1ac8d3c95fef389a9e",
+    "confirmatory_curve.png": "a4e2cd0442d0845a8ec1527e679612c5ca171ccc6f68a638f0fe0f7af6169ba5",
+    "curve_iqm.csv": "7ec89735c807b75b116a019c27e1963d43a15f7dfe045f4fcdbb0b2b63c6020a",
+    "curves_raw.csv": "076b7e2c04e664791f1ec05b8c48c1e43b40db776433be722bd90afd12cfcd14",
+    "diagnostics_iqm_summary.csv": "6122b586c42bd95cfca5a137896248854047919fdfbd0bdbc7f8c634065fc25b",
+    "diagnostics_per_seed.csv": "5acb941b6c033a33952bc3a0d9da49fd4ed9fb805183d3712785f00aa03e295d",
+    "editorial_decision.json": "b225bcb35058ec039966997ea1890f66b2784aea70573dd413bd2341c7f49282",
+    "iqm_summary.csv": "1765a055dd70493bfa7b0188c63a54ef12ea5f26f25177d6c0a99840fec8a554",
+    "paired_differences.csv": "175d729a151ab6d383fe8cd3fed5a240df21c58ad9012782a8f05cabfa713793",
+    "per_seed.csv": "b6a9a034201b5022e85e09acb603756e4bc0255850faab4db12ffe8625c58365",
+    "probability_of_improvement.csv": "8bf9aaf037a873fd8c5573552d5eef64b5437e8cb9a10ebd063463eee96a58c1"
+  },
+  "provenance_sha256": {
+    "source_provenance_audit.json": "72cbb703976e1ddcc8c8f9b463c13bc1b36d2f25d5258cc79b045d750789c191",
+    "source_provenance_repair_20260719.json": "bdb3aa3bf6552b2f245f9a8d66634976740b3842fe1c19ea08a350ecb07ba295",
+    "source_provenance_repair_addendum_20260719.json": "8f8ccba736e2495cb13d244d18b98ff4e49f39f769f6684f81776110277a9e82"
+  },
+  "row_counts": {
+    "diagnostics_iqm_summary.csv": 36,
+    "diagnostics_per_seed.csv": 30,
+    "iqm_summary.csv": 3,
+    "paired_differences.csv": 15,
+    "per_seed.csv": 15,
+    "probability_of_improvement.csv": 3
+  },
+  "source_sha256": {
+    "external/HARL/harl/algorithms/actors/happo.py": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+    "external/HARL/harl/common/buffers/on_policy_actor_buffer.py": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+    "external/HARL/harl/runners/on_policy_base_runner.py": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+    "external/HARL/harl/runners/on_policy_ha_runner.py": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+    "external/HARL/tuned_configs/smac/27m_vs_30m/happo/config.json": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+    "forest_happo/configs/dags/smac_27m_vs_30m_3x9_balanced.yaml": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+    "forest_happo/envs/smac.py": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+    "forest_happo/experiments/e5_smac.py": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+    "forest_happo/integrations/harl/rhappo_runner.py": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36",
+    "forest_happo/utils/dag_utils.py": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1",
+    "forest_happo/utils/metrics.py": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+    "paper/aaai2027/CONFIRMATORY_PROTOCOL.md": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+    "scripts/analyze_aaai2027_confirmatory.py": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+    "scripts/e5_smac_common.py": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+    "scripts/launch_e5_smac.py": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+    "scripts/recompute_iclr2027_results.py": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+    "scripts/validate_aaai2027_smoke.py": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3"
+  }
+}

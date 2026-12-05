@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "joint_gradient": 3780,
+    "local_surrogate": 3780,
+    "pointwise": 3780
+  },
+  "graph_count": 64,
+  "max_abs_error": {
+    "joint_gradient": 4.440892098500626e-16,
+    "local_surrogate": 7.216449660063518e-16,
+    "pointwise": 2.220446049250313e-15
+  },
+  "num_agents": 4,
+  "schema_version": 1,
+  "scope_note": "Finite exact-enumeration audit; not a proof of the general theorem.",
+  "status": "PASS",
+  "table_trials": 3,
+  "tolerance": 1e-10,
+  "topological_order_count": 315
+}

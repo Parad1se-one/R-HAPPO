@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "method": "R-HAPPO",
+  "full_name": "Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization",
+  "defaults": {
+    "budget": 10000000,
+    "actor_lr": 0.0005,
+    "critic_lr": 0.0005,
+    "actor_epochs": 5,
+    "critic_epochs": 5,
+    "gae_lambda": 0.95,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 10,
+    "eval_interval_steps": 10000,
+    "endpoint": "median_last_10_evaluations"
+  },
+  "experiments": {
+    "smac27m": {
+      "backend": "smac",
+      "task": "27m_vs_30m",
+      "partition": "3x9_balanced",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "threads": 20,
+      "rollout_length": 160,
+      "gamma": 0.95,
+      "clip": 0.05,
+      "methods": {
+        "happo": "shuffle",
+        "rhappo": "random_topo"
+      },
+      "paper": "Table 3; Figure 4a",
+      "data": "data/primary_smac27m",
+      "cohorts": {
+        "exploratory": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frozen": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "smac27m_order": {
+      "inherits": "smac27m",
+      "seeds": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "methods": {
+        "happo_random_all": "random_all",
+        "happo_random_topo": "random_topo",
+        "rhappo": "random_topo"
+      },
+      "paper": "Table 4",
+      "data": "data/matched_order_smac27m"
+    },
+    "smac27m_clip": {
+      "inherits": "smac27m",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "methods": {
+        "clip_happo": "shuffle",
+        "r_clip_happo": "shuffle"
+      },
+      "predecessor_cap": 1.0,
+      "paper": "Table 3; Figure 4b",
+      "data": "data/evaluation_protocol"
+    },
+    "smac27m_a2po": {
+      "inherits": "smac27m",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "threads": 10,
+      "rollout_length": 320,
+      "gamma": 0.99,
+      "clip": 0.2,
+      "methods": {
+        "a2po": "semi_greedy",
+        "r_a2po": "semi_greedy"
+      },
+      "official_faithful": true,
+      "eval_episodes": 32,
+      "eval_threads": 1,
+      "eval_interval_updates": 3,
+      "paper": "Table 3; Figure 4c",
+      "data": "data/smac_a2po"
+    },
+    "smac3s5z": {
+      "inherits": "smac27m",
+      "task": "3s5z",
+      "partition": "three_team_command",
+      "gamma": 0.99,
+      "clip": 0.2,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "paper": "Table 5",
+      "data": "data/evaluation_protocol"
+    },
+    "smac3s5z_vs_3s6z": {
+      "inherits": "smac27m",
+      "task": "3s5z_vs_3s6z",
+      "partition": "three_team_command",
+      "threads": 10,
+      "clip": 0.1,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "actor_minibatches": 2,
+      "critic_minibatches": 2,
+      "paper": "Table 5",
+      "data": "data/smac_3s5z_vs_3s6z"
+    },
+    "smac_mmm2": {
+      "inherits": "smac27m",
+      "task": "mmm2",
+      "partition": "role_command",
+      "budget": 20000000,
+      "clip": 0.2,
+      "recurrent": false,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "paper": "Table 5",
+      "data": "data/smac_mmm2"
+    },
+    "smac27m_deep": {
+      "inherits": "smac27m",
+      "partition": "3x9_deep",
+      "methods": {
+        "rhappo": "random_topo"
+      },
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "paper": "Table 6",
+      "data": "data/extended/graph_shapes"
+    },
+    "smac27m_wide": {
+      "inherits": "smac27m",
+      "partition": "3x9_wide",
+      "methods": {
+        "rhappo": "random_topo"
+      },
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "paper": "Table 6",
+      "data": "data/extended/graph_shapes"
+    },
+    "smac_order_ablation": {
+      "inherits": "smac3s5z_vs_3s6z",
+      "methods": {
+        "rhappo": "random_topo",
+        "rhappo_full_shuffle": "full_shuffle",
+        "rhappo_priority_desc": "priority_desc"
+      },
+      "paper": "Order-distribution control",
+      "data": "data/order_ablation"
+    },
+    "ant": {
+      "backend": "mamujoco",
+      "task": "Ant-v2",
+      "partition": "a",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "threads": 8,
+      "rollout_length": 200,
+      "gamma": 0.99,
+      "clip": 0.2,
+      "methods": {
+        "happo": "shuffle",
+        "rhappo": "shuffle"
+      },
+      "evaluation": "logged_training_episodes",
+      "endpoint": "median_last_10_logged_returns",
+      "paper": "Table 1; Figure 3; Ant diagnostics",
+      "data": "data/traces"
+    },
+    "walker2d": {
+      "inherits": "ant",
+      "task": "Walker2d-v2",
+      "partition": "default",
+      "paper": "Figure 3",
+      "data": "data/traces"
+    },
+    "halfcheetah": {
+      "inherits": "ant",
+      "task": "HalfCheetah-v2",
+      "partition": "default",
+      "paper": "Figure 3; zero-removal control",
+      "data": "data/traces"
+    },
+    "factored_tree": {
+      "backend": "factored",
+      "graph_type": "tree7",
+      "budget": 200000,
+      "threads": 20,
+      "rollout_length": 100,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0003,
+      "gamma": 0.99,
+      "clip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": {
+        "happo": "random_topo",
+        "rhappo": "random_topo"
+      },
+      "endpoint": "median_last_5_evaluations",
+      "paper": "Supplement learned factored tasks",
+      "data": "data/learned_toy/tree7_20260713_110253"
+    },
+    "factored_forest": {
+      "inherits": "factored_tree",
+      "graph_type": "forest2x7",
+      "data": "data/learned_toy/forest2x7_20260713_114841"
+    },
+    "mainmap_masks": {
+      "inherits": "smac27m",
+      "backend": "mainmap",
+      "seeds": [
+        11,
+        12,
+        13
+      ],
+      "methods": {
+        "full": "random_topo",
+        "semantic": "random_topo",
+        "random": "random_topo"
+      },
+      "paper": "Table 7; Supplement Tables 11\u201312",
+      "data": "data/extended/mainmap_masks"
+    },
+    "coparent": {
+      "backend": "controlled",
+      "study": "coparent",
+      "budget": 200000,
+      "seeds": [
+        41001,
+        41002,
+        41003,
+        41004,
+        41005,
+        41006,
+        41007,
+        41008,
+        41009,
+        41010
+      ],
+      "couplings": [
+        0,
+        0.4,
+        0.8
+      ],
+      "methods": {
+        "full": "fixed",
+        "ancestor": "fixed",
+        "dag_safe": "fixed"
+      },
+      "endpoint": "mean_last_5_exact_evaluations",
+      "paper": "Supplement Learning with Co-Parents",
+      "data": "data/extended/coparent"
+    },
+    "graph_errors": {
+      "backend": "controlled",
+      "study": "graph_errors",
+      "budget": 1000000,
+      "seeds": [
+        52001,
+        52002,
+        52003,
+        52004,
+        52005,
+        52006,
+        52007,
+        52008,
+        52009,
+        52010,
+        52011,
+        52012,
+        52013,
+        52014,
+        52015,
+        52016,
+        52017,
+        52018,
+        52019,
+        52020
+      ],
+      "couplings": [
+        0.8
+      ],
+      "methods": {
+        "full": "fixed",
+        "correct": "fixed",
+        "drop_both": "fixed",
+        "add_one": "fixed",
+        "add_two": "fixed",
+        "drop_02": "fixed",
+        "drop_12": "fixed"
+      },
+      "endpoint": "mean_last_5_exact_evaluations",
+      "paper": "Main Controlled graph errors; Supplement Table 14",
+      "data": "data/extended/graph_errors"
+    },
+    "football": {
+      "backend": "football",
+      "task": "academy_counterattack_hard",
+      "budget": 5000000,
+      "threads": 16,
+      "rollout_length": 400,
+      "gamma": 0.995,
+      "clip": 0.2,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "methods": {
+        "happo": "shuffle",
+        "rhappo": "shuffle",
+        "mappo": "shuffle"
+      },
+      "eval_interval_steps": 100000,
+      "entropy_coef": 0.0,
+      "paper": "Supplement football; Table 15",
+      "data": "data/extended/football",
+      "configuration_source": "data/extended/football/scientific_configurations.json",
+      "method_overrides": {
+        "mappo": {
+          "actor_epochs": 10,
+          "critic_epochs": 10
+        }
+      }
+    }
+  }
+}

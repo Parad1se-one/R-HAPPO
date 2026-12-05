@@ -1,0 +1,10 @@
+{
+  "labels": ["alg:rhappo", "eq:dag-safe-set", "eq:gap", "prop:compression", "thm:conditioning", "thm:rb"],
+  "manuscript_sha256": {
+    "supplement.tex": "5017ecb5630740a4d2cfe03e04e29f6b57f4c13cbd061cb4122d2cb1dca88a96",
+    "main.tex": "1a9ed19a6bea6f7e8be64b2185b75b95ea9d036f2e61d1da4f04efbacddee097",
+    "post_review.tex": "9f0eabd4e10b3dc70fcb363df10c3a3eaf3647377b16eb3bea6a17f518f62cea",
+    "reproducibility_checklist.tex": "306fb38e8c7748438ab2e015de28eafccd3e495a3634b2547538eabeb15682dd"
+  },
+  "scope": "Formal code-reference identifiers checked against separately maintained manuscript; no manuscript content included"
+}

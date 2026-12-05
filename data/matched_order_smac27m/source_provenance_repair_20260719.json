@@ -1,0 +1,199 @@
+{
+  "all_after_hashes_match": true,
+  "all_stage_hardlinks_broken_after": true,
+  "linked_manifest_sha256_before_detach": "6879fc536d3468dca6e0de20f4cc37fcd7a3785f34b4b4f29b71cf57c8379adf",
+  "original_provenance_sha256": "72cbb703976e1ddcc8c8f9b463c13bc1b36d2f25d5258cc79b045d750789c191",
+  "reason": "Break code-data hard links and restore the 17 launch-time training sources to hashes recorded before confirmatory jobs were resumed.",
+  "repaired_at": "2026-07-19T09:46:52.813185+00:00",
+  "schema_version": 1,
+  "scope": "No protocol, request, result, checkpoint, or running process was modified.",
+  "tracked_sources": [
+    {
+      "after_inode": 250371969,
+      "after_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+      "before_inode": 248670000,
+      "before_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+      "expected_sha256": "fcaa0d7e2de253d37f8f3efd167aebb03ac2cf189984e96d84b4f28a3011b000",
+      "path": "external/HARL/harl/algorithms/actors/happo.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/external/HARL/harl/algorithms/actors/happo.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371970,
+      "after_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+      "before_inode": 248670076,
+      "before_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+      "expected_sha256": "84599f7440e9faddaf2c7bf31fc934d8c188083e11c9e19c8dc57278557e9694",
+      "path": "external/HARL/harl/common/buffers/on_policy_actor_buffer.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/external/HARL/harl/common/buffers/on_policy_actor_buffer.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371971,
+      "after_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+      "before_inode": 248671444,
+      "before_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+      "expected_sha256": "a44f06ac1b40eafe510dfd05c0e69501ab8c95db408a8a424983feeffcedef10",
+      "path": "external/HARL/harl/runners/on_policy_base_runner.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/external/HARL/harl/runners/on_policy_base_runner.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371972,
+      "after_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+      "before_inode": 248671445,
+      "before_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+      "expected_sha256": "adebcd68dde276216bb487baf924327b580a29b7acb6258395d22b7be84b665c",
+      "path": "external/HARL/harl/runners/on_policy_ha_runner.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/external/HARL/harl/runners/on_policy_ha_runner.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371973,
+      "after_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+      "before_inode": 248671754,
+      "before_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+      "expected_sha256": "7bf58d3f1221990f9456584703fd9d6f45fd8eccf0285253cdad11055060f6c4",
+      "path": "external/HARL/tuned_configs/smac/27m_vs_30m/happo/config.json",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/external/HARL/tuned_configs/smac/27m_vs_30m/happo/config.json",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371974,
+      "after_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+      "before_inode": 248671974,
+      "before_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+      "expected_sha256": "6cd9a5757fe03d753c41a09056676afd15473374c1117c40a9f08e25e5ca5492",
+      "path": "forest_happo/configs/dags/smac_27m_vs_30m_3x9_balanced.yaml",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/configs/dags/smac_27m_vs_30m_3x9_balanced.yaml",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371975,
+      "after_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+      "before_inode": 248671865,
+      "before_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+      "expected_sha256": "1e89ff4faf68b6de6184964f7b44cbff10bda9368091296f2c17f2e1d540e6d4",
+      "path": "forest_happo/envs/smac.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/envs/smac.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371976,
+      "after_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+      "before_inode": 248671894,
+      "before_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+      "expected_sha256": "d7d57280981f8354842cba5ff1c7895d3b31bf4adfc81aa9ac3c95ba6dcae30f",
+      "path": "forest_happo/experiments/e5_smac.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/experiments/e5_smac.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371977,
+      "after_sha256": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36",
+      "before_inode": 248671905,
+      "before_sha256": "73b04af829dd094c4762396abc5923008c514b4a37169b80665052a340fc5314",
+      "expected_sha256": "c8046e6d25dc48fe3f81b2704120bcd3d31d7d2acade688274620302e24cdd36",
+      "path": "forest_happo/integrations/harl/rhappo_runner.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/paper_data/learned_toy/tree7_20260713_110253/source_snapshot/forest_happo/integrations/harl/rhappo_runner.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371978,
+      "after_sha256": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1",
+      "before_inode": 248671954,
+      "before_sha256": "5ea3cb36782191010e387cb5dce268254d5e84a2ad69c75ee09de3e29e6c0981",
+      "expected_sha256": "d187a1ca53793749c8e185fdf26e64e279bc212bba10a346b7117465006de6e1",
+      "path": "forest_happo/utils/dag_utils.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/paper_data/learned_toy/tree7_20260713_110253/source_snapshot/forest_happo/utils/dag_utils.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371979,
+      "after_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "before_inode": 248671955,
+      "before_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "expected_sha256": "89bc26f741a070fba627177547345f72b92770f5c2175a980d5872bdc2dbe90d",
+      "path": "forest_happo/utils/metrics.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/utils/metrics.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371980,
+      "after_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+      "before_inode": 250369783,
+      "before_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+      "expected_sha256": "7f07cb53658ecd62098318f1ecbef1eabb91f4a525badbccfd97cd17757fd093",
+      "path": "paper/aaai2027/CONFIRMATORY_PROTOCOL.md",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/paper/aaai2027/CONFIRMATORY_PROTOCOL.md",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": false
+    },
+    {
+      "after_inode": 250371981,
+      "after_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+      "before_inode": 249934018,
+      "before_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+      "expected_sha256": "ca792ef3bdc3cfa8c25ff664a2d6d34d958d9977688342ed679ed72bdb970b8a",
+      "path": "scripts/analyze_aaai2027_confirmatory.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/scripts/analyze_aaai2027_confirmatory.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371982,
+      "after_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+      "before_inode": 248672058,
+      "before_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+      "expected_sha256": "467b7e3240ee1479580997d8d7dbd2d2d2fd377b973c85b6ed5fd0c0144a17cc",
+      "path": "scripts/e5_smac_common.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/scripts/e5_smac_common.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371983,
+      "after_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+      "before_inode": 248672059,
+      "before_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+      "expected_sha256": "725fe444e9c76029bbf7690885081501f930b8adbf454ada7d567f520882d490",
+      "path": "scripts/launch_e5_smac.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/scripts/launch_e5_smac.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371984,
+      "after_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+      "before_inode": 248672090,
+      "before_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+      "expected_sha256": "ee57ec677907df79d7200ac4cf8793cbab080c207db8e5f1546cbe6284ba3cce",
+      "path": "scripts/recompute_iclr2027_results.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/scripts/recompute_iclr2027_results.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    },
+    {
+      "after_inode": 250371985,
+      "after_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3",
+      "before_inode": 249934020,
+      "before_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3",
+      "expected_sha256": "91f6b36fe4167a373fa004ddb2c129a4b0ced744d6cb53868f5172b1b35a90e3",
+      "path": "scripts/validate_aaai2027_smoke.py",
+      "restoration_source": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/scripts/validate_aaai2027_smoke.py",
+      "stage_same_inode_after": false,
+      "stage_same_inode_before": true
+    }
+  ]
+}

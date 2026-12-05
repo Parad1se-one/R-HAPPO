@@ -1,0 +1,2 @@
+group,reference_method,challenger_method,probability_of_improvement,ci_low,ci_high,pretty
+smac_27m_a2po_official_faithful,a2po_semi_greedy,r_a2po_semi_greedy,0.66,0.28,0.9604999999999927,"0.660 [0.280, 0.960]"

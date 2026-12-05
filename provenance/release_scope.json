@@ -1,0 +1,10 @@
+{
+  "distribution": "code_and_data",
+  "version": "1.0.0rc7",
+  "repository": "https://github.com/Parad1se-one/R-HAPPO",
+  "included": ["implementation", "experiment configurations", "numerical evidence", "reproduction tools", "tests", "documentation", "bilingual interactive showcase", "licenses"],
+  "manuscript_files_included": false,
+  "excluded": ["manuscript PDFs", "LaTeX manuscript sources and templates", "manuscript compilation script", "signed copyright forms", "private administration documents"],
+  "history": "Fresh initial commit in the new R-HAPPO repository",
+  "date": "2026-12-05"
+}

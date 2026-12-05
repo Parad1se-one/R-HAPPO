@@ -1,0 +1,6 @@
+variant,seed,manifest_state,assigned_gpu,last_step,completion_pct,n_eval_points,latest_eval_win_rate,seed_last10_median,seed_last10_mean,best_eval_win_rate
+rhappo_full_shuffle,1,done,5,9993600,0.99936,1041,0.0,0.0,0.0025,0.025
+rhappo_full_shuffle,2,done,4,9993600,0.99936,1041,0.025,0.0,0.01,0.025
+rhappo_full_shuffle,3,done,7,9993600,0.99936,1041,0.225,0.4,0.37932926829268293,0.525
+rhappo_full_shuffle,4,done,0,9993600,0.99936,1041,0.575,0.6875,0.66,0.8
+rhappo_full_shuffle,5,done,2,9993600,0.99936,1041,0.0,0.025,0.0225,0.1

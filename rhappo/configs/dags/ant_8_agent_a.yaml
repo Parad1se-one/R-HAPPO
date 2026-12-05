@@ -1,0 +1,21 @@
+n_agents: 8
+trainable: true
+agent_names:
+  - hip1
+  - ankle1
+  - hip2
+  - ankle2
+  - hip3
+  - ankle3
+  - hip4
+  - ankle4
+topological_order: [0, 1, 2, 3, 4, 5, 6, 7]
+edges:
+  - [0, 1]
+  - [2, 3]
+  - [4, 5]
+  - [6, 7]
+metadata:
+  scenario: Ant-v2
+  agent_conf: 8x1
+  partition: a

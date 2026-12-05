@@ -1,0 +1,235 @@
+{
+  "auxiliary_source_count": 9,
+  "auxiliary_source_hashes_match_after": true,
+  "auxiliary_source_manifest": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/AUXILIARY_SOURCE_MANIFEST.sha256",
+  "auxiliary_source_manifest_sha256": "8984472e0931cfbc400d1a9bb5584e09ebc97772ce268db001f13a2456050724",
+  "controller_cwd": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713",
+  "controller_pid": 1783485,
+  "failed_jobs_requeued": [
+    {
+      "archived_launcher_files": {
+        "pid_file": {
+          "bytes": 8,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_all_seed8/failed_aux_import_20260719_2234.pid",
+          "sha256": "56f5f004ffed1dbd293a6ae49fd00e50ca88d1423c4db1b43c9bb9b4cb82c855"
+        },
+        "run_log": {
+          "bytes": 1356,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_all_seed8/failed_aux_import_20260719_2234.log",
+          "sha256": "3b5e352dda7490c219f3071b146946f0875f3832913a6af930879016f8b44143"
+        },
+        "session_file": {
+          "bytes": 23,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_all_seed8/failed_aux_import_20260719_2234.session",
+          "sha256": "9ff8d4f69ba6e87e5f135cae2539f97b8b09b0017b9fdc312a11ca1d8ea263db"
+        }
+      },
+      "error": "ImportError: cannot import name 'get_dag_safe_predecessors' from 'forest_happo.utils.dag_utils' (ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/utils/dag_utils.py)",
+      "failed_started_at": "2026-07-19 22:25:26",
+      "model_dir": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_all_seed8/artifacts/smac/27m_vs_30m/happo/aaai2027_confirmatory_happo_random_all_27m_vs_30m_3x9_balanced_seed8/seed-00008-2026-07-14-10-15-22/models",
+      "model_file_count_before_retry": 29,
+      "model_max_mtime_utc_before_retry": "2026-07-15T06:14:47.020163+00:00",
+      "resume_offset_steps": 2476800,
+      "seed": 8,
+      "variant": "happo_random_all"
+    },
+    {
+      "archived_launcher_files": {
+        "pid_file": {
+          "bytes": 8,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed8/failed_aux_import_20260719_2234.pid",
+          "sha256": "0c37f84ee875722b8810a425d61a98a07aeef182876dc0c174fe4e2ee09f2f95"
+        },
+        "run_log": {
+          "bytes": 1356,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed8/failed_aux_import_20260719_2234.log",
+          "sha256": "3b5e352dda7490c219f3071b146946f0875f3832913a6af930879016f8b44143"
+        },
+        "session_file": {
+          "bytes": 25,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed8/failed_aux_import_20260719_2234.session",
+          "sha256": "8343b397a5a08f0bb87100bc36f764cb5747b8264acb5076906dcb8c93101ad5"
+        }
+      },
+      "error": "ImportError: cannot import name 'get_dag_safe_predecessors' from 'forest_happo.utils.dag_utils' (ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/utils/dag_utils.py)",
+      "failed_started_at": "2026-07-19 22:26:26",
+      "model_dir": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed8/artifacts/smac/27m_vs_30m/rhappo/aaai2027_confirmatory_rhappo_random_topo_27m_vs_30m_3x9_balanced_seed8/seed-00008-2026-07-14-10-21-28/models",
+      "model_file_count_before_retry": 29,
+      "model_max_mtime_utc_before_retry": "2026-07-15T06:31:35.821602+00:00",
+      "resume_offset_steps": 2208000,
+      "seed": 8,
+      "variant": "rhappo_random_topo"
+    },
+    {
+      "archived_launcher_files": {
+        "pid_file": {
+          "bytes": 8,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_topo_seed9/failed_aux_import_20260719_2234.pid",
+          "sha256": "3fd3e132932f26bcaf1dc1133bf5484422fbee40ede96555a1d121f375bd7c2b"
+        },
+        "run_log": {
+          "bytes": 1356,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_topo_seed9/failed_aux_import_20260719_2234.log",
+          "sha256": "3b5e352dda7490c219f3071b146946f0875f3832913a6af930879016f8b44143"
+        },
+        "session_file": {
+          "bytes": 24,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_topo_seed9/failed_aux_import_20260719_2234.session",
+          "sha256": "14e720a582af19e4db0127e43784354082ef5a4b9cc3bf17bd29d87831dcd119"
+        }
+      },
+      "error": "ImportError: cannot import name 'get_dag_safe_predecessors' from 'forest_happo.utils.dag_utils' (ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/utils/dag_utils.py)",
+      "failed_started_at": "2026-07-19 22:27:26",
+      "model_dir": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_topo_seed9/artifacts/smac/27m_vs_30m/happo/aaai2027_confirmatory_happo_random_topo_27m_vs_30m_3x9_balanced_seed9/seed-00009-2026-07-14-10-27-35/models",
+      "model_file_count_before_retry": 29,
+      "model_max_mtime_utc_before_retry": "2026-07-15T17:16:48.343835+00:00",
+      "resume_offset_steps": 2966400,
+      "seed": 9,
+      "variant": "happo_random_topo"
+    },
+    {
+      "archived_launcher_files": {
+        "pid_file": {
+          "bytes": 8,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed10/failed_aux_import_20260719_2234.pid",
+          "sha256": "0012f34b935e66b13b9c65a700c11b55924bb464d46727d09d4e07cd65a176e2"
+        },
+        "run_log": {
+          "bytes": 1356,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed10/failed_aux_import_20260719_2234.log",
+          "sha256": "3b5e352dda7490c219f3071b146946f0875f3832913a6af930879016f8b44143"
+        },
+        "session_file": {
+          "bytes": 26,
+          "path": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/rhappo_random_topo_seed10/failed_aux_import_20260719_2234.session",
+          "sha256": "95c05fb37aae2ff645eca2d1c47b1f9842bb85dc930dd147849c79086a200be0"
+        }
+      },
+      "error": "ImportError: cannot import name 'get_dag_safe_predecessors' from 'forest_happo.utils.dag_utils' (ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/forest_happo/utils/dag_utils.py)",
+      "failed_started_at": "2026-07-19 22:28:26",
+      "model_dir": "",
+      "model_file_count_before_retry": 0,
+      "model_max_mtime_utc_before_retry": null,
+      "resume_offset_steps": 0,
+      "seed": 10,
+      "variant": "rhappo_random_topo"
+    }
+  ],
+  "files": [
+    {
+      "after_inode": 250373729,
+      "after_sha256": "804746ea3c05ab1e39d3ea554656e54723bd5fe68d350d824041191be71ed70e",
+      "before_inode": 248671841,
+      "before_mtime_utc": "2026-07-19T05:24:51.008073+00:00",
+      "before_sha256": "b33e2ee7409b35cb0cd396370369e16070813f8b1344e578f56f5eeab80abbf5",
+      "git_head_sha256": "804746ea3c05ab1e39d3ea554656e54723bd5fe68d350d824041191be71ed70e",
+      "path": "forest_happo/algorithms/anc_happo.py",
+      "restoration_source": "git show HEAD:forest_happo/algorithms/anc_happo.py"
+    },
+    {
+      "after_inode": 250373730,
+      "after_sha256": "844174d0e52f1253162e12f577b96963985224e78f08fd3606cc22bb32f3297c",
+      "before_inode": 248671869,
+      "before_mtime_utc": "2026-07-19T04:08:03.103550+00:00",
+      "before_sha256": "705856f86c04419560c7909a317d630ea86dec6c1481ee891a98d125064bf546",
+      "git_head_sha256": "844174d0e52f1253162e12f577b96963985224e78f08fd3606cc22bb32f3297c",
+      "path": "forest_happo/experiments/common.py",
+      "restoration_source": "git show HEAD:forest_happo/experiments/common.py"
+    },
+    {
+      "after_inode": 250373731,
+      "after_sha256": "f70001359396e8e53515725de4c13507d2e35a889b63f48727915adaad11b012",
+      "before_inode": 248671896,
+      "before_mtime_utc": "2026-07-19T05:24:51.011073+00:00",
+      "before_sha256": "e70f4a49e8c1dc3426e134dac2060623f426bbefdc80d885fcdee9ded8c2151b",
+      "git_head_sha256": "f70001359396e8e53515725de4c13507d2e35a889b63f48727915adaad11b012",
+      "path": "forest_happo/experiments/supply_nonforest_mujoco.py",
+      "restoration_source": "git show HEAD:forest_happo/experiments/supply_nonforest_mujoco.py"
+    },
+    {
+      "after_inode": 250373732,
+      "after_sha256": "3bc795ec69157766406220e2b956e7eb43702391b818e3f83b3c45751ec4de42",
+      "before_inode": 248671953,
+      "before_mtime_utc": "2026-07-19T03:43:29.172987+00:00",
+      "before_sha256": "a711bea4121b0db9ebf9a5e6ed55d0ef8a45d0dbe1ec9ae140d1a0c807352eed",
+      "git_head_sha256": "3bc795ec69157766406220e2b956e7eb43702391b818e3f83b3c45751ec4de42",
+      "path": "forest_happo/utils/__init__.py",
+      "restoration_source": "git show HEAD:forest_happo/utils/__init__.py"
+    },
+    {
+      "after_inode": 250373733,
+      "after_sha256": "343aaf237a517fc49f5af73b130c5bae26e785af502c4c3bb95a3cde2a51b929",
+      "before_inode": 249506316,
+      "before_mtime_utc": "2026-07-19T05:20:39.921954+00:00",
+      "before_sha256": "4206d554c8af3ff218ebad66d25e0f68ee48f301ad30a6f7326b7f5437e09467",
+      "git_head_sha256": "343aaf237a517fc49f5af73b130c5bae26e785af502c4c3bb95a3cde2a51b929",
+      "path": "scripts/render_aaai2027_exactness_study.py",
+      "restoration_source": "git show HEAD:scripts/render_aaai2027_exactness_study.py"
+    },
+    {
+      "after_inode": 250373734,
+      "after_sha256": "8bb0284636ea5714c935056b1fbba678b100d1a4e77f2d0ab1194668ea12e7b6",
+      "before_inode": 248672068,
+      "before_mtime_utc": "2026-07-19T05:24:51.014073+00:00",
+      "before_sha256": "51374248baea1fb36726c1092bab163c141a85d16b221bdcb543992f584e2f2c",
+      "git_head_sha256": "8bb0284636ea5714c935056b1fbba678b100d1a4e77f2d0ab1194668ea12e7b6",
+      "path": "scripts/run_supply_todo.py",
+      "restoration_source": "git show HEAD:scripts/run_supply_todo.py"
+    },
+    {
+      "after_inode": 250373735,
+      "after_sha256": "6b5cf2ba721df65bc86680864fb489205f1c73c2e6a17dad4ba728e0247b91ca",
+      "before_inode": 248672107,
+      "before_mtime_utc": "2026-07-19T03:43:29.174987+00:00",
+      "before_sha256": "8dee814fc100da22d3e557b3a25be952eafef722eee948611fcc1ed5db853a54",
+      "git_head_sha256": "6b5cf2ba721df65bc86680864fb489205f1c73c2e6a17dad4ba728e0247b91ca",
+      "path": "tests/test_dag_utils.py",
+      "restoration_source": "git show HEAD:tests/test_dag_utils.py"
+    },
+    {
+      "after_inode": 250373736,
+      "after_sha256": "fd0c7c783f39cd6b078995bea3d220facf8cd099e91e65471a32a105ab06e406",
+      "before_inode": 248672108,
+      "before_mtime_utc": "2026-07-19T03:48:08.730232+00:00",
+      "before_sha256": "6e7d419ff553320c959b7fe10a74b1eb15516e931b968ffb2aa3116ca9351dbe",
+      "git_head_sha256": "fd0c7c783f39cd6b078995bea3d220facf8cd099e91e65471a32a105ab06e406",
+      "path": "tests/test_ratio_metrics.py",
+      "restoration_source": "git show HEAD:tests/test_ratio_metrics.py"
+    },
+    {
+      "after_inode": 250373737,
+      "after_sha256": "a2b360227dea728122a3ff7f6e6c87940f00ca74216da004abeaad440a619969",
+      "before_inode": 248672134,
+      "before_mtime_utc": "2026-07-19T03:58:05.380889+00:00",
+      "before_sha256": "844fc9755e37eeb0443468592daf91c9945ed126c04a59d53d0c9d5deb1c82d3",
+      "git_head_sha256": "a2b360227dea728122a3ff7f6e6c87940f00ca74216da004abeaad440a619969",
+      "path": "tests/test_supply_todo.py",
+      "restoration_source": "git show HEAD:tests/test_supply_todo.py"
+    }
+  ],
+  "finalized_at": "2026-07-19T14:46:39.814816+00:00",
+  "first_repair_sha256": "bdb3aa3bf6552b2f245f9a8d66634976740b3842fe1c19ea08a350ecb07ba295",
+  "manifest_backup": "results/aaai2027_smac27m_confirmatory/20260714_094922/launch_manifest.pre_aux_import_recovery_20260719_2234.tsv",
+  "manifest_backup_sha256": "1f6d2f91b1692b2b11745b543b2536870324587c4542f0f7f43fbf888e5268e2",
+  "original_provenance_sha256": "72cbb703976e1ddcc8c8f9b463c13bc1b36d2f25d5258cc79b045d750789c191",
+  "reason": "Packaging synchronization had previously followed code-data hard links into nine auxiliary files in the frozen runtime. The incompatible forest_happo/utils/__init__.py caused four queued jobs to fail during import after the 17 protocol-controlled sources were restored.",
+  "requeued_at": "2026-07-19T14:44:23.839659+00:00",
+  "restored_at": "2026-07-19T14:42:33.688409+00:00",
+  "retry_verification": {
+    "assigned_gpu": "6",
+    "cwd": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713",
+    "launcher_pid": 1789231,
+    "run_log": "ANONYMIZED_REPOSITORY_ROOT/results/aaai2027_smac27m_confirmatory/20260714_094922/happo_random_all_seed8/run.log",
+    "seed": 8,
+    "started_at": "2026-07-19 22:44:28",
+    "state": "running",
+    "variant": "happo_random_all"
+  },
+  "schema_version": 2,
+  "scope": "The four failed launch attempts ended during Python import before environment creation or training. Existing model directories and resume offsets were preserved; protocol, request, results, checkpoints, and running jobs were not modified.",
+  "smoke_import": "PYTHONPATH=.:scripts:external/HARL python -c import forest_happo.experiments.e5_smac [passed]",
+  "training_source_count": 17,
+  "training_source_hashes_match_after": true,
+  "training_source_manifest": "results/aaai2027_smac27m_confirmatory/20260714_094922/frozen_runtime_20260713/TRAINING_SOURCE_MANIFEST.sha256",
+  "training_source_manifest_sha256": "4a8f0aeb7e67dc798dc0d71d16096095af1c9153bdb2798a37a2f0da617c245e"
+}

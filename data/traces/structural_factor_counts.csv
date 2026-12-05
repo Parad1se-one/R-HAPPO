@@ -1,0 +1,5 @@
+task,agents,happo_ratio_occurrences,rhappo_ratio_occurrences,compression_ratio
+27m_vs_30m,27,351,48,7.3125
+3s5z,8,28,11,2.5454545454545454
+3s5z_vs_3s6z,8,28,11,2.5454545454545454
+MMM2,10,45,15,3.0
