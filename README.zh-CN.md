@@ -6,9 +6,10 @@
 
 根森林异构智能体近端策略优化。
 
-论文 **Not Every Predecessor Matters: Ancestor-Conditioned Sequential Policy Optimization** 的官方实现，已被 **AAAI 2027 Main Technical Track（主会技术轨道）**录用。
+论文 **Not Every Predecessor Matters: Ancestor-Conditioned Sequential Policy Optimization** 的官方实现，已获 **AAAI-27 主会录用**。
 
 作者：Linyi Wang、Ziao Qiu、Jia Ma、Yichao Zhang、Jihong Guan、Lingcheng Liu、Lingrui Chen。
+
 共同通讯作者：Yichao Zhang、Jihong Guan（同济大学）。
 
 [中文交互展示](demo/index.html) · [English showcase](demo/index.en.html) · [OpenReview 录用论文页](https://openreview.net/forum?id=HvrqG8mKZY)

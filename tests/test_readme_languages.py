@@ -1,5 +1,6 @@
 """Keep the Chinese and English repository entry points aligned."""
 import re
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -18,9 +19,11 @@ def test_readmes_link_to_each_other_and_keep_author_identity():
     citation = yaml.safe_load((ROOT/'CITATION.cff').read_text())
     for text in [english, chinese]:
         assert 'Rooted-Forest Heterogeneous-Agent Proximal Policy Optimization' in text
-        assert 'AAAI 2027 Main Technical Track' in text
         for author in citation['authors']:
             assert f"{author['given-names']} {author['family-names']}" in text
+    assert 'AAAI 2027 Main Technical Track' in english
+    assert 'AAAI-27 主会录用' in chinese
+    assert 'Main Technical Track' not in chinese
 
 
 def test_readmes_share_numeric_results_and_cli_commands():
@@ -42,3 +45,20 @@ def test_readme_relative_links_resolve_and_scopes_match():
         assert 'MIT' in text and 'CC BY 4.0' in text
         assert 'Gymnasium v5' in text
         assert 'paper/' not in text
+
+
+def test_chinese_bold_delimiters_have_valid_punctuation_boundaries():
+    chinese = documents()[1]
+    for match in re.finditer(r'\*\*([^\n]+?)\*\*', chinese):
+        if match.end() == len(chinese):
+            continue
+        previous = match.group(1)[-1]
+        following = chinese[match.end()]
+        assert not (unicodedata.category(previous).startswith('P')
+            and unicodedata.category(following).startswith('L')), match.group(0)
+
+
+def test_chinese_authors_and_correspondence_are_separate_paragraphs():
+    chinese = documents()[1]
+    assert '\n\n作者：' in chinese
+    assert '\n\n共同通讯作者：' in chinese
